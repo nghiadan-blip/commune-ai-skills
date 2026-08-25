@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {
+      "name": "inventory command lists this skill",
+      "command": "commune-skills inventory",
+      "expect": "quan-tri-bo-skill-xa"
+    }
+  ]
+}

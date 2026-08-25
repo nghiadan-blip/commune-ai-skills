@@ -1,0 +1,21 @@
+{
+  "name": "Weekly Legal Audit - Commune AI Skills",
+  "owner_skill": "quan-tri-bo-skill-xa",
+  "frequency": "weekly",
+  "day": "Monday",
+  "time": "07:30",
+  "timezone": "Asia/Bangkok",
+  "command": "scripts/commune-skills.ps1 legal-audit",
+  "codex_automation_id": "weekly-legal-audit-commune-ai-skills",
+  "github_issue_policy": {
+    "when": "CRITICAL_OR_HIGH",
+    "title_template": "[LEGAL-AUDIT] YYYY-MM-DD - stale or invalid legal references"
+  },
+  "guards": [
+    "do_not_deploy",
+    "do_not_auto_edit_legal_citations",
+    "do_not_infer_unverified_replacements"
+  ],
+  "status": "active_thread_heartbeat",
+  "note": "Current Codex project list does not include this path as a standalone Git project. Convert to a cron project automation after the repository is initialized or opened as a saved Git project."
+}

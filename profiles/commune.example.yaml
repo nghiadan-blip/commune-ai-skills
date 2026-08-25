@@ -1,0 +1,10 @@
+{
+  "commune": {
+    "name": null,
+    "province": null
+  },
+  "legal_registry": {
+    "province_file": "legal/provinces/nghe-an.yaml",
+    "local_dir": "legal/local"
+  }
+}

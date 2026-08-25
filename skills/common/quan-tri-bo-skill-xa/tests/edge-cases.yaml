@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {
+      "name": "missing registry legal reference is reported",
+      "command": "commune-skills legal-audit",
+      "expect": "missing_registry"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "cases": [
+    {
+      "name": "expired or superseded high-risk legal basis escalates",
+      "command": "commune-skills legal-audit",
+      "expect": "CRITICAL"
+    }
+  ]
+}

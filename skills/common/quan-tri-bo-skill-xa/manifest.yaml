@@ -1,0 +1,13 @@
+{
+  "id": "quan-tri-bo-skill-xa",
+  "name": "Quan tri bo skill cap xa",
+  "version": "0.8.0",
+  "status": "foundation",
+  "scope": {
+    "level": "commune",
+    "domain": "common"
+  },
+  "risk_level": "high",
+  "dependencies": [],
+  "last_verified": "2026-08-24"
+}

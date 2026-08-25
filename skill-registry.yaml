@@ -1,0 +1,19 @@
+{
+  "generated_from": "repository_inventory",
+  "skills": [
+    {
+      "id": "quan-tri-bo-skill-xa",
+      "name": "Quan tri bo skill cap xa",
+      "group": "common",
+      "path": "skills/common/quan-tri-bo-skill-xa",
+      "version": "0.8.0",
+      "status": "foundation",
+      "risk_level": "high",
+      "dependencies": [],
+      "last_verified": "2026-08-24",
+      "manifest_present": true,
+      "references_present": true,
+      "reference_count": 0
+    }
+  ]
+}
