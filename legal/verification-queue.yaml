@@ -12,7 +12,7 @@
       "occurrence_count": 28,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -20,7 +20,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+        "source_title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official whole-text registry indicates partial-effect status; cited articles must be checked before production use."
+      }
     },
     {
       "registry_id": "pending-nd-102-32bc022a20",
@@ -53,7 +69,7 @@
       "occurrence_count": 18,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -61,7 +77,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+        "source_title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies this decree and partial-effect status; authority-chain citations require article-level review."
+      }
     },
     {
       "registry_id": "pending-nd-30-2020-88acd0108a",
@@ -75,7 +107,7 @@
       "occurrence_count": 15,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -83,7 +115,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botuphap/Pages/vbpq-toanvan.aspx?ItemID=141142",
+        "source_title": "Nghị định 30/2020/NĐ-CP về công tác văn thư",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2020-03-05",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies Nghị định 30/2020/NĐ-CP and effective status for records-management citations."
+      }
     },
     {
       "registry_id": "pending-nd-335-2025-48fd4d44cf",
@@ -164,7 +212,7 @@
       "occurrence_count": 13,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -172,7 +220,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bokhoahoccongnghe/Pages/vbpq-thuoctinh.aspx?ItemID=177815&Keyword=",
+        "source_title": "Luật Đất đai số 31/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
+      }
     },
     {
       "registry_id": "pending-qd-676-874f37e33d",
@@ -628,7 +692,7 @@
       "occurrence_count": 8,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -636,7 +700,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+        "source_title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official whole-text registry indicates partial-effect status; cited articles must be checked before production use."
+      }
     },
     {
       "registry_id": "pending-nd-136-2025-9077ddc332",
@@ -868,7 +948,7 @@
       "occurrence_count": 6,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -876,7 +956,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=179347&Keyword=",
+        "source_title": "Nghị định 226/2025/NĐ-CP sửa đổi, bổ sung một số nghị định quy định chi tiết thi hành Luật Đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-08-15",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes show current effect; use only as evidence for the cited decree identity and general status."
+      }
     },
     {
       "registry_id": "pending-nd-226-45ed1115ad",
@@ -964,7 +1060,7 @@
       "occurrence_count": 6,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -972,7 +1068,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+        "source_title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies this decree and partial-effect status; authority-chain citations require article-level review."
+      }
     },
     {
       "registry_id": "pending-ngh-d-nh-s-193-2025-nd-cp-d035932921",
@@ -983,7 +1095,7 @@
       "occurrence_count": 6,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -991,7 +1103,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=178259&Keyword=",
+        "source_title": "Nghị định 193/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-02",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry shows partial-effect status; mining authority citations need clause-level review."
+      }
     },
     {
       "registry_id": "pending-ngh-d-nh-s-21-2026-nd-cp-bf0b9cd3b4",
@@ -1002,7 +1130,7 @@
       "occurrence_count": 6,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -1010,7 +1138,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=181161&Keyword=",
+        "source_title": "Nghị định 21/2026/NĐ-CP sửa đổi, bổ sung Nghị định 193/2025/NĐ-CP",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2026-02-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify this amending decree as effective; dependent base decree remains partial."
+      }
     },
     {
       "registry_id": "pending-th-ng-t-s-04-2026-tt-bnnmt-588ffa7830",
@@ -1040,7 +1184,7 @@
       "occurrence_count": 6,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -1048,7 +1192,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=180550&Keyword=",
+        "source_title": "Thông tư 36/2025/TT-BNNMT về mẫu văn bản trong lĩnh vực địa chất và khoáng sản",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-10-31",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify this circular as effective; form-level citations remain for later skill migration."
+      }
     },
     {
       "registry_id": "pending-cv-2986-sgddt-tccb-9c254f5c17",
@@ -1082,7 +1242,7 @@
       "occurrence_count": 5,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -1090,7 +1250,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bocongthuong/Pages/vbpq-thuoctinh.aspx?ItemID=27325",
+        "source_title": "Luật Khiếu nại số 02/2011/QH13",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2012-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
+      }
     },
     {
       "registry_id": "pending-lu-t-t-c-o-8daf268bfc",
@@ -1104,7 +1280,7 @@
       "occurrence_count": 5,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -1112,7 +1288,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/trungtamuong/Pages/vbpq-thuoctinh.aspx?ItemID=130511",
+        "source_title": "Luật Tố cáo số 25/2018/QH14",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2019-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry source used for general legal status; provision-level changes remain out of scope for this batch."
+      }
     },
     {
       "registry_id": "pending-nd-150-2025-nd-cp-f954731013",
@@ -1163,7 +1355,7 @@
       "occurrence_count": 5,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -1171,7 +1363,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=178259&Keyword=",
+        "source_title": "Nghị định 193/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-02",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry shows partial-effect status; mining authority citations need clause-level review."
+      }
     },
     {
       "registry_id": "pending-nd-370-2025-81f97a6255",
@@ -1518,7 +1726,7 @@
       "occurrence_count": 4,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -1526,7 +1734,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=174320&Keyword=",
+        "source_title": "Luật Địa chất và khoáng sản số 54/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2024 Geology and Minerals Law as effective."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-u-t-c-ng-86b2457457",
@@ -1539,7 +1763,7 @@
       "occurrence_count": 4,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -1547,7 +1771,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+        "source_title": "Luật Đầu tư công số 58/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies the current public-investment law; partial-effect status requires article-level review."
+      }
     },
     {
       "registry_id": "pending-lu-t-dd-m-i-7d52f7c9c0",
@@ -1619,7 +1859,7 @@
       "occurrence_count": 4,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -1627,7 +1867,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=169361&Keyword=",
+        "source_title": "Nghị định 101/2024/NĐ-CP về điều tra cơ bản đất đai, đăng ký, cấp giấy chứng nhận và hệ thống thông tin đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry shows partial-effect status; clause-level verification is required for affected land-registration citations."
+      }
     },
     {
       "registry_id": "pending-nd-127-2025-ff317ccd68",
@@ -1757,7 +2013,7 @@
       "occurrence_count": 4,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -1765,7 +2021,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=179347&Keyword=",
+        "source_title": "Nghị định 226/2025/NĐ-CP sửa đổi, bổ sung một số nghị định quy định chi tiết thi hành Luật Đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-08-15",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes show current effect; use only as evidence for the cited decree identity and general status."
+      }
     },
     {
       "registry_id": "pending-nd-259-2026-5cc0df397b",
@@ -1816,7 +2088,7 @@
       "occurrence_count": 4,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -1824,7 +2096,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botuphap/Pages/vbpq-toanvan.aspx?ItemID=141142",
+        "source_title": "Nghị định 30/2020/NĐ-CP về công tác văn thư",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2020-03-05",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies Nghị định 30/2020/NĐ-CP and effective status for records-management citations."
+      }
     },
     {
       "registry_id": "pending-nd-315-2025-d4fe5c3dfe",
@@ -1857,7 +2145,7 @@
       "occurrence_count": 4,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -1865,7 +2153,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bonoivu/Pages/vbpq-thuoctinh.aspx?ItemID=160852&Keyword=",
+        "source_title": "Nghị định 33/2023/NĐ-CP về cán bộ, công chức cấp xã và người hoạt động không chuyên trách",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2023-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry shows partial-effect status; personnel workflow citations need provision-level checking."
+      }
     },
     {
       "registry_id": "pending-nd-351-2025-nd-cp-bc86116bf7",
@@ -1974,7 +2278,7 @@
       "occurrence_count": 4,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -1982,7 +2286,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+        "source_title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official whole-text registry indicates partial-effect status; cited articles must be checked before production use."
+      }
     },
     {
       "registry_id": "pending-ngh-d-nh-s-351-2025-nd-cp-ef616dbbb6",
@@ -2483,7 +2803,7 @@
       "occurrence_count": 3,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -2491,7 +2811,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=169361&Keyword=",
+        "source_title": "Nghị định 101/2024/NĐ-CP về điều tra cơ bản đất đai, đăng ký, cấp giấy chứng nhận và hệ thống thông tin đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry shows partial-effect status; clause-level verification is required for affected land-registration citations."
+      }
     },
     {
       "registry_id": "pending-nd-120-cebea46d5d",
@@ -2875,7 +3211,7 @@
       "occurrence_count": 3,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -2883,7 +3219,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+        "source_title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official whole-text registry indicates partial-effect status; cited articles must be checked before production use."
+      }
     },
     {
       "registry_id": "pending-ngh-d-nh-118-2021-nd-cp-2e8a039b84",
@@ -2933,7 +3285,7 @@
       "occurrence_count": 3,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -2941,7 +3293,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botuphap/Pages/vbpq-toanvan.aspx?ItemID=141142",
+        "source_title": "Nghị định 30/2020/NĐ-CP về công tác văn thư",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2020-03-05",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies Nghị định 30/2020/NĐ-CP and effective status for records-management citations."
+      }
     },
     {
       "registry_id": "pending-ngh-d-nh-s-103-2024-nd-cp-cf8a3a0d43",
@@ -2992,7 +3360,7 @@
       "occurrence_count": 3,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -3000,7 +3368,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botuphap/Pages/vbpq-toanvan.aspx?ItemID=141142",
+        "source_title": "Nghị định 30/2020/NĐ-CP về công tác văn thư",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2020-03-05",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies Nghị định 30/2020/NĐ-CP and effective status for records-management citations."
+      }
     },
     {
       "registry_id": "pending-nq-15-1d2b567780",
@@ -3668,7 +4052,7 @@
       "occurrence_count": 2,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -3676,7 +4060,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=174320&Keyword=",
+        "source_title": "Luật Địa chất và khoáng sản số 54/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2024 Geology and Minerals Law as effective."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-t-dai-2024-31-2024-qh15-80d569afe1",
@@ -3688,7 +4088,7 @@
       "occurrence_count": 2,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -3696,7 +4096,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bokhoahoccongnghe/Pages/vbpq-thuoctinh.aspx?ItemID=177815&Keyword=",
+        "source_title": "Luật Đất đai số 31/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-t-dai-theo-lu-t-d-t-dai-2024-62ab154750",
@@ -3708,7 +4124,7 @@
       "occurrence_count": 2,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -3716,7 +4132,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bokhoahoccongnghe/Pages/vbpq-thuoctinh.aspx?ItemID=177815&Keyword=",
+        "source_title": "Luật Đất đai số 31/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-u-th-u-2023-a32e8e3b1e",
@@ -4015,7 +4447,7 @@
       "occurrence_count": 2,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -4023,7 +4455,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=179427&Keyword=",
+        "source_title": "Luật Ngân sách nhà nước số 89/2025/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2026-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2025 State Budget Law as effective from 2026-01-01."
+      }
     },
     {
       "registry_id": "pending-lu-t-nsnn-89-2025-qh15-083d11f176",
@@ -4034,7 +4482,7 @@
       "occurrence_count": 2,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -4042,7 +4490,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=179427&Keyword=",
+        "source_title": "Luật Ngân sách nhà nước số 89/2025/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2026-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2025 State Budget Law as effective from 2026-01-01."
+      }
     },
     {
       "registry_id": "pending-lu-t-pctn-2018-0139d0f6ee",
@@ -4919,7 +5383,7 @@
       "occurrence_count": 2,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -4927,7 +5391,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=181161&Keyword=",
+        "source_title": "Nghị định 21/2026/NĐ-CP sửa đổi, bổ sung Nghị định 193/2025/NĐ-CP",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2026-02-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify this amending decree as effective; dependent base decree remains partial."
+      }
     },
     {
       "registry_id": "pending-nd-23-2015-655346547b",
@@ -5302,7 +5782,7 @@
       "occurrence_count": 2,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -5310,7 +5790,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+        "source_title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies this decree and partial-effect status; authority-chain citations require article-level review."
+      }
     },
     {
       "registry_id": "pending-ngh-d-nh-214-2025-nd-cp-56df730b11",
@@ -7419,7 +7915,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -7427,7 +7923,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=174320&Keyword=",
+        "source_title": "Luật Địa chất và khoáng sản số 54/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2024 Geology and Minerals Law as effective."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-a-ch-t-v-kho-ng-s-n-s-54-2024-qh15-ng-y-29-11-2024-22db39ef63",
@@ -7438,7 +7950,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -7446,7 +7958,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=174320&Keyword=",
+        "source_title": "Luật Địa chất và khoáng sản số 54/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2024 Geology and Minerals Law as effective."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-c-hi-u-l-c-ch-p-d-ng-cho-v-vi-c-dang-x-l-86f972eb80",
@@ -7685,7 +8213,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -7693,7 +8221,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bokhoahoccongnghe/Pages/vbpq-thuoctinh.aspx?ItemID=177815&Keyword=",
+        "source_title": "Luật Đất đai số 31/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-t-dai-2024-lu-t-quy-ho-ch-dt-nt-2024-br-ngh-d-nh-102-2024-nd-cp-chi-ti-t-th-46d34b3d0f",
@@ -7723,7 +8267,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -7731,7 +8275,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bokhoahoccongnghe/Pages/vbpq-thuoctinh.aspx?ItemID=177815&Keyword=",
+        "source_title": "Luật Đất đai số 31/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-t-dai-2024-v-h-s-g-c-a00e7267db",
@@ -7742,7 +8302,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -7750,7 +8310,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bokhoahoccongnghe/Pages/vbpq-thuoctinh.aspx?ItemID=177815&Keyword=",
+        "source_title": "Luật Đất đai số 31/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-t-dai-7d9d059501",
@@ -7837,7 +8413,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -7845,7 +8421,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+        "source_title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies this decree and partial-effect status; authority-chain citations require article-level review."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-t-dai-di-u-13-nd-123-2024-3ee38cde13",
@@ -7989,7 +8581,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -7997,7 +8589,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bokhoahoccongnghe/Pages/vbpq-thuoctinh.aspx?ItemID=177815&Keyword=",
+        "source_title": "Luật Đất đai số 31/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-t-dai-trong-h-s-c-p-gcn-49dab7a474",
@@ -8122,7 +8730,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -8130,7 +8738,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+        "source_title": "Luật Đầu tư công số 58/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies the current public-investment law; partial-effect status requires article-level review."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-u-t-c-ng-2024-s-a-d-i-b-i-lu-t-90-2025-qh15-cd2f72816f",
@@ -8141,7 +8765,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -8149,7 +8773,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+        "source_title": "Luật Đầu tư công số 58/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies the current public-investment law; partial-effect status requires article-level review."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-u-t-c-ng-2024-th-m-quy-n-kh-c-e4fb50de96",
@@ -8179,15 +8819,33 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "superseded",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
         "expiry or supersession status",
         "verified replacement chain if any"
       ],
-      "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate": "Luật Đầu tư công số 58/2024/QH15",
+      "replacement_candidate_status": "verified_replacement",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "superseded",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=137415&Keyword=",
+        "source_title": "Luật Đầu tư công số 39/2019/QH14",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2020-01-01",
+        "effective_to": "2025-01-01",
+        "superseded_by": [
+          "Luật Đầu tư công số 58/2024/QH15"
+        ],
+        "supersedes": [],
+        "notes": "Official registry relation indicates replacement by the 2024 Public Investment Law."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-u-t-c-ng-58-2024-qh15-ceae353c9d",
@@ -8198,7 +8856,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -8206,7 +8864,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+        "source_title": "Luật Đầu tư công số 58/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies the current public-investment law; partial-effect status requires article-level review."
+      }
     },
     {
       "registry_id": "pending-lu-t-d-u-t-c-ng-ng-y-29-11-2024-b13cf2abe4",
@@ -8730,7 +9404,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -8738,7 +9412,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+        "source_title": "Luật Đầu tư công số 58/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies the current public-investment law; partial-effect status requires article-level review."
+      }
     },
     {
       "registry_id": "pending-lu-t-dtc-f34a9b1d26",
@@ -9490,7 +10180,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -9498,7 +10188,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bocongthuong/Pages/vbpq-thuoctinh.aspx?ItemID=27325",
+        "source_title": "Luật Khiếu nại số 02/2011/QH13",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2012-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
+      }
     },
     {
       "registry_id": "pending-lu-t-khi-u-n-i-2011-6c8f3e9ec0",
@@ -9509,7 +10215,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -9517,7 +10223,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bocongthuong/Pages/vbpq-thuoctinh.aspx?ItemID=27325",
+        "source_title": "Luật Khiếu nại số 02/2011/QH13",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2012-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
+      }
     },
     {
       "registry_id": "pending-lu-t-khi-u-n-i-2011-nd-155-2026-nd-cp-6356615e77",
@@ -9547,7 +10269,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -9555,7 +10277,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bocongthuong/Pages/vbpq-thuoctinh.aspx?ItemID=27325",
+        "source_title": "Luật Khiếu nại số 02/2011/QH13",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2012-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
+      }
     },
     {
       "registry_id": "pending-lu-t-khi-u-n-i-ng-y-11-11-2011-eeb7564722",
@@ -9566,7 +10304,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -9574,7 +10312,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bocongthuong/Pages/vbpq-thuoctinh.aspx?ItemID=27325",
+        "source_title": "Luật Khiếu nại số 02/2011/QH13",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2012-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
+      }
     },
     {
       "registry_id": "pending-lu-t-khi-u-n-i-s-02-2011-qh13-753fd0eabc",
@@ -9585,7 +10339,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -9593,7 +10347,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bocongthuong/Pages/vbpq-thuoctinh.aspx?ItemID=27325",
+        "source_title": "Luật Khiếu nại số 02/2011/QH13",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2012-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
+      }
     },
     {
       "registry_id": "pending-lu-t-khi-u-n-i-s-02-2011-qh13-ng-y-11-11-2011-d45f1a4368",
@@ -9604,7 +10374,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -9612,7 +10382,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bocongthuong/Pages/vbpq-thuoctinh.aspx?ItemID=27325",
+        "source_title": "Luật Khiếu nại số 02/2011/QH13",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2012-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
+      }
     },
     {
       "registry_id": "pending-lu-t-kho-ng-s-n-2010-5d239afd06",
@@ -10421,15 +11207,33 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "superseded",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
         "expiry or supersession status",
         "verified replacement chain if any"
       ],
-      "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate": "Luật Ngân sách nhà nước số 89/2025/QH15",
+      "replacement_candidate_status": "verified_replacement",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "superseded",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=95950&Keyword=",
+        "source_title": "Luật Ngân sách nhà nước số 83/2015/QH13",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2017-01-01",
+        "effective_to": "2026-01-01",
+        "superseded_by": [
+          "Luật Ngân sách nhà nước số 89/2025/QH15"
+        ],
+        "supersedes": [],
+        "notes": "Official registry relation identifies the 2015 State Budget Law as replaced by the 2025 State Budget Law."
+      }
     },
     {
       "registry_id": "pending-lu-t-nsnn-89-2025-qh15-t-01-01-2026-7f9f9c8fbb",
@@ -10440,7 +11244,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -10448,7 +11252,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=179427&Keyword=",
+        "source_title": "Luật Ngân sách nhà nước số 89/2025/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2026-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2025 State Budget Law as effective from 2026-01-01."
+      }
     },
     {
       "registry_id": "pending-lu-t-nsnn-89-2025-t-01-01-2026-ho-c-83-2015-n-m-2025-318245d57c",
@@ -10459,7 +11279,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -10467,7 +11287,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=179427&Keyword=",
+        "source_title": "Luật Ngân sách nhà nước số 89/2025/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2026-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2025 State Budget Law as effective from 2026-01-01."
+      }
     },
     {
       "registry_id": "pending-lu-t-nsnn-dac238e569",
@@ -11029,7 +11865,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -11037,7 +11873,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bokhoahoccongnghe/Pages/vbpq-thuoctinh.aspx?ItemID=177815&Keyword=",
+        "source_title": "Luật Đất đai số 31/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
+      }
     },
     {
       "registry_id": "pending-lu-t-s-72-2025-qh15-ng-y-16-6-2025-3af99c3912",
@@ -11276,7 +12128,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -11284,7 +12136,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/trungtamuong/Pages/vbpq-thuoctinh.aspx?ItemID=130511",
+        "source_title": "Luật Tố cáo số 25/2018/QH14",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2019-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry source used for general legal status; provision-level changes remain out of scope for this batch."
+      }
     },
     {
       "registry_id": "pending-lu-t-t-c-o-ng-y-12-6-2018-24fe003b0b",
@@ -11295,7 +12163,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -11303,7 +12171,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/trungtamuong/Pages/vbpq-thuoctinh.aspx?ItemID=130511",
+        "source_title": "Luật Tố cáo số 25/2018/QH14",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2019-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry source used for general legal status; provision-level changes remain out of scope for this batch."
+      }
     },
     {
       "registry_id": "pending-lu-t-t-c-o-s-25-2018-qh14-45d1be4dc1",
@@ -11314,7 +12198,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -11322,7 +12206,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/trungtamuong/Pages/vbpq-thuoctinh.aspx?ItemID=130511",
+        "source_title": "Luật Tố cáo số 25/2018/QH14",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2019-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry source used for general legal status; provision-level changes remain out of scope for this batch."
+      }
     },
     {
       "registry_id": "pending-lu-t-t-ch-c-ch-nh-quy-n-d-a-ph-ng-hi-n-h-nh-32dc3a5066",
@@ -13879,7 +14779,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -13887,7 +14787,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+        "source_title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies this decree and partial-effect status; authority-chain citations require article-level review."
+      }
     },
     {
       "registry_id": "pending-nd-154-2025-52fe6b0127",
@@ -15038,7 +15954,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -15046,7 +15962,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+        "source_title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies this decree and partial-effect status; authority-chain citations require article-level review."
+      }
     },
     {
       "registry_id": "pending-ngh-d-nh-155-2026-nd-cp-45e9d1a243",
@@ -15133,7 +16065,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -15141,7 +16073,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=178259&Keyword=",
+        "source_title": "Nghị định 193/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-02",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry shows partial-effect status; mining authority citations need clause-level review."
+      }
     },
     {
       "registry_id": "pending-ngh-d-nh-206-2026-nd-cp-d9b702413d",
@@ -15190,7 +16138,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -15198,7 +16146,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=181161&Keyword=",
+        "source_title": "Nghị định 21/2026/NĐ-CP sửa đổi, bổ sung Nghị định 193/2025/NĐ-CP",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2026-02-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify this amending decree as effective; dependent base decree remains partial."
+      }
     },
     {
       "registry_id": "pending-ngh-d-nh-226-2025-nd-cp-d4d856b326",
@@ -15209,7 +16173,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -15217,7 +16181,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=179347&Keyword=",
+        "source_title": "Nghị định 226/2025/NĐ-CP sửa đổi, bổ sung một số nghị định quy định chi tiết thi hành Luật Đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-08-15",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes show current effect; use only as evidence for the cited decree identity and general status."
+      }
     },
     {
       "registry_id": "pending-ngh-d-nh-254-2026-nd-cp-e611fc10ba",
@@ -15285,7 +16265,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -15293,7 +16273,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botuphap/Pages/vbpq-toanvan.aspx?ItemID=141142",
+        "source_title": "Nghị định 30/2020/NĐ-CP về công tác văn thư",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2020-03-05",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies Nghị định 30/2020/NĐ-CP and effective status for records-management citations."
+      }
     },
     {
       "registry_id": "pending-ngh-d-nh-31-2021-nd-cp-02811ef80e",
@@ -15551,7 +16547,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "partially_effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -15559,7 +16555,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=169361&Keyword=",
+        "source_title": "Nghị định 101/2024/NĐ-CP về điều tra cơ bản đất đai, đăng ký, cấp giấy chứng nhận và hệ thống thông tin đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry shows partial-effect status; clause-level verification is required for affected land-registration citations."
+      }
     },
     {
       "registry_id": "pending-ngh-d-nh-s-125-2025-nd-cp-1e6c8d17a3",
@@ -15646,7 +16658,7 @@
       "occurrence_count": 1,
       "risk_level": "high",
       "verification_priority": "P0",
-      "current_status": "pending_verification",
+      "current_status": "effective",
       "required_evidence": [
         "official source URL or gazette record",
         "issued/effective date",
@@ -15654,7 +16666,23 @@
         "verified replacement chain if any"
       ],
       "replacement_candidate": null,
-      "replacement_candidate_status": "unverified_candidate"
+      "replacement_candidate_status": "not_applicable",
+      "verified_at": "2026-08-25",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=179347&Keyword=",
+        "source_title": "Nghị định 226/2025/NĐ-CP sửa đổi, bổ sung một số nghị định quy định chi tiết thi hành Luật Đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-08-15",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes show current effect; use only as evidence for the cited decree identity and general status."
+      }
     },
     {
       "registry_id": "pending-ngh-d-nh-s-259-nd-cp-78701548e7",
@@ -17594,5 +18622,6 @@
       "replacement_candidate": null,
       "replacement_candidate_status": "unverified_candidate"
     }
-  ]
+  ],
+  "updated_at": "2026-08-25T11:24:27"
 }

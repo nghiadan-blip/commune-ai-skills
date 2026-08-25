@@ -120,6 +120,137 @@ class CommuneSkillsTests(unittest.TestCase):
         self.assertIn("Unknown: 1", report)
         self.assertIn("unknown-skill", report)
 
+    def test_legal_partially_effective(self):
+        root = self.with_repo()
+        write_json(root / "legal" / "national.yaml", {"documents": [{"id": "doc-partial", "status": "partially_effective"}]})
+        make_skill(root, "partial-skill", refs=[{"registry_id": "doc-partial"}])
+        run_cli(root, "legal-audit", "--date", "2026-08-24")
+        report = (root / "reports" / "legal-audit" / "2026-08-24.md").read_text(encoding="utf-8")
+        self.assertIn("Partially effective: 1", report)
+        self.assertIn("PARTIAL_REVIEW_REQUIRED", report)
+
+    def test_verified_record_requires_provenance(self):
+        root = self.with_repo()
+        write_json(root / "legal" / "national.yaml", {"documents": [{"id": "doc-effective", "status": "effective"}]})
+        make_skill(root, "effective-skill", refs=[{"registry_id": "doc-effective"}])
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("verified_record_missing_provenance", result.stdout)
+
+    def test_superseded_requires_replacement_evidence(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "national.yaml",
+            {
+                "documents": [
+                    {
+                        "id": "doc-old",
+                        "status": "superseded",
+                        "verification": {
+                            "status": "superseded",
+                            "verified_at": "2026-08-25",
+                            "verified_by": "codex-assisted",
+                            "source_url": "https://vbpl.vn/example",
+                            "source_title": "Official source",
+                            "source_authority": "CSDL quốc gia về VBPL",
+                            "accessed_at": "2026-08-25",
+                            "evidence_type": "official_registry",
+                            "effective_from": "2020-01-01",
+                            "effective_to": "2025-01-01",
+                            "superseded_by": [],
+                            "supersedes": [],
+                            "notes": "Test record.",
+                        },
+                    }
+                ]
+            },
+        )
+        make_skill(root, "superseded-skill", refs=[{"registry_id": "doc-old"}])
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("superseded_without_replacement_evidence", result.stdout)
+
+    def test_verified_record_rejects_invalid_source_url(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "national.yaml",
+            {
+                "documents": [
+                    {
+                        "id": "doc-effective",
+                        "status": "effective",
+                        "verification": {
+                            "status": "effective",
+                            "verified_at": "2026-08-25",
+                            "verified_by": "codex-assisted",
+                            "source_url": "not-a-url",
+                            "source_title": "Official source",
+                            "source_authority": "CSDL quốc gia về VBPL",
+                            "accessed_at": "2026-08-25",
+                            "evidence_type": "official_registry",
+                            "effective_from": "2020-01-01",
+                            "effective_to": None,
+                            "superseded_by": [],
+                            "supersedes": [],
+                            "notes": "Test record.",
+                        },
+                    }
+                ]
+            },
+        )
+        make_skill(root, "effective-skill", refs=[{"registry_id": "doc-effective"}])
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("invalid_source_url", result.stdout)
+
+    def test_verified_record_requires_accessed_at(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "national.yaml",
+            {
+                "documents": [
+                    {
+                        "id": "doc-effective",
+                        "status": "effective",
+                        "verification": {
+                            "status": "effective",
+                            "verified_at": "2026-08-25",
+                            "verified_by": "codex-assisted",
+                            "source_url": "https://vbpl.vn/example",
+                            "source_title": "Official source",
+                            "source_authority": "CSDL quốc gia về VBPL",
+                            "accessed_at": None,
+                            "evidence_type": "official_registry",
+                            "effective_from": "2020-01-01",
+                            "effective_to": None,
+                            "superseded_by": [],
+                            "supersedes": [],
+                            "notes": "Test record.",
+                        },
+                    }
+                ]
+            },
+        )
+        make_skill(root, "effective-skill", refs=[{"registry_id": "doc-effective"}])
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("verified_record_missing_accessed_at", result.stdout)
+
+    def test_remediation_queue_fixture(self):
+        item = {
+            "skill_id": "demo-skill",
+            "current_reference": "Luật cũ",
+            "verified_status": "superseded",
+            "verified_replacement": "Luật mới",
+            "affected_section": "references.yaml",
+            "risk": "high",
+            "recommended_action": "Review citation during skill migration.",
+            "evidence": [{"url": "https://vbpl.vn/example", "authority": "CSDL quốc gia về VBPL"}],
+            "status": "awaiting_skill_migration",
+        }
+        self.assertEqual(item["status"], "awaiting_skill_migration")
+        self.assertIn("evidence", item)
+
     def test_multiple_legal_references(self):
         root = self.with_repo()
         write_json(root / "legal" / "national.yaml", {"documents": [{"id": "doc-a", "status": "effective"}, {"id": "doc-b", "status": "pending_verification"}]})

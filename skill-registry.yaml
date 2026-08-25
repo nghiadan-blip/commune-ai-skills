@@ -139,7 +139,10 @@
       "migration_priority": "P0",
       "localization_required": true,
       "legal_verification_required": true,
-      "runtime_status": "legacy_runtime_needs_migration"
+      "runtime_status": "legacy_runtime_needs_migration",
+      "legal_triage_status": "legally_triaged_with_evidence",
+      "legal_triage_batch": "batch-01",
+      "legal_triaged_at": "2026-08-25"
     },
     {
       "id": "cap-phep-xay-dung-xa",
@@ -159,7 +162,10 @@
       "migration_priority": "P0",
       "localization_required": true,
       "legal_verification_required": true,
-      "runtime_status": "legacy_runtime_needs_migration"
+      "runtime_status": "legacy_runtime_needs_migration",
+      "legal_triage_status": "legally_triaged_with_evidence",
+      "legal_triage_batch": "batch-01",
+      "legal_triaged_at": "2026-08-25"
     },
     {
       "id": "cchc-chuyen-doi-so-xa",
@@ -319,7 +325,10 @@
       "migration_priority": "P0",
       "localization_required": true,
       "legal_verification_required": true,
-      "runtime_status": "legacy_runtime_needs_migration"
+      "runtime_status": "legacy_runtime_needs_migration",
+      "legal_triage_status": "legally_triaged_with_evidence",
+      "legal_triage_batch": "batch-01",
+      "legal_triaged_at": "2026-08-25"
     },
     {
       "id": "dau-tu-cong-xa",
@@ -339,7 +348,10 @@
       "migration_priority": "P0",
       "localization_required": true,
       "legal_verification_required": true,
-      "runtime_status": "legacy_runtime_needs_migration"
+      "runtime_status": "legacy_runtime_needs_migration",
+      "legal_triage_status": "legally_triaged_with_evidence",
+      "legal_triage_batch": "batch-01",
+      "legal_triaged_at": "2026-08-25"
     },
     {
       "id": "dich-vu-cong-ich-xa",
@@ -619,7 +631,10 @@
       "migration_priority": "P0",
       "localization_required": true,
       "legal_verification_required": true,
-      "runtime_status": "legacy_runtime_needs_migration"
+      "runtime_status": "legacy_runtime_needs_migration",
+      "legal_triage_status": "legally_triaged_with_evidence",
+      "legal_triage_batch": "batch-01",
+      "legal_triaged_at": "2026-08-25"
     },
     {
       "id": "phong-chong-te-nan-xa-hoi-xa",
@@ -699,7 +714,10 @@
       "migration_priority": "P0",
       "localization_required": true,
       "legal_verification_required": true,
-      "runtime_status": "legacy_runtime_needs_migration"
+      "runtime_status": "legacy_runtime_needs_migration",
+      "legal_triage_status": "legally_triaged_with_evidence",
+      "legal_triage_batch": "batch-01",
+      "legal_triaged_at": "2026-08-25"
     },
     {
       "id": "quan-ly-cong-thuong-xa",
@@ -759,7 +777,10 @@
       "migration_priority": "P0",
       "localization_required": true,
       "legal_verification_required": true,
-      "runtime_status": "legacy_runtime_needs_migration"
+      "runtime_status": "legacy_runtime_needs_migration",
+      "legal_triage_status": "legally_triaged_with_evidence",
+      "legal_triage_batch": "batch-01",
+      "legal_triaged_at": "2026-08-25"
     },
     {
       "id": "quan-ly-lam-nghiep-xa",
@@ -899,7 +920,10 @@
       "migration_priority": "P0",
       "localization_required": true,
       "legal_verification_required": true,
-      "runtime_status": "legacy_runtime_needs_migration"
+      "runtime_status": "legacy_runtime_needs_migration",
+      "legal_triage_status": "legally_triaged_with_evidence",
+      "legal_triage_batch": "batch-01",
+      "legal_triaged_at": "2026-08-25"
     },
     {
       "id": "tham-dinh-du-an-xay-dung-xa",
@@ -939,7 +963,10 @@
       "migration_priority": "P0",
       "localization_required": true,
       "legal_verification_required": true,
-      "runtime_status": "legacy_runtime_needs_migration"
+      "runtime_status": "legacy_runtime_needs_migration",
+      "legal_triage_status": "legally_triaged_with_evidence",
+      "legal_triage_batch": "batch-01",
+      "legal_triaged_at": "2026-08-25"
     },
     {
       "id": "thi-dua-khen-thuong-xa",
@@ -979,7 +1006,10 @@
       "migration_priority": "P0",
       "localization_required": true,
       "legal_verification_required": true,
-      "runtime_status": "legacy_runtime_needs_migration"
+      "runtime_status": "legacy_runtime_needs_migration",
+      "legal_triage_status": "legally_triaged_with_evidence",
+      "legal_triage_batch": "batch-01",
+      "legal_triaged_at": "2026-08-25"
     },
     {
       "id": "tu-phap-ho-tich-xa",

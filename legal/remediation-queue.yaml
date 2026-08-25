@@ -1,0 +1,651 @@
+{
+  "generated_at": "2026-08-25T11:24:27",
+  "items": [
+    {
+      "skill_id": "cap-giay-chung-nhan-qsd-dat",
+      "current_reference": "NĐ 102/2024",
+      "registry_id": "pending-nd-102-2024-c40da89517",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "cap-phep-xay-dung-xa",
+      "current_reference": "NĐ 102/2024",
+      "registry_id": "pending-nd-102-2024-c40da89517",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "dat-dai-xa",
+      "current_reference": "NĐ 102/2024",
+      "registry_id": "pending-nd-102-2024-c40da89517",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "cap-giay-chung-nhan-qsd-dat",
+      "current_reference": "NĐ 151/2025",
+      "registry_id": "pending-nd-151-2025-c06358a2e1",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "dat-dai-xa",
+      "current_reference": "NĐ 151/2025",
+      "registry_id": "pending-nd-151-2025-c06358a2e1",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "phan-cap-tham-quyen-xa",
+      "current_reference": "NĐ 151/2025",
+      "registry_id": "pending-nd-151-2025-c06358a2e1",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "cap-phep-xay-dung-xa",
+      "current_reference": "NĐ 102/2024/NĐ-CP",
+      "registry_id": "pending-nd-102-2024-nd-cp-74536d5d48",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "dat-dai-xa",
+      "current_reference": "NĐ 102/2024/NĐ-CP",
+      "registry_id": "pending-nd-102-2024-nd-cp-74536d5d48",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "tham-dinh-van-ban-ubnd-xa",
+      "current_reference": "NĐ 102/2024/NĐ-CP",
+      "registry_id": "pending-nd-102-2024-nd-cp-74536d5d48",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "cap-giay-chung-nhan-qsd-dat",
+      "current_reference": "Nghị định số 151/2025/NĐ-CP",
+      "registry_id": "pending-ngh-d-nh-s-151-2025-nd-cp-3d8429bffb",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "quan-ly-khoang-san-nghia-lam",
+      "current_reference": "Nghị định số 193/2025/NĐ-CP",
+      "registry_id": "pending-ngh-d-nh-s-193-2025-nd-cp-d035932921",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=178259&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 193/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "quan-ly-khoang-san-nghia-lam",
+      "current_reference": "NĐ 193/2025",
+      "registry_id": "pending-nd-193-2025-ef400c1a38",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=178259&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 193/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "phan-cap-tham-quyen-xa",
+      "current_reference": "Luật Đầu tư công",
+      "registry_id": "pending-lu-t-d-u-t-c-ng-86b2457457",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Luật Đầu tư công số 58/2024/QH15"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "tai-chinh-ngan-sach-xa",
+      "current_reference": "Luật Đầu tư công",
+      "registry_id": "pending-lu-t-d-u-t-c-ng-86b2457457",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Luật Đầu tư công số 58/2024/QH15"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "tham-dinh-van-ban-ubnd-xa",
+      "current_reference": "Luật Đầu tư công",
+      "registry_id": "pending-lu-t-d-u-t-c-ng-86b2457457",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Luật Đầu tư công số 58/2024/QH15"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "cap-giay-chung-nhan-qsd-dat",
+      "current_reference": "NĐ 101/2024",
+      "registry_id": "pending-nd-101-2024-963310a284",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=169361&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 101/2024/NĐ-CP về điều tra cơ bản đất đai, đăng ký, cấp giấy chứng nhận và hệ thống thông tin đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "dat-dai-xa",
+      "current_reference": "NĐ 101/2024",
+      "registry_id": "pending-nd-101-2024-963310a284",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=169361&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 101/2024/NĐ-CP về điều tra cơ bản đất đai, đăng ký, cấp giấy chứng nhận và hệ thống thông tin đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "quan-ly-can-bo-cong-chuc-xa",
+      "current_reference": "NĐ 33/2023",
+      "registry_id": "pending-nd-33-2023-76bdaff011",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/bonoivu/Pages/vbpq-thuoctinh.aspx?ItemID=160852&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 33/2023/NĐ-CP về cán bộ, công chức cấp xã và người hoạt động không chuyên trách"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "cap-giay-chung-nhan-qsd-dat",
+      "current_reference": "Nghị định số 102/2024/NĐ-CP",
+      "registry_id": "pending-ngh-d-nh-s-102-2024-nd-cp-fbd500f267",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "tham-dinh-van-ban-ubnd-xa",
+      "current_reference": "Nghị định số 102/2024/NĐ-CP",
+      "registry_id": "pending-ngh-d-nh-s-102-2024-nd-cp-fbd500f267",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "dat-dai-xa",
+      "current_reference": "NĐ 101/2024/NĐ-CP",
+      "registry_id": "pending-nd-101-2024-nd-cp-d15c8a9329",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=169361&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 101/2024/NĐ-CP về điều tra cơ bản đất đai, đăng ký, cấp giấy chứng nhận và hệ thống thông tin đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "tham-dinh-van-ban-ubnd-xa",
+      "current_reference": "Nghị định 102/2024",
+      "registry_id": "pending-ngh-d-nh-102-2024-576acc01e1",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "cap-giay-chung-nhan-qsd-dat",
+      "current_reference": "Nghị định 151/2025/NĐ-CP",
+      "registry_id": "pending-ngh-d-nh-151-2025-nd-cp-496a4a8fa6",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "dat-dai-xa",
+      "current_reference": "Luật Đất đai — đây là văn bản mới nhất (sau NĐ 151/2025)",
+      "registry_id": "pending-lu-t-d-t-dai-d-y-l-v-n-b-n-m-i-nh-t-sau-nd-151-2025-b31e89e57b",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "tai-chinh-ngan-sach-xa",
+      "current_reference": "Luật Đầu tư công 2024",
+      "registry_id": "pending-lu-t-d-u-t-c-ng-2024-991146a113",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Luật Đầu tư công số 58/2024/QH15"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "dau-tu-cong-xa",
+      "current_reference": "Luật Đầu tư công 2024 (sửa đổi bởi Luật 90/2025/QH15)",
+      "registry_id": "pending-lu-t-d-u-t-c-ng-2024-s-a-d-i-b-i-lu-t-90-2025-qh15-cd2f72816f",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Luật Đầu tư công số 58/2024/QH15"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "tai-chinh-ngan-sach-xa",
+      "current_reference": "Luật Đầu tư công 39/2019/QH14",
+      "registry_id": "pending-lu-t-d-u-t-c-ng-39-2019-qh14-0ca5e8c9cb",
+      "verified_status": "superseded",
+      "verified_replacement": "Luật Đầu tư công số 58/2024/QH15",
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "high",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=137415&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Luật Đầu tư công số 39/2019/QH14"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "tai-chinh-ngan-sach-xa",
+      "current_reference": "Luật Đầu tư công 58/2024/QH15",
+      "registry_id": "pending-lu-t-d-u-t-c-ng-58-2024-qh15-ceae353c9d",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Luật Đầu tư công số 58/2024/QH15"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "tham-dinh-van-ban-ubnd-xa",
+      "current_reference": "Luật ĐTC 58/2024/QH15",
+      "registry_id": "pending-lu-t-dtc-58-2024-qh15-73f82ddd67",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Luật Đầu tư công số 58/2024/QH15"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "tai-chinh-ngan-sach-xa",
+      "current_reference": "Luật NSNN 83/2015/QH13",
+      "registry_id": "pending-lu-t-nsnn-83-2015-qh13-820e931491",
+      "verified_status": "superseded",
+      "verified_replacement": "Luật Ngân sách nhà nước số 89/2025/QH15",
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "high",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=95950&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Luật Ngân sách nhà nước số 83/2015/QH13"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "dat-dai-xa",
+      "current_reference": "NĐ 151/2025/NĐ-CP",
+      "registry_id": "pending-nd-151-2025-nd-cp-077c0a2e5a",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "cap-giay-chung-nhan-qsd-dat",
+      "current_reference": "Nghị định 151/2025",
+      "registry_id": "pending-ngh-d-nh-151-2025-2607c84849",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "quan-ly-khoang-san-nghia-lam",
+      "current_reference": "Nghị định 193/2025",
+      "registry_id": "pending-ngh-d-nh-193-2025-72fcdb92fc",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=178259&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 193/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "cap-giay-chung-nhan-qsd-dat",
+      "current_reference": "Nghị định số 101/2024/NĐ-CP",
+      "registry_id": "pending-ngh-d-nh-s-101-2024-nd-cp-d26c2187c6",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "affected_section": "references.yaml or cited workflow section",
+      "risk": "medium",
+      "recommended_action": "Review the exact cited article/clause during skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=169361&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "title": "Nghị định 101/2024/NĐ-CP về điều tra cơ bản đất đai, đăng ký, cấp giấy chứng nhận và hệ thống thông tin đất đai"
+        }
+      ],
+      "status": "awaiting_skill_migration"
+    }
+  ]
+}

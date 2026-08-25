@@ -32,6 +32,7 @@ LEGAL_STATUSES = {
 }
 
 SEMVER_PATTERN = re.compile(r"^\d+\.\d+\.\d+$")
+URL_PATTERN = re.compile(r"^https?://[^\s]+$")
 
 
 def load_data(path: Path) -> dict:
@@ -179,6 +180,89 @@ def validate_duplicate_ids(skills: list[dict]) -> list[dict]:
     return findings
 
 
+def validate_legal_registry(root: Path) -> list[dict]:
+    findings = []
+    registry = load_registry(root)
+    required = {
+        "status",
+        "verified_at",
+        "verified_by",
+        "source_url",
+        "source_title",
+        "source_authority",
+        "accessed_at",
+        "evidence_type",
+        "effective_from",
+        "effective_to",
+        "superseded_by",
+        "supersedes",
+        "notes",
+    }
+    for doc_id, doc in sorted(registry.items()):
+        status = doc.get("status", "unknown")
+        if status not in LEGAL_STATUSES:
+            findings.append(
+                {
+                    "severity": "HIGH",
+                    "type": "invalid_legal_status",
+                    "legal_document": doc_id,
+                    "message": f"Invalid Legal Registry status: {status}",
+                }
+            )
+        if status in {"pending_verification", "unknown"}:
+            continue
+        verification = doc.get("verification")
+        if not isinstance(verification, dict):
+            findings.append(
+                {
+                    "severity": "HIGH",
+                    "type": "verified_record_missing_provenance",
+                    "legal_document": doc_id,
+                    "message": "Verified legal record must include a verification object.",
+                }
+            )
+            continue
+        missing = sorted(key for key in required if key not in verification)
+        if missing:
+            findings.append(
+                {
+                    "severity": "HIGH",
+                    "type": "verified_record_missing_provenance",
+                    "legal_document": doc_id,
+                    "message": "Missing verification fields: " + ", ".join(missing),
+                }
+            )
+        source_url = verification.get("source_url")
+        if not source_url or not URL_PATTERN.match(str(source_url)):
+            findings.append(
+                {
+                    "severity": "HIGH",
+                    "type": "invalid_source_url",
+                    "legal_document": doc_id,
+                    "message": "Verified legal record must include a valid source_url.",
+                }
+            )
+        if not verification.get("accessed_at"):
+            findings.append(
+                {
+                    "severity": "HIGH",
+                    "type": "verified_record_missing_accessed_at",
+                    "legal_document": doc_id,
+                    "message": "Verified legal record must include accessed_at.",
+                }
+            )
+        if status == "superseded" and not (verification.get("superseded_by") or doc.get("superseded_by")):
+            findings.append(
+                {
+                    "severity": "HIGH",
+                    "type": "superseded_without_replacement_evidence",
+                    "legal_document": doc_id,
+                    "message": "Superseded records must identify verified replacement evidence.",
+                }
+            )
+    return findings
+
+
 def extract_inline_reference_ids(skill_md: Path) -> list[str]:
     if not skill_md.exists():
         return []
@@ -257,6 +341,19 @@ def legal_findings(root: Path, review_days: int = 180) -> dict:
                         "action": "Review verified replacement chain; do not auto-edit citations.",
                     }
                 )
+            elif status == "partially_effective":
+                severity = "HIGH" if row.get("risk_level") == "high" else "MEDIUM"
+                affected_skills.add(row["id"])
+                findings.append(
+                    {
+                        "severity": severity,
+                        "skill": row["id"],
+                        "legal_document": ref_id,
+                        "status": status,
+                        "replacement": "PARTIAL_REVIEW_REQUIRED",
+                        "action": "Check the cited article or clause before relying on this citation.",
+                    }
+                )
             elif status in {"pending_verification", "unknown"}:
                 affected_skills.add(row["id"])
                 findings.append(
@@ -332,6 +429,7 @@ def validate(root: Path) -> int:
                 findings.append({"severity": "MEDIUM", "type": "missing_test", "skill": path.name, "message": f"tests/{test_name} is missing"})
     findings.extend(validate_dependencies(skills))
     findings.extend(validate_duplicate_ids(skills))
+    findings.extend(validate_legal_registry(root))
     legal = legal_findings(root)["findings"]
     findings.extend({"type": "legal", "message": item["action"], **item} for item in legal)
 
@@ -367,6 +465,7 @@ def legal_audit(root: Path, report_date: str | None = None, create_issue: bool =
         f"- Effective: {status_counts.get('effective', 0)}",
         f"- Expired: {status_counts.get('expired', 0)}",
         f"- Superseded: {status_counts.get('superseded', 0)}",
+        f"- Partially effective: {status_counts.get('partially_effective', 0)}",
         f"- Pending verification: {status_counts.get('pending_verification', 0)}",
         f"- Unknown: {status_counts.get('unknown', 0)}",
         f"- Missing registry: {status_counts.get('missing_registry', 0)}",
