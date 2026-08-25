@@ -8,6 +8,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "commune_skills.py"
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from citation_resolver import parse_citation, queue_bucket, rank_candidates  # noqa: E402
 
 
 def write_json(path: Path, data: dict) -> None:
@@ -368,6 +371,91 @@ class CommuneSkillsTests(unittest.TestCase):
         }
         self.assertEqual(len(canonical["sources"]), 2)
         self.assertTrue(all(source["accessed_at"] for source in canonical["sources"]))
+
+    def test_nd_102_does_not_match_law(self):
+        parsed = parse_citation("NĐ 102")
+        candidates, _ = rank_candidates(
+            parsed,
+            [
+                {"canonical_id": "law-land", "document_type": "law", "document_number": "31/2024/QH"},
+                {"canonical_id": "decree-102", "document_type": "decree", "document_number": "102/2024/NĐ-CP"},
+            ],
+            ["dat-dai-xa"],
+        )
+        self.assertTrue(all(candidate["document_type"] == "decree" for candidate in candidates))
+        self.assertNotIn("law-land", [candidate["canonical_id"] for candidate in candidates])
+
+    def test_luat_dd_does_not_match_decree(self):
+        parsed = parse_citation("Luật ĐĐ")
+        candidates, _ = rank_candidates(
+            parsed,
+            [
+                {"canonical_id": "decree-102", "document_type": "decree", "document_number": "102/2024/NĐ-CP"},
+                {"canonical_id": "law-land", "document_type": "law", "document_number": "31/2024/QH"},
+            ],
+            ["dat-dai-xa"],
+        )
+        self.assertTrue(all(candidate["document_type"] == "law" for candidate in candidates))
+
+    def test_exact_decree_citation(self):
+        parsed = parse_citation("102/2024/NĐ-CP")
+        self.assertEqual(parsed.document_type, "decree")
+        self.assertEqual(parsed.number, "102")
+        self.assertEqual(parsed.year, "2024")
+
+    def test_missing_year_is_ambiguous(self):
+        parsed = parse_citation("NĐ 102")
+        self.assertEqual(parsed.resolution_status, "ambiguous")
+        self.assertIn("missing year", parsed.reasons)
+
+    def test_same_number_different_document_type(self):
+        parsed = parse_citation("NĐ 102/2024")
+        candidates, _ = rank_candidates(
+            parsed,
+            [
+                {"canonical_id": "law-102", "document_type": "law", "document_number": "102/2024/QH"},
+                {"canonical_id": "decree-102", "document_type": "decree", "document_number": "102/2024/NĐ-CP"},
+            ],
+            [],
+        )
+        self.assertEqual([candidate["canonical_id"] for candidate in candidates], ["decree-102"])
+
+    def test_same_number_different_year(self):
+        parsed = parse_citation("NĐ 102/2024")
+        candidates, _ = rank_candidates(
+            parsed,
+            [
+                {"canonical_id": "decree-2023", "document_type": "decree", "document_number": "102/2023/NĐ-CP"},
+                {"canonical_id": "decree-2024", "document_type": "decree", "document_number": "102/2024/NĐ-CP"},
+            ],
+            [],
+        )
+        self.assertEqual([candidate["canonical_id"] for candidate in candidates], ["decree-2024"])
+
+    def test_local_qd_missing_authority(self):
+        parsed = parse_citation("QĐ 676")
+        self.assertEqual(queue_bucket(parsed, []), "INSUFFICIENT_CONTEXT")
+        self.assertIn("missing issuing authority", parsed.reasons)
+
+    def test_confidence_scoring(self):
+        parsed = parse_citation("102/2024/NĐ-CP")
+        candidates, _ = rank_candidates(parsed, [{"canonical_id": "decree-102", "document_type": "decree", "document_number": "102/2024/NĐ-CP"}], [])
+        self.assertGreaterEqual(candidates[0]["confidence"]["score"], 0.95)
+        self.assertEqual(candidates[0]["confidence"]["level"], "high")
+
+    def test_context_ranking(self):
+        parsed = parse_citation("NĐ 102/2024")
+        candidates, _ = rank_candidates(
+            parsed,
+            [{"canonical_id": "decree-102", "document_type": "decree", "document_number": "102/2024/NĐ-CP", "verification": {"source_title": "Nghị định quy định về đất đai"}}],
+            ["dat-dai-xa"],
+        )
+        self.assertIn("skill context", " ".join(candidates[0]["confidence"]["reasons"]))
+
+    def test_unresolved_citation(self):
+        parsed = parse_citation("văn bản nội bộ")
+        self.assertEqual(parsed.resolution_status, "ambiguous")
+        self.assertEqual(queue_bucket(parsed, []), "MANUAL_REVIEW")
 
     def test_multiple_legal_references(self):
         root = self.with_repo()

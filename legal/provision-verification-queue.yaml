@@ -1,0 +1,392 @@
+{
+  "generated_at": "2026-08-25T12:58:07",
+  "items": [
+    {
+      "skill_id": [
+        "cap-giay-chung-nhan-qsd-dat",
+        "cap-phep-xay-dung-xa",
+        "dat-dai-xa"
+      ],
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-nd-102-2024-c40da89517"
+    },
+    {
+      "skill_id": [
+        "cap-giay-chung-nhan-qsd-dat",
+        "dat-dai-xa",
+        "phan-cap-tham-quyen-xa",
+        "quan-ly-nong-nghiep-xa"
+      ],
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-nd-151-2025-c06358a2e1"
+    },
+    {
+      "skill_id": [
+        "cap-phep-xay-dung-xa",
+        "dat-dai-xa",
+        "tham-dinh-van-ban-ubnd-xa",
+        "tu-van-phap-luat"
+      ],
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-nd-102-2024-nd-cp-74536d5d48"
+    },
+    {
+      "skill_id": [
+        "cap-giay-chung-nhan-qsd-dat"
+      ],
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-ngh-d-nh-s-151-2025-nd-cp-3d8429bffb"
+    },
+    {
+      "skill_id": [
+        "quan-ly-khoang-san-nghia-lam"
+      ],
+      "canonical_document": "canon-decree-193-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-ngh-d-nh-s-193-2025-nd-cp-d035932921"
+    },
+    {
+      "skill_id": [
+        "quan-ly-khoang-san-nghia-lam"
+      ],
+      "canonical_document": "canon-decree-193-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-nd-193-2025-ef400c1a38"
+    },
+    {
+      "skill_id": [
+        "phan-cap-tham-quyen-xa",
+        "tai-chinh-ngan-sach-xa",
+        "tham-dinh-van-ban-ubnd-xa"
+      ],
+      "canonical_document": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-lu-t-d-u-t-c-ng-86b2457457"
+    },
+    {
+      "skill_id": [
+        "cap-giay-chung-nhan-qsd-dat",
+        "dat-dai-xa",
+        "tu-van-phap-luat"
+      ],
+      "canonical_document": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-nd-101-2024-963310a284"
+    },
+    {
+      "skill_id": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "canonical_document": "canon-decree-33-2023-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-nd-33-2023-76bdaff011"
+    },
+    {
+      "skill_id": [
+        "cap-giay-chung-nhan-qsd-dat",
+        "tham-dinh-van-ban-ubnd-xa"
+      ],
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-ngh-d-nh-s-102-2024-nd-cp-fbd500f267"
+    },
+    {
+      "skill_id": [
+        "dat-dai-xa"
+      ],
+      "canonical_document": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-nd-101-2024-nd-cp-d15c8a9329"
+    },
+    {
+      "skill_id": [
+        "tham-dinh-van-ban-ubnd-xa"
+      ],
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-ngh-d-nh-102-2024-576acc01e1"
+    },
+    {
+      "skill_id": [
+        "cap-giay-chung-nhan-qsd-dat"
+      ],
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-ngh-d-nh-151-2025-nd-cp-496a4a8fa6"
+    },
+    {
+      "skill_id": [
+        "dat-dai-xa"
+      ],
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-lu-t-d-t-dai-d-y-l-v-n-b-n-m-i-nh-t-sau-nd-151-2025-b31e89e57b"
+    },
+    {
+      "skill_id": [
+        "tai-chinh-ngan-sach-xa"
+      ],
+      "canonical_document": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-lu-t-d-u-t-c-ng-2024-991146a113"
+    },
+    {
+      "skill_id": [
+        "dau-tu-cong-xa"
+      ],
+      "canonical_document": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-lu-t-d-u-t-c-ng-2024-s-a-d-i-b-i-lu-t-90-2025-qh15-cd2f72816f"
+    },
+    {
+      "skill_id": [
+        "tai-chinh-ngan-sach-xa"
+      ],
+      "canonical_document": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-lu-t-d-u-t-c-ng-58-2024-qh15-ceae353c9d"
+    },
+    {
+      "skill_id": [
+        "tham-dinh-van-ban-ubnd-xa"
+      ],
+      "canonical_document": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-lu-t-dtc-58-2024-qh15-73f82ddd67"
+    },
+    {
+      "skill_id": [
+        "dat-dai-xa"
+      ],
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-nd-151-2025-nd-cp-077c0a2e5a"
+    },
+    {
+      "skill_id": [
+        "cap-giay-chung-nhan-qsd-dat"
+      ],
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-ngh-d-nh-151-2025-2607c84849"
+    },
+    {
+      "skill_id": [
+        "quan-ly-khoang-san-nghia-lam"
+      ],
+      "canonical_document": "canon-decree-193-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-ngh-d-nh-193-2025-72fcdb92fc"
+    },
+    {
+      "skill_id": [
+        "cap-giay-chung-nhan-qsd-dat"
+      ],
+      "canonical_document": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "unknown",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "amending document and article-level effect",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-ngh-d-nh-s-101-2024-nd-cp-d26c2187c6"
+    }
+  ]
+}

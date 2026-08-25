@@ -96,6 +96,18 @@ def load_ambiguous_citations(root: Path) -> list[dict]:
     return load_data(root / "legal" / "ambiguous-citations.yaml").get("items", [])
 
 
+def load_normalized_citations(root: Path) -> list[dict]:
+    return load_data(root / "legal" / "normalized-citations.yaml").get("items", [])
+
+
+def load_resolution_queues(root: Path) -> dict:
+    return load_data(root / "legal" / "citation-resolution-queue.yaml").get("queues", {})
+
+
+def load_provision_queue(root: Path) -> list[dict]:
+    return load_data(root / "legal" / "provision-verification-queue.yaml").get("items", [])
+
+
 def inventory(root: Path) -> list[dict]:
     rows = []
     for path in skill_dirs(root):
@@ -485,6 +497,66 @@ def legal_findings(root: Path, review_days: int = 180) -> dict:
                     "status": "ambiguous_citation",
                     "replacement": "CANDIDATE_ONLY",
                     "action": "Resolve ambiguous citation with official source and local context.",
+                }
+            )
+
+    for item in load_normalized_citations(root):
+        normalized = item.get("normalized", {})
+        if normalized.get("malformed"):
+            for skill_id in item.get("affected_skills", []):
+                affected_skills.add(skill_id)
+                findings.append(
+                    {
+                        "severity": "MEDIUM",
+                        "skill": skill_id,
+                        "legal_document": item.get("raw_citation", "UNKNOWN"),
+                        "status": "malformed_citation",
+                        "replacement": "NONE",
+                        "action": "Clean citation text before legal verification.",
+                    }
+                )
+        raw_type = normalized.get("document_type")
+        wrong_candidates = [candidate for candidate in item.get("candidate_documents", []) if raw_type and candidate.get("document_type") != raw_type]
+        if wrong_candidates:
+            for skill_id in item.get("affected_skills", []):
+                affected_skills.add(skill_id)
+                findings.append(
+                    {
+                        "severity": "HIGH",
+                        "skill": skill_id,
+                        "legal_document": item.get("raw_citation", "UNKNOWN"),
+                        "status": "wrong_type_candidate",
+                        "replacement": "NONE",
+                        "action": "Remove candidate documents with mismatched document type.",
+                    }
+                )
+
+    for item in load_resolution_queues(root).get("INSUFFICIENT_CONTEXT", []):
+        if item.get("confidence", {}).get("level") == "low":
+            for skill_id in item.get("affected_skills", []):
+                affected_skills.add(skill_id)
+                findings.append(
+                    {
+                        "severity": "MEDIUM",
+                        "skill": skill_id,
+                        "legal_document": item.get("raw_citation", "UNKNOWN"),
+                        "status": "unresolved_high_risk_citation" if item.get("occurrence_count", 0) >= 5 else "unresolved_citation",
+                        "replacement": "NONE",
+                        "action": "Add year, authority, and official source before verification.",
+                    }
+                )
+
+    for item in load_provision_queue(root):
+        for skill_id in item.get("skill_id", []):
+            affected_skills.add(skill_id)
+            findings.append(
+                {
+                    "severity": "HIGH" if item.get("risk") == "high" else "MEDIUM",
+                    "skill": skill_id,
+                    "legal_document": item.get("canonical_document") or item.get("source_mapping") or "UNKNOWN",
+                    "status": "provision_needing_review",
+                    "replacement": ", ".join(item.get("amendment_candidate", [])) or "NONE",
+                    "action": "Verify provision-level effect separately from document-level status.",
                 }
             )
     return {

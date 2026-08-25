@@ -1,0 +1,4861 @@
+{
+  "generated_at": "2026-08-25T12:58:07",
+  "items": [
+    {
+      "raw_citation": "NĐ 102",
+      "normalized": {
+        "document_type": "decree",
+        "number": "102",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "102/2024/NĐ-CP",
+          "document_type": "decree",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.85,
+            "level": "medium",
+            "reasons": [
+              "document type matches",
+              "number matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "resolution_status": "candidate_ranked",
+      "confidence": {
+        "score": 0.85,
+        "level": "medium",
+        "reasons": [
+          "document type matches",
+          "number matches",
+          "skill context does not confirm field"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 24
+    },
+    {
+      "raw_citation": "QĐ 210/QĐ-UBND",
+      "normalized": {
+        "document_type": "decision",
+        "number": "210",
+        "year": null,
+        "authority": "local_people_committee",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dieu-hanh-dang-uy-xa",
+          "dieu-hanh-ubnd-xa",
+          "giai-quyet-kien-nghi-cu-tri-xa",
+          "tham-dinh-van-ban-ubnd-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "dieu-hanh-dang-uy-xa",
+        "dieu-hanh-ubnd-xa",
+        "giai-quyet-kien-nghi-cu-tri-xa",
+        "tham-dinh-van-ban-ubnd-xa"
+      ],
+      "occurrence_count": 14
+    },
+    {
+      "raw_citation": "QĐ 676",
+      "normalized": {
+        "document_type": "decision",
+        "number": "676",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "cap-giay-chung-nhan-qsd-dat",
+          "dat-dai-xa",
+          "phan-cap-tham-quyen-xa",
+          "quan-he-cap-tren-ubnd-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "cap-giay-chung-nhan-qsd-dat",
+        "dat-dai-xa",
+        "phan-cap-tham-quyen-xa",
+        "quan-he-cap-tren-ubnd-xa"
+      ],
+      "occurrence_count": 13
+    },
+    {
+      "raw_citation": "QĐ 27/2026",
+      "normalized": {
+        "document_type": "decision",
+        "number": "27",
+        "year": "2026",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "quan-ly-can-bo-cong-chuc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 12
+    },
+    {
+      "raw_citation": "QĐ 30/2026",
+      "normalized": {
+        "document_type": "decision",
+        "number": "30",
+        "year": "2026",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 12
+    },
+    {
+      "raw_citation": "CV 6806",
+      "normalized": {
+        "document_type": "official_letter",
+        "number": "6806",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "ban-giao-ho-so-sap-xep-giao-duc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "ban-giao-ho-so-sap-xep-giao-duc-xa"
+      ],
+      "occurrence_count": 11
+    },
+    {
+      "raw_citation": "Luật ĐĐ)",
+      "normalized": {
+        "document_type": "law",
+        "number": null,
+        "year": null,
+        "authority": "national_assembly",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "02/2011/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "25/2018/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "31/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "39/2019/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "54/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "58/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "83/2015/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "89/2025/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "resolution_status": "candidate_ranked",
+      "confidence": {
+        "score": 0.6,
+        "level": "low",
+        "reasons": [
+          "document type matches",
+          "skill context does not confirm field"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 11
+    },
+    {
+      "raw_citation": "QĐ 28/2026",
+      "normalized": {
+        "document_type": "decision",
+        "number": "28",
+        "year": "2026",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "quan-ly-can-bo-cong-chuc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 11
+    },
+    {
+      "raw_citation": "QĐ 676/QĐ-UBND",
+      "normalized": {
+        "document_type": "decision",
+        "number": "676",
+        "year": null,
+        "authority": "local_people_committee",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "cap-giay-chung-nhan-qsd-dat",
+          "dat-dai-xa",
+          "phan-cap-tham-quyen-xa",
+          "quy-hoach-xay-dung-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "cap-giay-chung-nhan-qsd-dat",
+        "dat-dai-xa",
+        "phan-cap-tham-quyen-xa",
+        "quy-hoach-xay-dung-xa"
+      ],
+      "occurrence_count": 11
+    },
+    {
+      "raw_citation": "Luật ĐĐ",
+      "normalized": {
+        "document_type": "law",
+        "number": null,
+        "year": null,
+        "authority": "national_assembly",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "cap-giay-chung-nhan-qsd-dat",
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "02/2011/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "25/2018/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "31/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "39/2019/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "54/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "58/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "83/2015/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "89/2025/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "resolution_status": "candidate_ranked",
+      "confidence": {
+        "score": 0.6,
+        "level": "low",
+        "reasons": [
+          "document type matches",
+          "skill context does not confirm field"
+        ]
+      },
+      "affected_skills": [
+        "cap-giay-chung-nhan-qsd-dat",
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 10
+    },
+    {
+      "raw_citation": "QĐ 81/2025",
+      "normalized": {
+        "document_type": "decision",
+        "number": "81",
+        "year": "2025",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "thi-dua-khen-thuong-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "thi-dua-khen-thuong-xa"
+      ],
+      "occurrence_count": 10
+    },
+    {
+      "raw_citation": "QĐ 86",
+      "normalized": {
+        "document_type": "decision",
+        "number": "86",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dieu-hanh-dang-uy-xa",
+          "phan-cap-tham-quyen-xa",
+          "quan-he-cap-tren-ubnd-xa",
+          "quan-ly-can-bo-cong-chuc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dieu-hanh-dang-uy-xa",
+        "phan-cap-tham-quyen-xa",
+        "quan-he-cap-tren-ubnd-xa",
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 10
+    },
+    {
+      "raw_citation": "QĐ 41/2026",
+      "normalized": {
+        "document_type": "decision",
+        "number": "41",
+        "year": "2026",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "tai-chinh-ngan-sach-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "tai-chinh-ngan-sach-xa"
+      ],
+      "occurrence_count": 9
+    },
+    {
+      "raw_citation": "QĐ 86/2025",
+      "normalized": {
+        "document_type": "decision",
+        "number": "86",
+        "year": "2025",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "quan-ly-can-bo-cong-chuc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 8
+    },
+    {
+      "raw_citation": "QĐ 87/2025",
+      "normalized": {
+        "document_type": "decision",
+        "number": "87",
+        "year": "2025",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "quan-ly-can-bo-cong-chuc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 8
+    },
+    {
+      "raw_citation": "Luật ĐTC",
+      "normalized": {
+        "document_type": "law",
+        "number": null,
+        "year": null,
+        "authority": "national_assembly",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dau-tu-cong-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "02/2011/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "25/2018/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "31/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "39/2019/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "54/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "58/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "83/2015/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "89/2025/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "resolution_status": "candidate_ranked",
+      "confidence": {
+        "score": 0.6,
+        "level": "low",
+        "reasons": [
+          "document type matches",
+          "skill context does not confirm field"
+        ]
+      },
+      "affected_skills": [
+        "dau-tu-cong-xa"
+      ],
+      "occurrence_count": 6
+    },
+    {
+      "raw_citation": "NĐ 101",
+      "normalized": {
+        "document_type": "decree",
+        "number": "101",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "101/2024/NĐ-CP",
+          "document_type": "decree",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.85,
+            "level": "medium",
+            "reasons": [
+              "document type matches",
+              "number matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "resolution_status": "candidate_ranked",
+      "confidence": {
+        "score": 0.85,
+        "level": "medium",
+        "reasons": [
+          "document type matches",
+          "number matches",
+          "skill context does not confirm field"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 6
+    },
+    {
+      "raw_citation": "NĐ 226",
+      "normalized": {
+        "document_type": "decree",
+        "number": "226",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-decree-226-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "226/2025/NĐ-CP",
+          "document_type": "decree",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.85,
+            "level": "medium",
+            "reasons": [
+              "document type matches",
+              "number matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "resolution_status": "candidate_ranked",
+      "confidence": {
+        "score": 0.85,
+        "level": "medium",
+        "reasons": [
+          "document type matches",
+          "number matches",
+          "skill context does not confirm field"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 6
+    },
+    {
+      "raw_citation": "NĐ 88",
+      "normalized": {
+        "document_type": "decree",
+        "number": "88",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 6
+    },
+    {
+      "raw_citation": "NĐ 151",
+      "normalized": {
+        "document_type": "decree",
+        "number": "151",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "151/2025/NĐ-CP",
+          "document_type": "decree",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.85,
+            "level": "medium",
+            "reasons": [
+              "document type matches",
+              "number matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "resolution_status": "candidate_ranked",
+      "confidence": {
+        "score": 0.85,
+        "level": "medium",
+        "reasons": [
+          "document type matches",
+          "number matches",
+          "skill context does not confirm field"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 5
+    },
+    {
+      "raw_citation": "QĐ 31/2026",
+      "normalized": {
+        "document_type": "decision",
+        "number": "31",
+        "year": "2026",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 5
+    },
+    {
+      "raw_citation": "QĐ 32/2026",
+      "normalized": {
+        "document_type": "decision",
+        "number": "32",
+        "year": "2026",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "cap-phep-xay-dung-xa",
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "cap-phep-xay-dung-xa",
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 5
+    },
+    {
+      "raw_citation": "CV 2986",
+      "normalized": {
+        "document_type": "official_letter",
+        "number": "2986",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "sap-xep-nhan-su-giao-duc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "sap-xep-nhan-su-giao-duc-xa"
+      ],
+      "occurrence_count": 4
+    },
+    {
+      "raw_citation": "luật CC",
+      "normalized": {
+        "document_type": "law",
+        "number": null,
+        "year": null,
+        "authority": "national_assembly",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "quan-ly-can-bo-cong-chuc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "02/2011/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "25/2018/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "31/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "39/2019/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "54/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "58/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "83/2015/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "89/2025/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "resolution_status": "candidate_ranked",
+      "confidence": {
+        "score": 0.6,
+        "level": "low",
+        "reasons": [
+          "document type matches",
+          "skill context does not confirm field"
+        ]
+      },
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 4
+    },
+    {
+      "raw_citation": "NĐ 145",
+      "normalized": {
+        "document_type": "decree",
+        "number": "145",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "quy-hoach-xay-dung-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "quy-hoach-xay-dung-xa"
+      ],
+      "occurrence_count": 4
+    },
+    {
+      "raw_citation": "NĐ 71",
+      "normalized": {
+        "document_type": "decree",
+        "number": "71",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 4
+    },
+    {
+      "raw_citation": "QĐ 30",
+      "normalized": {
+        "document_type": "decision",
+        "number": "30",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 4
+    },
+    {
+      "raw_citation": "CV 4168",
+      "normalized": {
+        "document_type": "official_letter",
+        "number": "4168",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "tham-dinh-van-ban-ubnd-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "tham-dinh-van-ban-ubnd-xa"
+      ],
+      "occurrence_count": 3
+    },
+    {
+      "raw_citation": "luật CB",
+      "normalized": {
+        "document_type": "law",
+        "number": null,
+        "year": null,
+        "authority": "national_assembly",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "quan-ly-can-bo-cong-chuc-xa",
+          "tiep-cong-dan-khieu-nai-to-cao"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "02/2011/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "25/2018/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "31/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "39/2019/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "54/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "58/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "83/2015/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "89/2025/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "resolution_status": "candidate_ranked",
+      "confidence": {
+        "score": 0.6,
+        "level": "low",
+        "reasons": [
+          "document type matches",
+          "skill context does not confirm field"
+        ]
+      },
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa",
+        "tiep-cong-dan-khieu-nai-to-cao"
+      ],
+      "occurrence_count": 3
+    },
+    {
+      "raw_citation": "Luật NSNN",
+      "normalized": {
+        "document_type": "law",
+        "number": null,
+        "year": null,
+        "authority": "national_assembly",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa",
+          "tai-chinh-ngan-sach-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "02/2011/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "25/2018/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "31/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "39/2019/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "54/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "58/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "83/2015/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "89/2025/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "resolution_status": "candidate_ranked",
+      "confidence": {
+        "score": 0.6,
+        "level": "low",
+        "reasons": [
+          "document type matches",
+          "skill context does not confirm field"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa",
+        "tai-chinh-ngan-sach-xa"
+      ],
+      "occurrence_count": 3
+    },
+    {
+      "raw_citation": "NĐ 120",
+      "normalized": {
+        "document_type": "decree",
+        "number": "120",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 3
+    },
+    {
+      "raw_citation": "NQ 15",
+      "normalized": {
+        "document_type": "resolution",
+        "number": "15",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "giai-quyet-kien-nghi-cu-tri-xa",
+          "tiep-cong-dan-khieu-nai-to-cao"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "giai-quyet-kien-nghi-cu-tri-xa",
+        "tiep-cong-dan-khieu-nai-to-cao"
+      ],
+      "occurrence_count": 3
+    },
+    {
+      "raw_citation": "NQ 15/2025",
+      "normalized": {
+        "document_type": "resolution",
+        "number": "15",
+        "year": "2025",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "tai-chinh-ngan-sach-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "tai-chinh-ngan-sach-xa"
+      ],
+      "occurrence_count": 3
+    },
+    {
+      "raw_citation": "QĐ 3380",
+      "normalized": {
+        "document_type": "decision",
+        "number": "3380",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 3
+    },
+    {
+      "raw_citation": "QĐ 72/2025",
+      "normalized": {
+        "document_type": "decision",
+        "number": "72",
+        "year": "2025",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 3
+    },
+    {
+      "raw_citation": "QĐ 87",
+      "normalized": {
+        "document_type": "decision",
+        "number": "87",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa",
+          "quan-ly-can-bo-cong-chuc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa",
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 3
+    },
+    {
+      "raw_citation": "CV 2402/2026",
+      "normalized": {
+        "document_type": "official_letter",
+        "number": "2402",
+        "year": "2026",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "CV 9270",
+      "normalized": {
+        "document_type": "official_letter",
+        "number": "9270",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dieu-hanh-ubnd-xa",
+          "tiep-cong-dan-khieu-nai-to-cao"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dieu-hanh-ubnd-xa",
+        "tiep-cong-dan-khieu-nai-to-cao"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "NĐ 142",
+      "normalized": {
+        "document_type": "decree",
+        "number": "142",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa",
+          "quan-ly-giao-duc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa",
+        "quan-ly-giao-duc-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "NĐ 147",
+      "normalized": {
+        "document_type": "decree",
+        "number": "147",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa",
+          "quan-ly-y-te-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa",
+        "quan-ly-y-te-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "NĐ 150",
+      "normalized": {
+        "document_type": "decree",
+        "number": "150",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "bo-may-phong-chuyen-mon-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "bo-may-phong-chuyen-mon-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "NĐ 370",
+      "normalized": {
+        "document_type": "decree",
+        "number": "370",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "bo-may-phong-chuyen-mon-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "bo-may-phong-chuyen-mon-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "NĐ 85",
+      "normalized": {
+        "document_type": "decree",
+        "number": "85",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dau-tu-cong-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "dau-tu-cong-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "NQ 12",
+      "normalized": {
+        "document_type": "resolution",
+        "number": "12",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dieu-hanh-ubnd-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dieu-hanh-ubnd-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "NQ 29",
+      "normalized": {
+        "document_type": "resolution",
+        "number": "29",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "NQ 29/2026",
+      "normalized": {
+        "document_type": "resolution",
+        "number": "29",
+        "year": "2026",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "NQ 37",
+      "normalized": {
+        "document_type": "resolution",
+        "number": "37",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "sap-xep-nhan-su-giao-duc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "sap-xep-nhan-su-giao-duc-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "NQ 66",
+      "normalized": {
+        "document_type": "resolution",
+        "number": "66",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "quy-hoach-xay-dung-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "quy-hoach-xay-dung-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "QĐ 2304",
+      "normalized": {
+        "document_type": "decision",
+        "number": "2304",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "QĐ 27",
+      "normalized": {
+        "document_type": "decision",
+        "number": "27",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "quan-ly-can-bo-cong-chuc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "QĐ 366",
+      "normalized": {
+        "document_type": "decision",
+        "number": "366",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "danh-gia-cong-chuc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "danh-gia-cong-chuc-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "Quyết định số 210/QĐ-UBND",
+      "normalized": {
+        "document_type": "decision",
+        "number": null,
+        "year": null,
+        "authority": "local_people_committee",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing document number",
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "tham-dinh-van-ban-ubnd-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing document number",
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "tham-dinh-van-ban-ubnd-xa"
+      ],
+      "occurrence_count": 2
+    },
+    {
+      "raw_citation": "CV 10297",
+      "normalized": {
+        "document_type": "official_letter",
+        "number": null,
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing document number",
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "sap-xep-nhan-su-giao-duc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing document number",
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "sap-xep-nhan-su-giao-duc-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "CV 2402",
+      "normalized": {
+        "document_type": "official_letter",
+        "number": "2402",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "CV 3987",
+      "normalized": {
+        "document_type": "official_letter",
+        "number": "3987",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "thi-dua-khen-thuong-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "thi-dua-khen-thuong-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "CV 8617",
+      "normalized": {
+        "document_type": "official_letter",
+        "number": "8617",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "ban-giao-ho-so-sap-xep-giao-duc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "ban-giao-ho-so-sap-xep-giao-duc-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "Luật CBCC",
+      "normalized": {
+        "document_type": "law",
+        "number": null,
+        "year": null,
+        "authority": "national_assembly",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "tham-dinh-van-ban-ubnd-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "02/2011/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "25/2018/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "31/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "39/2019/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "54/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "58/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "83/2015/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "89/2025/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "resolution_status": "candidate_ranked",
+      "confidence": {
+        "score": 0.6,
+        "level": "low",
+        "reasons": [
+          "document type matches",
+          "skill context does not confirm field"
+        ]
+      },
+      "affected_skills": [
+        "tham-dinh-van-ban-ubnd-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "Luật ĐTC)",
+      "normalized": {
+        "document_type": "law",
+        "number": null,
+        "year": null,
+        "authority": "national_assembly",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dau-tu-cong-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "02/2011/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "25/2018/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "31/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "39/2019/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "54/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "58/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "83/2015/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "89/2025/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "resolution_status": "candidate_ranked",
+      "confidence": {
+        "score": 0.6,
+        "level": "low",
+        "reasons": [
+          "document type matches",
+          "skill context does not confirm field"
+        ]
+      },
+      "affected_skills": [
+        "dau-tu-cong-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "Luật NSNN)",
+      "normalized": {
+        "document_type": "law",
+        "number": null,
+        "year": null,
+        "authority": "national_assembly",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "tai-chinh-ngan-sach-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "02/2011/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "25/2018/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "31/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "39/2019/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "54/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "58/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "83/2015/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "89/2025/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "resolution_status": "candidate_ranked",
+      "confidence": {
+        "score": 0.6,
+        "level": "low",
+        "reasons": [
+          "document type matches",
+          "skill context does not confirm field"
+        ]
+      },
+      "affected_skills": [
+        "tai-chinh-ngan-sach-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "luật và trước UBND tỉnh về kết quả thực hiện",
+      "normalized": {
+        "document_type": "law",
+        "number": null,
+        "year": null,
+        "authority": "national_assembly",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dieu-hanh-ubnd-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "02/2011/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "25/2018/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "31/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "39/2019/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "54/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "58/2024/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "83/2015/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches"
+            ]
+          }
+        },
+        {
+          "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "89/2025/QH",
+          "document_type": "law",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 0.6,
+            "level": "low",
+            "reasons": [
+              "document type matches"
+            ]
+          }
+        }
+      ],
+      "resolution_status": "candidate_ranked",
+      "confidence": {
+        "score": 0.6,
+        "level": "low",
+        "reasons": [
+          "document type matches"
+        ]
+      },
+      "affected_skills": [
+        "dieu-hanh-ubnd-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NĐ 104",
+      "normalized": {
+        "document_type": "decree",
+        "number": "104",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "tai-chinh-ngan-sach-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "tai-chinh-ngan-sach-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NĐ 122",
+      "normalized": {
+        "document_type": "decree",
+        "number": "122",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NĐ 124",
+      "normalized": {
+        "document_type": "decree",
+        "number": "124",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NĐ 125",
+      "normalized": {
+        "document_type": "decree",
+        "number": "125",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NĐ 128",
+      "normalized": {
+        "document_type": "decree",
+        "number": "128",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NĐ 131",
+      "normalized": {
+        "document_type": "decree",
+        "number": "131",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NĐ 137",
+      "normalized": {
+        "document_type": "decree",
+        "number": "137",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NĐ 140",
+      "normalized": {
+        "document_type": "decree",
+        "number": "140",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NĐ 141",
+      "normalized": {
+        "document_type": "decree",
+        "number": "141",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NĐ 166",
+      "normalized": {
+        "document_type": "decree",
+        "number": "166",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "tu-van-phap-luat"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "tu-van-phap-luat"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NĐ 299",
+      "normalized": {
+        "document_type": "decree",
+        "number": "299",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "sap-xep-nhan-su-giao-duc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "sap-xep-nhan-su-giao-duc-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NĐ 76",
+      "normalized": {
+        "document_type": "decree",
+        "number": "76",
+        "year": null,
+        "authority": "government",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "bao-tro-xa-hoi-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "bao-tro-xa-hoi-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NQ 105",
+      "normalized": {
+        "document_type": "resolution",
+        "number": "105",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "mtqg-dieu-phoi-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "mtqg-dieu-phoi-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NQ 12/2025",
+      "normalized": {
+        "document_type": "resolution",
+        "number": "12",
+        "year": "2025",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dieu-hanh-ubnd-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dieu-hanh-ubnd-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NQ 254",
+      "normalized": {
+        "document_type": "resolution",
+        "number": "254",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "NQ 53",
+      "normalized": {
+        "document_type": "resolution",
+        "number": "53",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "mtqg-dtts-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "mtqg-dtts-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 1085/2026",
+      "normalized": {
+        "document_type": "decision",
+        "number": "1085",
+        "year": "2026",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "mtqg-dieu-phoi-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "mtqg-dieu-phoi-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 1451/2026",
+      "normalized": {
+        "document_type": "decision",
+        "number": "1451",
+        "year": "2026",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "mtqg-dieu-phoi-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "mtqg-dieu-phoi-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 1719",
+      "normalized": {
+        "document_type": "decision",
+        "number": "1719",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "mtqg-dtts-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "mtqg-dtts-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 19/2026",
+      "normalized": {
+        "document_type": "decision",
+        "number": "19",
+        "year": "2026",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "mtqg-ntm-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "mtqg-ntm-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 1942",
+      "normalized": {
+        "document_type": "decision",
+        "number": "1942",
+        "year": "1942",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "cap-giay-chung-nhan-qsd-dat"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "cap-giay-chung-nhan-qsd-dat"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 2027",
+      "normalized": {
+        "document_type": "decision",
+        "number": "2027",
+        "year": "2027",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "danh-gia-cong-chuc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "danh-gia-cong-chuc-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 24/2021",
+      "normalized": {
+        "document_type": "decision",
+        "number": "24",
+        "year": "2021",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "ho-ngheo-can-ngheo-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "ho-ngheo-can-ngheo-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 28",
+      "normalized": {
+        "document_type": "decision",
+        "number": "28",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "quan-ly-can-bo-cong-chuc-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 294",
+      "normalized": {
+        "document_type": "decision",
+        "number": "294",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dieu-hanh-dang-uy-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dieu-hanh-dang-uy-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 298",
+      "normalized": {
+        "document_type": "decision",
+        "number": "298",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dieu-hanh-dang-uy-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dieu-hanh-dang-uy-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 299",
+      "normalized": {
+        "document_type": "decision",
+        "number": "299",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dieu-hanh-dang-uy-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dieu-hanh-dang-uy-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 302",
+      "normalized": {
+        "document_type": "decision",
+        "number": "302",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dieu-hanh-dang-uy-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dieu-hanh-dang-uy-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 32",
+      "normalized": {
+        "document_type": "decision",
+        "number": "32",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 3758",
+      "normalized": {
+        "document_type": "decision",
+        "number": "3758",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dieu-hanh-dang-uy-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dieu-hanh-dang-uy-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 51/2025",
+      "normalized": {
+        "document_type": "decision",
+        "number": "51",
+        "year": "2025",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "mtqg-ntm-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "mtqg-ntm-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 64",
+      "normalized": {
+        "document_type": "decision",
+        "number": "64",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 64/2025",
+      "normalized": {
+        "document_type": "decision",
+        "number": "64",
+        "year": "2025",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 641/QĐ-UBND",
+      "normalized": {
+        "document_type": "decision",
+        "number": "641",
+        "year": null,
+        "authority": "local_people_committee",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "bo-may-phong-chuyen-mon-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "bo-may-phong-chuyen-mon-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 65/2025",
+      "normalized": {
+        "document_type": "decision",
+        "number": "65",
+        "year": "2025",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "cap-giay-chung-nhan-qsd-dat"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "cap-giay-chung-nhan-qsd-dat"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 763/QĐ-UBND",
+      "normalized": {
+        "document_type": "decision",
+        "number": "763",
+        "year": null,
+        "authority": "local_people_committee",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "phan-cap-tham-quyen-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 82/2025",
+      "normalized": {
+        "document_type": "decision",
+        "number": "82",
+        "year": "2025",
+        "authority": null,
+        "title": null,
+        "resolution_status": "normalized",
+        "malformed": false,
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "normalized",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "QĐ 920",
+      "normalized": {
+        "document_type": "decision",
+        "number": "920",
+        "year": null,
+        "authority": null,
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "mtqg-dtts-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year",
+          "missing issuing authority"
+        ]
+      },
+      "affected_skills": [
+        "mtqg-dtts-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "Quyết định 210/QĐ-UBND",
+      "normalized": {
+        "document_type": "decision",
+        "number": "210",
+        "year": null,
+        "authority": "local_people_committee",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "dieu-hanh-ubnd-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "dieu-hanh-ubnd-xa"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "Quyết định số 64/QĐ-UBND",
+      "normalized": {
+        "document_type": "decision",
+        "number": null,
+        "year": null,
+        "authority": "local_people_committee",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing document number",
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "cap-giay-chung-nhan-qsd-dat"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing document number",
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "cap-giay-chung-nhan-qsd-dat"
+      ],
+      "occurrence_count": 1
+    },
+    {
+      "raw_citation": "Quyết định số 676/QĐ-UBND",
+      "normalized": {
+        "document_type": "decision",
+        "number": null,
+        "year": null,
+        "authority": "local_people_committee",
+        "title": null,
+        "resolution_status": "ambiguous",
+        "malformed": false,
+        "reasons": [
+          "missing document number",
+          "missing year"
+        ]
+      },
+      "context": {
+        "affected_skills": [
+          "quan-he-cap-tren-ubnd-xa"
+        ],
+        "field_hints": [],
+        "note": "Context is used only to rank candidates; it does not verify legal status."
+      },
+      "candidate_documents": [],
+      "resolution_status": "ambiguous",
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "missing document number",
+          "missing year"
+        ]
+      },
+      "affected_skills": [
+        "quan-he-cap-tren-ubnd-xa"
+      ],
+      "occurrence_count": 1
+    }
+  ]
+}
