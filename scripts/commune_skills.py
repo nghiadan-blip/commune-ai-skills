@@ -108,6 +108,10 @@ def load_provision_queue(root: Path) -> list[dict]:
     return load_data(root / "legal" / "provision-verification-queue.yaml").get("items", [])
 
 
+def load_context_enriched_citations(root: Path) -> list[dict]:
+    return load_data(root / "legal" / "context-enriched-citations.yaml").get("items", [])
+
+
 def inventory(root: Path) -> list[dict]:
     rows = []
     for path in skill_dirs(root):
@@ -557,6 +561,29 @@ def legal_findings(root: Path, review_days: int = 180) -> dict:
                     "status": "provision_needing_review",
                     "replacement": ", ".join(item.get("amendment_candidate", [])) or "NONE",
                     "action": "Verify provision-level effect separately from document-level status.",
+                }
+            )
+
+    for item in load_context_enriched_citations(root):
+        extracted = item.get("extracted", {})
+        if item.get("resolution_status") == "INSUFFICIENT_CONTEXT" and extracted.get("document_type") in {"decision", "resolution", "official_letter"}:
+            skill_id = item.get("affected_skill", "UNKNOWN")
+            affected_skills.add(skill_id)
+            missing = []
+            if not extracted.get("year"):
+                missing.append("year")
+            if not extracted.get("authority"):
+                missing.append("authority")
+            if not extracted.get("locality"):
+                missing.append("locality")
+            findings.append(
+                {
+                    "severity": "MEDIUM",
+                    "skill": skill_id,
+                    "legal_document": item.get("raw_citation", "UNKNOWN"),
+                    "status": "local_decision_missing_context",
+                    "replacement": "NONE",
+                    "action": "Add local authority/year/locality context before verification: " + ", ".join(missing or ["official source"]),
                 }
             )
     return {

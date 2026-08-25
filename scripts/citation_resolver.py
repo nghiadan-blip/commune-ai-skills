@@ -47,6 +47,10 @@ FIELD_HINTS = {
     "van-ban": "records",
 }
 
+ARTICLE_PATTERN = re.compile(r"\bĐiều\s+(\d+[a-zA-Z]?)", re.I)
+CLAUSE_PATTERN = re.compile(r"\b(?:khoản|Khoản)\s+(\d+[a-zA-Z]?)", re.I)
+YEAR_PATTERN = re.compile(r"\b(20\d{2}|19\d{2})\b")
+
 
 @dataclass(frozen=True)
 class ParsedCitation:
@@ -169,6 +173,65 @@ def context_fields(skill_ids: list[str]) -> list[str]:
             if hint in skill_id and field not in fields:
                 fields.append(field)
     return fields
+
+
+def extract_year(text: str) -> str | None:
+    matches = YEAR_PATTERN.findall(text or "")
+    return matches[0] if matches else None
+
+
+def extract_authority(text: str) -> str | None:
+    value = text or ""
+    if re.search(r"UBND\s+(?:tỉnh|xã|huyện)|Ủy ban nhân dân", value, re.I):
+        return "local_people_committee"
+    if re.search(r"Chính phủ", value, re.I):
+        return "government"
+    if re.search(r"Quốc hội", value, re.I):
+        return "national_assembly"
+    if re.search(r"BNNMT|BTNMT|BNV|BTC|BYT|BXD|Bộ ", value, re.I):
+        return "ministry"
+    return None
+
+
+def extract_locality(text: str) -> str | None:
+    value = text or ""
+    for pattern in (r"Nghệ An", r"Nghĩa Lâm", r"UBND tỉnh\s+([A-ZĐÂĂÊÔƠƯ][^\n,.;]+)"):
+        match = re.search(pattern, value)
+        if match:
+            return match.group(0)
+    return None
+
+
+def extract_article_clause(text: str) -> tuple[str | None, str | None]:
+    article = ARTICLE_PATTERN.search(text or "")
+    clause = CLAUSE_PATTERN.search(text or "")
+    return (f"Điều {article.group(1)}" if article else None, f"khoản {clause.group(1)}" if clause else None)
+
+
+def enrich_parsed_from_context(parsed: ParsedCitation, context: str) -> dict:
+    year = parsed.year or extract_year(context)
+    authority = parsed.authority or extract_authority(context)
+    article, clause = extract_article_clause(context)
+    title_hint = None
+    title_match = re.search(r"((?:Luật|Nghị định|Quyết định|Thông tư|Nghị quyết|Công văn)[^\n.;]{0,120})", context or "", re.I)
+    if title_match:
+        title_hint = normalize_text(title_match.group(1))
+    reasons = list(parsed.reasons)
+    if parsed.year is None and year:
+        reasons = [reason for reason in reasons if reason != "missing year"]
+    if parsed.authority is None and authority:
+        reasons = [reason for reason in reasons if reason != "missing issuing authority"]
+    return {
+        "document_type": parsed.document_type,
+        "number": parsed.number,
+        "year": year,
+        "authority": authority,
+        "locality": extract_locality(context),
+        "title_hint": title_hint,
+        "article": article,
+        "clause": clause,
+        "reasons": reasons,
+    }
 
 
 def confidence(score: float, reasons: list[str]) -> dict:

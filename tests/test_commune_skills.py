@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "commune_skills.py"
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from citation_resolver import parse_citation, queue_bucket, rank_candidates  # noqa: E402
+from citation_resolver import enrich_parsed_from_context, extract_article_clause, extract_authority, extract_year, parse_citation, queue_bucket, rank_candidates  # noqa: E402
 
 
 def write_json(path: Path, data: dict) -> None:
@@ -456,6 +456,69 @@ class CommuneSkillsTests(unittest.TestCase):
         parsed = parse_citation("văn bản nội bộ")
         self.assertEqual(parsed.resolution_status, "ambiguous")
         self.assertEqual(queue_bucket(parsed, []), "MANUAL_REVIEW")
+
+    def test_context_extraction(self):
+        parsed = parse_citation("NĐ 102")
+        enriched = enrich_parsed_from_context(parsed, "Căn cứ Nghị định 102/2024/NĐ-CP của Chính phủ về đất đai")
+        self.assertEqual(enriched["year"], "2024")
+        self.assertEqual(enriched["authority"], "government")
+
+    def test_year_extraction(self):
+        self.assertEqual(extract_year("áp dụng theo QĐ 30/2026/QĐ-UBND"), "2026")
+
+    def test_authority_extraction(self):
+        self.assertEqual(extract_authority("Quyết định của UBND tỉnh Nghệ An"), "local_people_committee")
+
+    def test_article_clause_extraction(self):
+        article, clause = extract_article_clause("khoản 2 Điều 14 Luật ĐĐ")
+        self.assertEqual(article, "Điều 14")
+        self.assertEqual(clause, "khoản 2")
+
+    def test_provision_status_pending(self):
+        item = {"current_status": "unknown", "article": "unspecified"}
+        self.assertEqual(item["current_status"], "unknown")
+
+    def test_provision_amended_queue_item(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "provision-verification-queue.yaml",
+            {
+                "items": [
+                    {
+                        "skill_id": ["provision-skill"],
+                        "canonical_document": "canon-demo",
+                        "article": "Điều 10",
+                        "current_status": "amended",
+                        "amendment_candidate": ["canon-amending"],
+                        "risk": "high",
+                    }
+                ]
+            },
+        )
+        make_skill(root, "provision-skill")
+        run_cli(root, "legal-audit", "--date", "2026-08-24")
+        report = (root / "reports" / "legal-audit" / "2026-08-24.md").read_text(encoding="utf-8")
+        self.assertIn("provision_needing_review", report)
+
+    def test_unresolved_context_local_decision(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "context-enriched-citations.yaml",
+            {
+                "items": [
+                    {
+                        "raw_citation": "QĐ 676",
+                        "affected_skill": "local-skill",
+                        "resolution_status": "INSUFFICIENT_CONTEXT",
+                        "extracted": {"document_type": "decision", "number": "676", "year": None, "authority": None, "locality": None},
+                    }
+                ]
+            },
+        )
+        make_skill(root, "local-skill")
+        run_cli(root, "legal-audit", "--date", "2026-08-24")
+        report = (root / "reports" / "legal-audit" / "2026-08-24.md").read_text(encoding="utf-8")
+        self.assertIn("local_decision_missing_context", report)
 
     def test_multiple_legal_references(self):
         root = self.with_repo()

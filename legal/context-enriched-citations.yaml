@@ -1,0 +1,3684 @@
+{
+  "generated_at": "2026-08-25T13:18:33",
+  "items": [
+    {
+      "raw_citation": "NĐ 102",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md",
+        "references/ho-so-dia-chinh-va-tham-quyen-day-du.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3",
+        "references/ho-so-dia-chinh-va-tham-quyen-day-du.md:line:11"
+      ],
+      "context_excerpt": " quản lý trật tự xây dựng, quy hoạch đô thị nông thôn. Cũng kích hoạt với: sổ đỏ, GCN, GCNQSDĐ, CMĐSDĐ, thu hồi đất, bồi thường, tái định cư, cưỡng chế, quy hoạch SDĐ, biến động đất, hồ sơ địa chính, dự án liên xã, tổ chức thuê đất, Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm đất đai, tháo gỡ dự án tồn đọng, cấp phép XD, NĐ 140/2025, Luật XD 135/2025, Sở Xây dựng quy hoạch, NĐ 145/2025, Luật QH ĐT&NT.\" metadata:   author: UBND xã Nghĩa Lâm   ... NG HỢP (Cập nhật đến 5/2026)  | Văn bản | Ngày | Nội dung | Áp dụng với xã | |---|---|---|---| | Luật Đất đai 2024 | 18/01/2024 | Luật gốc | Nền tảng | | NĐ 101/2024/NĐ-CP | 29/7/2024 | Điều tra đất đai, đăng ký, cấp GCN, CSDL | Quy trình đăng ký, cấp GCN | | NĐ 102/2024/NĐ-CP | 30/7/2024 | Chi tiết thi hành Luật ĐĐ 2024 | Thu hồi, bồi thường, cưỡng chế, tranh chấp | | NĐ 88/2024/NĐ-CP | 29/7/2024 | Bồi thường, hỗ trợ, tái định cư | CT UBND xã phê duyệt phương án | | TT 09/2024/TT-BTNMT | 31/7/2024 | CSDL quốc gia về đất",
+      "extracted": {
+        "document_type": "decree",
+        "number": "102",
+        "year": "2024",
+        "authority": "government",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "HIGH_CONFIDENCE_REVIEW",
+      "confidence": {
+        "score": 0.9,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context",
+          "candidate ranked but not verified"
+        ]
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "102/2024/NĐ-CP",
+          "document_type": "decree",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 1.0,
+            "level": "high",
+            "reasons": [
+              "document type matches",
+              "number matches",
+              "year matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 210/QĐ-UBND",
+      "affected_skill": "dieu-hanh-dang-uy-xa",
+      "source_file": [
+        "references/so-do-quan-he-dang-chinh-quyen.md"
+      ],
+      "source_location": [
+        "references/so-do-quan-he-dang-chinh-quyen.md:line:3"
+      ],
+      "context_excerpt": "# Sơ Đồ Mối Quan Hệ Toàn Hệ Thống Chính Trị Xã Nghĩa Lâm  > Căn cứ: QC 01-QC/ĐU (Đảng ủy) | QĐ 210/QĐ-UBND (UBND) | Luật 72/2025/QH15  ---  ## SƠ ĐỒ TỔNG QUAN  ```                     ┌─────────────────────┐                     │   TỈNH ỦY NGHỆ AN   │                     │  (BTV, Thường trực) │                     └──────────┬──────────┘                           ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "210",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Luật 72/2025/QH15 --- ## SƠ ĐỒ TỔNG QUAN ``` ┌─────────────────────┐ │ TỈNH ỦY",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 210/QĐ-UBND",
+      "affected_skill": "dieu-hanh-ubnd-xa",
+      "source_file": [
+        "references/mau-bien-ban-phien-hop.md",
+        "references/mau-bieu-va-quy-trinh-bo-sung.md",
+        "references/mau-chuong-trinh-cong-tac.md"
+      ],
+      "source_location": [
+        "references/mau-bien-ban-phien-hop.md:line:3",
+        "references/mau-bieu-va-quy-trinh-bo-sung.md:line:139",
+        "references/mau-chuong-trinh-cong-tac.md:line:3"
+      ],
+      "context_excerpt": "# Mẫu Biên Bản Phiên Họp UBND Xã  > Căn cứ: Điều 26 khoản 7 Quy chế làm việc UBND xã Nghĩa Lâm (QĐ 210/QĐ-UBND)  ---  ## BIÊN BẢN PHIÊN HỌP ỦY BAN NHÂN DÂN XÃ NGHĨA LÂM  ``` UỶ BAN NHÂN DÂN          CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM XÃ NGHĨA LÂM                   Độc lập - Tự do - Hạnh phúc                      BIÊN BẢN          PHIÊN HỌP ỦY BAN NHÂN DÂN XÃ NGHĨA LÂM ...  ý kiến của Đảng ủy (nguyên tắc Đảng lãnh đạo) → CT UBND xã có thể trình bày lại quan điểm tại cuộc họp BTV/BCH → Sau khi BTV/BCH thống nhất → UBND xã thực hiện  ---  ## 19. HỆ THỐNG VĂN BẢN NỘI BỘ BẮT BUỘC PHẢI CÓ  Danh mục văn bản UBND xã phải ban hành theo QĐ 210/QĐ-UBND:  | STT | Văn bản | Cập nhật | |---|---|---| | 1 | Chương trình công tác năm | Đầu năm (tháng 1) | | 2 | Chương trình công tác quý | Đầu mỗi quý | | 3 | Lịch công tác tuần | Thứ Sáu hằng tuần | | 4 | Quy chế làm việc UBND xã | Ban hành đầu nhiệm kỳ, cập nhật  ... # Mẫu Chương Trình Công Tác Tuần / Tháng / Quý  > Căn cứ: Điều 19–20 Quy chế làm việc UBND xã Nghĩa Lâm (QĐ 210/QĐ-UBND)  ---  ## LỊCH CÔNG TÁC TUẦN (Mẫu)  ``` UỶ BAN NHÂN DÂN          CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM XÃ NGHĨA LÂM                   Độc lập - Tự do - Hạnh phúc        ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "210",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": null,
+        "article": "Điều 26",
+        "clause": "khoản 7"
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.9,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 210/QĐ-UBND",
+      "affected_skill": "giai-quyet-kien-nghi-cu-tri-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:13"
+      ],
+      "context_excerpt": "ết Kiến Nghị Cử Tri — Xã Nghĩa Lâm  > **Chỉ áp dụng cho xã Nghĩa Lâm, tỉnh Nghệ An.** > Căn cứ: **Luật Tổ chức CQĐP 72/2025/QH15** | **Luật Hoạt động giám sát của QH và HĐND 87/2015/QH13** | **Quy chế làm việc HĐND xã Nghĩa Lâm** | **Quy chế làm việc UBND xã (QĐ 210/QĐ-UBND ngày 29/4/2026)**  > 💡 **Phân biệt với skill `tiep-cong-dan-khieu-nai-to-cao`:** > - `tiep-cong-dan-khieu-nai-to-cao` → Cá nhân đến trực tiếp UBND xã, khiếu nại/tố cáo/kiến nghị cá nhân > - **Skill này** → Kiến nghị tập thể cử tri qua kênh HĐND/TXCT, có thời ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "210",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "Luật Tổ chức CQĐP 72/2025/QH15** | **Luật Hoạt động giám sát của QH và HĐND 87/2015/QH13** | **Quy chế làm việc HĐND xã Nghĩ",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 210/QĐ-UBND",
+      "affected_skill": "tham-dinh-van-ban-ubnd-xa",
+      "source_file": [
+        "SKILL.md",
+        "references/quy-che-lam-viec-ubnd-xa.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:922",
+        "references/quy-che-lam-viec-ubnd-xa.md:line:4"
+      ],
+      "context_excerpt": "ửi Công văn | **III/03** — `[STT]/[viết tắt phòng]` | TRƯỞNG PHÒNG | | VP sao văn bản | Mẫu sao/VP | CHÁNH VĂN PHÒNG |  ---  ## NHÓM 6: ĐỐI CHIẾU QUY CHẾ LÀM VIỆC UBND XÃ NGHĨA LÂM  *Căn cứ: **Quyết định số 210/QĐ-UBND** của UBND xã Nghĩa Lâm* *⚠️ Chỉ áp dụng QĐ 210/QĐ-UBND — KHÔNG áp dụng Quy chế mẫu BNV kèm CV 4168*  ### 6.1 Xác định đúng chủ thể ban hành — BƯỚC QUAN TRỌNG NHẤT  **Bước 1 — Đọc nội dung văn bản → phân loại:**  **Văn bản PHẢI do UBND xã (tập thể) ban hành** — ký `TM. UBND / CHỦ TỊCH`: - Chương trình công tác năm ... # Quy Chế Làm Việc UBND Xã Nghĩa Lâm Nhiệm Kỳ 2026-2031 ## Căn cứ: Quyết định số 210/QĐ-UBND của UBND xã Nghĩa Lâm  > ⚠️ **Lưu ý:** Tài liệu này áp dụng theo **QĐ 210/QĐ-UBND của UBND xã Nghĩa Lâm** — **không áp dụng** Quy chế mẫu BNV ban hành kèm CV 4168/BNV-CQĐP.  ---  ## I. CÁC QUY ĐỊNH ẢNH HƯỞNG ĐẾN THẨM ĐỊNH VĂN BẢN  ### 1. Thẩm quyền ban hành văn bản (Điều 3, 4 Quy chế)  **UBND xã (tập thể) quyết định và ban hành văn bản về:",
+      "extracted": {
+        "document_type": "decision",
+        "number": "210",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Công văn | **III/03** — `[STT]/[viết tắt phòng]` | TRƯỞNG PHÒNG | | VP sao văn bản | Mẫu sao/VP | CHÁNH VĂN PHÒNG | --- ## NHÓ",
+        "article": "Điều 3",
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.9,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 676",
+      "affected_skill": "cap-giay-chung-nhan-qsd-dat",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "anh chấp đất, thửa đất, đất ở, đất nông nghiệp, chuyển nhượng, thừa kế, cấp đổi, cấp lại, đính chính, thu hồi GCN, chuyển mục đích, CLN sang ONT, Điều 137 138 139 140 Luật ĐĐ 2024, NĐ 151/2025, NĐ 101/2024, NĐ 102/2024, VB 51/VBHN-BNNMT, QĐ 1942 UBND Nghệ An, QĐ 676, bảo vệ Chủ tịch ký, hồ sơ thẩm định GCN, CC địa chính, PVHCC đất đai.\" ---  ## 1. Mục tiêu của Skill  Skill này được sử dụng để:  - Rà soát, thẩm định hồ sơ đăng ký đất đai, tài sản gắn liền với đất, cấp Giấy chứng nhận lần đầu. - Kiểm tra điều kiện cấp Giấy",
+      "extracted": {
+        "document_type": "decision",
+        "number": "676",
+        "year": "2024",
+        "authority": "ministry",
+        "locality": "Nghệ An",
+        "title_hint": "Luật ĐĐ 2024, NĐ 151/2025, NĐ 101/2024, NĐ 102/2024, VB 51/VBHN-BNNMT, QĐ 1942 UBND Nghệ An, QĐ 676, bảo vệ Chủ tịch ký, hồ",
+        "article": "Điều 137",
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.9,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 676",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "ôn. Cũng kích hoạt với: sổ đỏ, GCN, GCNQSDĐ, CMĐSDĐ, thu hồi đất, bồi thường, tái định cư, cưỡng chế, quy hoạch SDĐ, biến động đất, hồ sơ địa chính, dự án liên xã, tổ chức thuê đất, Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm đất đai, tháo gỡ dự án tồn đọng, cấp phép XD, NĐ 140/2025, Luật XD 135/2025, Sở Xây dựng quy hoạch, NĐ 145/2025, Luật QH ĐT&NT.\" metadata:   author: UBND xã Nghĩa Lâm   version: 2.2.0   updated: 2026-06-14   merged-from",
+      "extracted": {
+        "document_type": "decision",
+        "number": "676",
+        "year": "2024",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 676",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:102"
+      ],
+      "context_excerpt": "ở, xe cộ, máy móc thiết bị) - Thanh lý, điều chuyển tài sản theo phân cấp của tỉnh  ### 3.4 Đất đai (NĐ 151/2025 + **QĐ 30/2026/QĐ-UBND Nghệ An**)  > ⚠️ **Từ 11/6/2026:** Thẩm quyền đất đai tại Nghệ An xác định theo **QĐ 30/2026/QĐ-UBND** (thay khoản 1 Điều 1 QĐ 676). Hiệu lực đến 01/3/2027.  **CT UBND xã có thẩm quyền rộng, bao gồm cả một số thẩm quyền MỚI từ 11/6/2026:**  - Giao đất, cho thuê đất, CMĐSDĐ cho **cá nhân, hộ gia đình**; giao đất không thu tiền cho tổ chức (Điều 118); **cho thuê đất tổ chức kinh tế trả tiề",
+      "extracted": {
+        "document_type": "decision",
+        "number": "676",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": null,
+        "article": "Điều 1",
+        "clause": "khoản 1"
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.9,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 676",
+      "affected_skill": "quan-he-cap-tren-ubnd-xa",
+      "source_file": [
+        "SKILL.md",
+        "references/mau-van-ban-gui-tinh.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:25",
+        "references/mau-van-ban-gui-tinh.md:line:3"
+      ],
+      "context_excerpt": "g gian) 4. Xã có thể hỏi trực tiếp Sở chuyên ngành theo từng lĩnh vực  ---  ## B. ĐẦU MỐI TỈNH THEO LĨNH VỰC  | Lĩnh vực | Đầu mối tỉnh | Ghi chú | |---|---|---| | Đất đai, nông nghiệp, môi trường | Sở Nông nghiệp & Môi trường | Hướng dẫn ngay khi xã đề nghị (QĐ 676) | | Tư pháp, hộ tịch, chứng thực | Sở Tư pháp | Hướng dẫn nghiệp vụ | | Xây dựng, nhà ở | Sở Xây dựng | Hướng dẫn, kiểm tra | | Tài chính, ngân sách | Sở Tài chính | Hướng dẫn dự toán, quyết toán | | Nội vụ, cán bộ, NCC | Sở Nội vụ | Theo QĐ 86, 87/2025 | |  ... ## H. MẪU CÔNG VĂN XIN Ý KIẾN / HỎI SỞ CHUYÊN NGÀNH  Khi UBND xã cần hỏi Sở NN&MT (theo QĐ 676 Điều 2.1b):  ``` ỦY BAN NHÂN DÂN                CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM XÃ NGHĨA LÂM                         Độc lập – Tự do – Hạnh phúc  Số: .../CV-UBND              Nghĩa Lâm, ngày ... tháng ... năm 2026  V/v xin ý kiến hướng dẫn về [nội dung cụ ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "676",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "CÔNG VĂN XIN Ý KIẾN / HỎI SỞ CHUYÊN NGÀNH Khi UBND xã cần hỏi Sở NN&MT (theo QĐ 676 Điều 2",
+        "article": "Điều 2",
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.9,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 27/2026",
+      "affected_skill": "quan-ly-can-bo-cong-chuc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "ại cán bộ, quy hoạch cán bộ, đào tạo bồi dưỡng cán bộ, nghỉ hưu, thôi việc, tinh giản biên chế, vị trí việc làm, biên chế, hợp đồng lao động, tạm đình chỉ công tác. Cũng kích hoạt với: CC xã, CB xã, VC xã, NLĐ, lương CC, bổ nhiệm VC, điều động CC, kỷ luật CC, QĐ 27/2026 Nghệ An, QĐ 28/2026 Nghệ An, NĐ 128/2025, NĐ 129/2025, NĐ 33/2023, NĐ 170/2025, NĐ 173/2025, Sở Nội vụ, biên chế xã, thăng hạng viên chức, chuyển chức danh nghề nghiệp, thay đổi vị trí việc làm.\" ---  # Quản Lý Cán Bộ, Công Chức, Viên Chức — Xã Nghĩa Lâm  > K",
+      "extracted": {
+        "document_type": "decision",
+        "number": "27",
+        "year": "2026",
+        "authority": null,
+        "locality": "Nghệ An",
+        "title_hint": "luật CC, QĐ 27/2026 Nghệ An, QĐ 28/2026 Nghệ An, NĐ 128/2025, NĐ 129/2025, NĐ 33/2023, NĐ 170/2025, NĐ 173/2025, Sở Nội vụ,",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 30/2026",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "quy hoạch đô thị nông thôn. Cũng kích hoạt với: sổ đỏ, GCN, GCNQSDĐ, CMĐSDĐ, thu hồi đất, bồi thường, tái định cư, cưỡng chế, quy hoạch SDĐ, biến động đất, hồ sơ địa chính, dự án liên xã, tổ chức thuê đất, Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm đất đai, tháo gỡ dự án tồn đọng, cấp phép XD, NĐ 140/2025, Luật XD 135/2025, Sở Xây dựng quy hoạch, NĐ 145/2025, Luật QH ĐT&NT.\" metadata:   author: UBND xã Nghĩa Lâm   version: 2.2.0   updated: 2026",
+      "extracted": {
+        "document_type": "decision",
+        "number": "30",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "CV 6806",
+      "affected_skill": "ban-giao-ho-so-sap-xep-giao-duc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "--- name: ban-giao-ho-so-sap-xep-giao-duc-xa description: \"Hỗ trợ UBND xã Nghĩa Lâm chỉ đạo, đôn đốc, nghiệm thu việc quản lý, chỉnh lý và bàn giao hồ sơ, tài liệu lưu trữ khi sắp xếp cơ sở giáo dục công lập, theo CV 6806/SNV-CCHC&VTLT ngày 18/8/2026 của Sở Nội vụ Nghệ An. Dùng khi hỏi về: bàn giao hồ sơ trường học, sáp nhập giải thể trường, đóng phông lưu trữ, chỉnh lý tài liệu, thống kê đóng gói niêm phong tài liệu, biên bản bàn giao, mục lục hồ sơ, học bạ số, hồ sơ học sinh",
+      "extracted": {
+        "document_type": "official_letter",
+        "number": "6806",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 28/2026",
+      "affected_skill": "quan-ly-can-bo-cong-chuc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": " cán bộ, đào tạo bồi dưỡng cán bộ, nghỉ hưu, thôi việc, tinh giản biên chế, vị trí việc làm, biên chế, hợp đồng lao động, tạm đình chỉ công tác. Cũng kích hoạt với: CC xã, CB xã, VC xã, NLĐ, lương CC, bổ nhiệm VC, điều động CC, kỷ luật CC, QĐ 27/2026 Nghệ An, QĐ 28/2026 Nghệ An, NĐ 128/2025, NĐ 129/2025, NĐ 33/2023, NĐ 170/2025, NĐ 173/2025, Sở Nội vụ, biên chế xã, thăng hạng viên chức, chuyển chức danh nghề nghiệp, thay đổi vị trí việc làm.\" ---  # Quản Lý Cán Bộ, Công Chức, Viên Chức — Xã Nghĩa Lâm  > Khung pháp lý: Luật C",
+      "extracted": {
+        "document_type": "decision",
+        "number": "28",
+        "year": "2026",
+        "authority": null,
+        "locality": "Nghệ An",
+        "title_hint": "luật CC, QĐ 27/2026 Nghệ An, QĐ 28/2026 Nghệ An, NĐ 128/2025, NĐ 129/2025, NĐ 33/2023, NĐ 170/2025, NĐ 173/2025, Sở Nội vụ,",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 676/QĐ-UBND",
+      "affected_skill": "cap-giay-chung-nhan-qsd-dat",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:668"
+      ],
+      "context_excerpt": "i dùng bất kỳ NĐ riêng lẻ nào về thẩm quyền đất đai cấp xã  **07/05/2026 | QĐ 91/2025/QĐ-UBND Nghệ An ngày 14/11/2025 | Giảm tiền SDĐ NCC và thân nhân LS** - Phân cấp thẩm quyền giảm tiền SDĐ cho NCC/thân nhân liệt sĩ trên địa bàn tỉnh Nghệ An  **07/05/2026 | QĐ 676/QĐ-UBND Nghệ An ngày 25/02/2026 | Phân định thẩm quyền đất đai 2 cấp** - Căn cứ đối chiếu thẩm quyền xã: thu hồi đất, giao đất, chuyển mục đích, công nhận QSD đất  **07/05/2026 | VB Sở NN&MT Nghệ An tháng 3/2026 | Thẩm quyền cấp GCN sau chuyển mục đích** - CT UBND cấ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "676",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 676/QĐ-UBND",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md",
+        "references/ho-so-dia-chinh-va-tham-quyen-day-du.md",
+        "references/tham-quyen-cap-xa-chi-tiet.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:15",
+        "references/ho-so-dia-chinh-va-tham-quyen-day-du.md:line:1",
+        "references/tham-quyen-cap-xa-chi-tiet.md:line:1"
+      ],
+      "context_excerpt": " 2024 | NĐ 151/2025 | NĐ 102/2024 | NĐ 88/2024 | NĐ 49/2026 | **QĐ 30/2026/QĐ-UBND Nghệ An** (thay khoản 1 Điều 1 QĐ 676, HLực 11/6/2026–01/3/2027) | QĐ 31/2026/QĐ-UBND Nghệ An (HLực 11/6/2026) | CV Sở NN&MT Nghệ An (thay CV 2402/2026)  > ⚠️ **Từ 11/6/2026:** QĐ 676/QĐ-UBND (khoản 1 Điều 1) HẾT HIỆU LỰC. Văn bản nền tảng mới về thẩm quyền đất đai cấp xã tại Nghệ An: **QĐ 30/2026/QĐ-UBND**. Hiệu lực đến 01/3/2027 — sau đó cần theo dõi văn bản thay thế.  ---  ## A. PHÂN CẤP THẨM QUYỀN ĐẤT ĐAI — THEO QĐ 30/2026/QĐ-UBND (hiệu lực 11 ... ợc chuyển từ skill `dat-dai-xay-dung-xa` (đã dừng sử dụng ngày 24/8/2026). Nội dung cập nhật đến 5/2026, **chưa rà soát lại theo QĐ 30/2026/QĐ-UBND và QĐ 31/2026/QĐ-UBND (hiệu lực 11/6/2026)**. Khi có mâu thuẫn, phần A và C-BIS của SKILL.md là bản đúng. Riêng QĐ 676/QĐ-UBND nêu trong tài liệu này cần kiểm tra hiệu lực trước khi dẫn chiếu.  ---  ## O. VĂN BẢN PHÁP LÝ ĐẤT ĐAI TỔNG HỢP (Cập nhật đến 5/2026)  | Văn bản | Ngày | Nội dung | Áp dụng với xã | |---|---|---|---| | Luật Đất đai 2024 | 18/01/2024 | Luật gốc | Nền tảng | | N ... ợc chuyển từ skill `dat-dai-xay-dung-xa` (đã dừng sử dụng ngày 24/8/2026). Nội dung cập nhật đến 5/2026, **chưa rà soát lạ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "676",
+        "year": "2024",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "Luật Đất đai 2024 | 18/01/2024 | Luật gốc | Nền tảng | | N",
+        "article": "Điều 1",
+        "clause": "khoản 1"
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.9,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 676/QĐ-UBND",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:352"
+      ],
+      "context_excerpt": "hức hành nghề HOẶC chứng thực tại UBND xã — xã không được từ chối.  **Ngoại lệ xã vẫn thực hiện (kể cả 8 địa bàn đô thị):** - Sửa đổi, bổ sung, hủy bỏ HĐ/giao dịch đã chứng thực trước 20/3/2026 - Giao dịch liên quan thừa kế  ### C. QĐ 676 — Ý NGHĨA THỰC TẾ  **QĐ 676/QĐ-UBND ngày 25/02/2026** của UBND tỉnh Nghệ An: - **Không phải** văn bản ủy quyền thêm thẩm quyền cho xã - Chỉ cho phép **tiếp tục dùng khung NĐ 151/2025** trong thời gian chờ QĐ phân cấp mới theo NĐ 49/2026 - **Hết hiệu lực** khi UBND tỉnh ban hành QĐ phân cấp theo",
+      "extracted": {
+        "document_type": "decision",
+        "number": "676",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 676/QĐ-UBND",
+      "affected_skill": "quy-hoach-xay-dung-xa",
+      "source_file": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "source_location": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md:line:1"
+      ],
+      "context_excerpt": "ợc chuyển từ skill `dat-dai-xay-dung-xa` (đã dừng sử dụng ngày 24/8/2026). Nội dung cập nhật đến 5/2026, **chưa rà soát lại theo QĐ 30/2026/QĐ-UBND và QĐ 31/2026/QĐ-UBND (hiệu lực 11/6/2026)**. Khi có mâu thuẫn, phần A và C-BIS của SKILL.md là bản đúng. Riêng QĐ 676/QĐ-UBND nêu trong tài liệu này cần kiểm tra hiệu lực trước khi dẫn chiếu.  ---  # Quy Hoạch Đô Thị và Nông Thôn — Trách Nhiệm UBND Xã Nghĩa Lâm  > **Căn cứ:** HD Sở Xây dựng Nghệ An (CV .../SXD-QHKT tháng 10/2025) | Luật Quy hoạch ĐT&NT 47/2024/QH15 | NĐ 145/2025/NĐ-",
+      "extracted": {
+        "document_type": "decision",
+        "number": "676",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "Luật Quy hoạch ĐT&NT 47/2024/QH15 | NĐ 145/2025/NĐ-",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 81/2025",
+      "affected_skill": "thi-dua-khen-thuong-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "--- name: thi-dua-khen-thuong-xa description: \"Hỗ trợ toàn bộ nghiệp vụ thi đua, khen thưởng tại UBND xã Nghĩa Lâm theo Luật TĐKT 2022, NĐ 152/2025, QĐ 01/2026/QĐ-TTg, TT 15/2025/TT-BNV, QĐ 81/2025 Nghệ An (sửa đổi 2026), TT 07/2026/TT-BGDĐT. Dùng khi hỏi về: TĐKT, danh hiệu thi đua, LĐTT, CSTĐCS, TLĐTT, TLĐXS, Giấy khen CT xã, Bằng khen CT tỉnh, Cờ thi đua, phong trào thi đua, khen thường xuyên/chuyên đề/đột xuất, sáng kiến cơ sở, HĐ TĐKT xã, HĐ sáng k",
+      "extracted": {
+        "document_type": "decision",
+        "number": "81",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "Luật TĐKT 2022, NĐ 152/2025, QĐ 01/2026/QĐ-TTg, TT 15/2025/TT-BNV, QĐ 81/2025 Nghệ An (sửa đổi 2026), TT 07/2026/TT-BGDĐT",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 86",
+      "affected_skill": "dieu-hanh-dang-uy-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:316"
+      ],
+      "context_excerpt": " | Tờ trình → Thông báo KL BTV | | Dự án đầu tư < 3 tỷ | Thường trực ĐU (hoặc CT UBND tự quyết theo phân cấp) | Báo cáo miệng + xác nhận | | Phân bổ ngân sách, vượt thu | BTV Đảng ủy | Tờ trình → Thông báo KL BTV | | Tuyển dụng CC, bổ nhiệm | CT UBND xã (theo QĐ 86, 87/2025) | Quyết định của CT UBND | | Kỷ luật đảng viên | UBKT Đảng ủy + BCH | Nghị quyết BCH | | Điều động CB nội bộ giữa các phòng | CT UBND xã | QĐ điều động | | Phương án giải quyết vụ khiếu nại phức tạp | Thường trực ĐU + CT UBND | Thống nhất trước khi ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "86",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": null,
+        "title_hint": "Quyết định của CT UBND | | Kỷ luật đảng viên | UBKT Đảng ủy + BCH | Nghị quyết BCH | | Điều động CB nội bộ giữa các phòng | CT UBN",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 86",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:249"
+      ],
+      "context_excerpt": "an trọng với Nghĩa Lâm)  > Ngoài 28 NĐ Chính phủ, tỉnh Nghệ An ban hành thêm các quyết định phân cấp cụ thể xuống cấp xã. Đây là lớp thứ hai — áp dụng cho toàn bộ xã tỉnh Nghệ An, trong đó có xã Nghĩa Lâm.  ### 1. PHÂN CẤP CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC  **Theo QĐ 86/2025/QĐ-CTUBND và QĐ 87/2025/QĐ-UBND tỉnh Nghệ An (ngày 10/11/2025, hiệu lực 21/11/2025)**  **Chủ tịch UBND xã được thêm 9 thẩm quyền (tổng hợp từ cả 2 QĐ):**  | STT | Thẩm quyền | Căn cứ | |-----|-----------|--------| | 1 | **Điều động, luân chuyển, biệt phá",
+      "extracted": {
+        "document_type": "decision",
+        "number": "86",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "quyết định phân cấp cụ thể xuống cấp xã",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 86",
+      "affected_skill": "quan-he-cap-tren-ubnd-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:29"
+      ],
+      "context_excerpt": " xã đề nghị (QĐ 676) | | Tư pháp, hộ tịch, chứng thực | Sở Tư pháp | Hướng dẫn nghiệp vụ | | Xây dựng, nhà ở | Sở Xây dựng | Hướng dẫn, kiểm tra | | Tài chính, ngân sách | Sở Tài chính | Hướng dẫn dự toán, quyết toán | | Nội vụ, cán bộ, NCC | Sở Nội vụ | Theo QĐ 86, 87/2025 | | Y tế | Sở Y tế | Hướng dẫn chuyên môn Trạm y tế | | Giáo dục | Sở GD-ĐT | Quản lý trường học | | Thanh tra, KN-TC phức tạp | Thanh tra tỉnh + Ban TCD tỉnh | Hỗ trợ vụ việc phức tạp | | CNTT, chuyển đổi số | Sở TT&TT | Ứng dụng CNTT |  ---  ## C. ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "86",
+        "year": "2025",
+        "authority": null,
+        "locality": null,
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 86",
+      "affected_skill": "quan-ly-can-bo-cong-chuc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:8"
+      ],
+      "context_excerpt": " Lý Cán Bộ, Công Chức, Viên Chức — Xã Nghĩa Lâm  > Khung pháp lý: Luật CBCC 80/2025/QH15 | NĐ 128/2025 | NĐ 129/2025 | NĐ 170/2025 | NĐ 173/2025 | NĐ 33/2023 (sửa đổi) | **QĐ 27/2026/QĐ-UBND Nghệ An** (thay QĐ 87/2025) | **QĐ 28/2026/QĐ-CTUBND Nghệ An** (thay QĐ 86/2025) | cả hai hiệu lực từ ngày ký **13/5/2026**  > ⚠️ **Từ 13/5/2026:** QĐ 86/2025/QĐ-CTUBND và QĐ 87/2025/QĐ-UBND **đã bị bãi bỏ**. Văn bản thay thế: QĐ 27/2026 (UBND tỉnh) và QĐ 28/2026 (CT UBND tỉnh).  ---  ## A. CƠ CẤU NHÂN SỰ XÃ NGHĨA LÂM  ### A1. Cán b",
+      "extracted": {
+        "document_type": "decision",
+        "number": "86",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "Luật CBCC 80/2025/QH15 | NĐ 128/2025 | NĐ 129/2025 | NĐ 170/2025 | NĐ 173/2025 | NĐ 33/2023 (sửa đổi) | **QĐ 27/2026/QĐ-UBND",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 41/2026",
+      "affected_skill": "tai-chinh-ngan-sach-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "chương trình MTQG. Cũng kích hoạt với: NSNN, dự toán, quyết toán, chi thường xuyên, chi đầu tư, nguồn thu, ngân sách xã, kết dư ngân sách, Luật NSNN 89/2025, NĐ 125/2025, NĐ 127/2025, Sở Tài chính, Kho bạc, đầu tư phát triển, quyết định đầu tư, nợ XDCB, MTQG, QĐ 41/2026/QĐ-UBND Nghệ An, thẩm quyền phê duyệt chủ trương mua sắm, ngưỡng 500 triệu, thủ trưởng đơn vị sử dụng ngân sách cấp xã, NĐ 104/2026, chi thường xuyên Điều 40 Luật NSNN.\" ---  # Tài Chính — Ngân Sách — Đầu Tư Công Xã Nghĩa Lâm  > Khung pháp lý: Luật NSNN 89/20",
+      "extracted": {
+        "document_type": "decision",
+        "number": "41",
+        "year": "2026",
+        "authority": null,
+        "locality": "Nghệ An",
+        "title_hint": "Luật NSNN 89/2025, NĐ 125/2025, NĐ 127/2025, Sở Tài chính, Kho bạc, đầu tư phát triển, quyết định đầu tư, nợ XDCB, MTQG, QĐ",
+        "article": "Điều 40",
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.75,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 86/2025",
+      "affected_skill": "quan-ly-can-bo-cong-chuc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:8"
+      ],
+      "context_excerpt": " Lý Cán Bộ, Công Chức, Viên Chức — Xã Nghĩa Lâm  > Khung pháp lý: Luật CBCC 80/2025/QH15 | NĐ 128/2025 | NĐ 129/2025 | NĐ 170/2025 | NĐ 173/2025 | NĐ 33/2023 (sửa đổi) | **QĐ 27/2026/QĐ-UBND Nghệ An** (thay QĐ 87/2025) | **QĐ 28/2026/QĐ-CTUBND Nghệ An** (thay QĐ 86/2025) | cả hai hiệu lực từ ngày ký **13/5/2026**  > ⚠️ **Từ 13/5/2026:** QĐ 86/2025/QĐ-CTUBND và QĐ 87/2025/QĐ-UBND **đã bị bãi bỏ**. Văn bản thay thế: QĐ 27/2026 (UBND tỉnh) và QĐ 28/2026 (CT UBND tỉnh).  ---  ## A. CƠ CẤU NHÂN SỰ XÃ NGHĨA LÂM  ### A1. Cán bộ xã ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "86",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "Luật CBCC 80/2025/QH15 | NĐ 128/2025 | NĐ 129/2025 | NĐ 170/2025 | NĐ 173/2025 | NĐ 33/2023 (sửa đổi) | **QĐ 27/2026/QĐ-UBND",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 87/2025",
+      "affected_skill": "quan-ly-can-bo-cong-chuc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:8"
+      ],
+      "context_excerpt": "h nghề nghiệp, thay đổi vị trí việc làm.\" ---  # Quản Lý Cán Bộ, Công Chức, Viên Chức — Xã Nghĩa Lâm  > Khung pháp lý: Luật CBCC 80/2025/QH15 | NĐ 128/2025 | NĐ 129/2025 | NĐ 170/2025 | NĐ 173/2025 | NĐ 33/2023 (sửa đổi) | **QĐ 27/2026/QĐ-UBND Nghệ An** (thay QĐ 87/2025) | **QĐ 28/2026/QĐ-CTUBND Nghệ An** (thay QĐ 86/2025) | cả hai hiệu lực từ ngày ký **13/5/2026**  > ⚠️ **Từ 13/5/2026:** QĐ 86/2025/QĐ-CTUBND và QĐ 87/2025/QĐ-UBND **đã bị bãi bỏ**. Văn bản thay thế: QĐ 27/2026 (UBND tỉnh) và QĐ 28/2026 (CT UBND tỉnh).  ---  ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "87",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "Luật CBCC 80/2025/QH15 | NĐ 128/2025 | NĐ 129/2025 | NĐ 170/2025 | NĐ 173/2025 | NĐ 33/2023 (sửa đổi) | **QĐ 27/2026/QĐ-UBND",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 101",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md",
+        "references/ho-so-dia-chinh-va-tham-quyen-day-du.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:655",
+        "references/ho-so-dia-chinh-va-tham-quyen-day-du.md:line:10"
+      ],
+      "context_excerpt": "g-xa` ngày 24/8/2026. Đọc thêm khi câu hỏi rơi vào các nhóm sau:  | Tệp trong `references/` | Nội dung | Khi nào đọc | |---|---|---| | `ho-so-dia-chinh-va-tham-quyen-day-du.md` | Mục O (tổng hợp văn bản đất đai), P (trách nhiệm UBND xã trong đăng ký đất đai — NĐ 101/2024), Q (cưỡng chế đất đai — NĐ 102/2024), R (định giá đất — NĐ 226/2025), S (danh mục đầy đủ: HĐND xã 4 nhiệm vụ, UBND xã 45, Chủ tịch UBND xã 44, CC Địa chính 13) | Khi cần tra trách nhiệm/thẩm quyền chi tiết, cưỡng chế kiểm đếm, bảo quản tài sản sau cưỡng ... D nêu trong tài liệu này cần kiểm tra hiệu lực trước khi dẫn chiếu.  ---  ## O. VĂN BẢN PHÁP LÝ ĐẤT ĐAI TỔNG HỢP (Cập nhật đến 5/2026)  | Văn bản | Ngày | Nội dung | Áp dụng với xã | |---|---|---|---| | Luật Đất đai 2024 | 18/01/2024 | Luật gốc | Nền tảng | | NĐ 101/2024/NĐ-CP | 29/7/2024 | Điều tra đất đai, đăng ký, cấp GCN, CSDL | Quy trình đăng ký, cấp GCN | | NĐ 102/2024/NĐ-CP | 30/7/2024 | Chi tiết thi hành Luật ĐĐ 2024 | Thu hồi, bồi thường, cưỡng chế, tranh chấp | | NĐ 88/2024/NĐ-CP | 29/7/2024 | Bồi thường, hỗ tr",
+      "extracted": {
+        "document_type": "decree",
+        "number": "101",
+        "year": "2026",
+        "authority": "government",
+        "locality": null,
+        "title_hint": "Luật Đất đai 2024 | 18/01/2024 | Luật gốc | Nền tảng | | NĐ 101/2024/NĐ-CP | 29/7/2024 | Điều tra đất đai, đăng ký, cấp GCN,",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 226",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md",
+        "references/ho-so-dia-chinh-va-tham-quyen-day-du.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:552",
+        "references/ho-so-dia-chinh-va-tham-quyen-day-du.md:line:16"
+      ],
+      "context_excerpt": "uế | | 7 | 1.013965 | **Sử dụng đất kết hợp đa mục đích, gia hạn phương án SDĐ kết hợp đa mục đích** | UBND xã + CT UBND xã + VPĐKĐĐ |  > ⚠️ **Phát hiện quan trọng từ QĐ 3380:** TTHC 1.013949 — **Giao đất, cho thuê đất** tại cấp xã (từ 25/8/2025, bổ sung theo NĐ 226/2025/NĐ-CP ngày 15/8/2025) — bao gồm cả \"cho thuê đất và cho thuê rừng\". Đây là TTHC mới so với QĐ 2304, cần theo dõi thêm về điều kiện áp dụng cụ thể (đặc biệt là đối tượng được phép: cá nhân hay tổ chức kinh tế).  ### M3. Phân biệt TTHC xã và TTHC tỉnh — Bả ... | CC Địa chính cập nhật dữ liệu | | TT 10/2024/TT-BTNMT | 31/7/2024 | Hồ sơ địa chính, GCN | CC Địa chính lập, chỉnh lý, cập nhật | | NĐ 151/2025/NĐ-CP | 12/6/2025 | Phân định thẩm quyền 2 cấp, phân cấp đất đai | Thẩm quyền cấp xã (hiệu lực đến 01/3/2027) | | NĐ 226/2025/NĐ-CP | 15/8/2025 | Sửa đổi các NĐ thi hành Luật ĐĐ | Bổ sung TTHC mới tại cấp xã | | NĐ 49/2026/NĐ-CP | 31/01/2026 | Chi tiết NQ 254/2025/QH15 | Phân cấp cấp GCN sau CMĐSDĐ | | QĐ 676/QĐ-UBND NA | 25/02/2026 | Tiếp tục dùng khung NĐ 151/2025 tại Nghệ An",
+      "extracted": {
+        "document_type": "decree",
+        "number": "226",
+        "year": "2025",
+        "authority": "government",
+        "locality": "Nghệ An",
+        "title_hint": "Luật ĐĐ | Bổ sung TTHC mới tại cấp xã | | NĐ 49/2026/NĐ-CP | 31/01/2026 | Chi tiết NQ 254/2025/QH15 | Phân cấp cấp GCN sau C",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "HIGH_CONFIDENCE_REVIEW",
+      "confidence": {
+        "score": 0.9,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context",
+          "candidate ranked but not verified"
+        ]
+      },
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-decree-226-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "226/2025/NĐ-CP",
+          "document_type": "decree",
+          "status": "candidate_only_not_verified_for_raw_citation",
+          "confidence": {
+            "score": 1.0,
+            "level": "high",
+            "reasons": [
+              "document type matches",
+              "number matches",
+              "year matches",
+              "skill context does not confirm field"
+            ]
+          }
+        }
+      ],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 88",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md",
+        "references/ho-so-dia-chinh-va-tham-quyen-day-du.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3",
+        "references/ho-so-dia-chinh-va-tham-quyen-day-du.md:line:12"
+      ],
+      "context_excerpt": " trật tự xây dựng, quy hoạch đô thị nông thôn. Cũng kích hoạt với: sổ đỏ, GCN, GCNQSDĐ, CMĐSDĐ, thu hồi đất, bồi thường, tái định cư, cưỡng chế, quy hoạch SDĐ, biến động đất, hồ sơ địa chính, dự án liên xã, tổ chức thuê đất, Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm đất đai, tháo gỡ dự án tồn đọng, cấp phép XD, NĐ 140/2025, Luật XD 135/2025, Sở Xây dựng quy hoạch, NĐ 145/2025, Luật QH ĐT&NT.\" metadata:   author: UBND xã Nghĩa Lâm   versio ... 24 | 18/01/2024 | Luật gốc | Nền tảng | | NĐ 101/2024/NĐ-CP | 29/7/2024 | Điều tra đất đai, đăng ký, cấp GCN, CSDL | Quy trình đăng ký, cấp GCN | | NĐ 102/2024/NĐ-CP | 30/7/2024 | Chi tiết thi hành Luật ĐĐ 2024 | Thu hồi, bồi thường, cưỡng chế, tranh chấp | | NĐ 88/2024/NĐ-CP | 29/7/2024 | Bồi thường, hỗ trợ, tái định cư | CT UBND xã phê duyệt phương án | | TT 09/2024/TT-BTNMT | 31/7/2024 | CSDL quốc gia về đất đai | CC Địa chính cập nhật dữ liệu | | TT 10/2024/TT-BTNMT | 31/7/2024 | Hồ sơ địa chính, GCN | CC Địa chính ",
+      "extracted": {
+        "document_type": "decree",
+        "number": "88",
+        "year": "2024",
+        "authority": "government",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 151",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md",
+        "references/ho-so-dia-chinh-va-tham-quyen-day-du.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3",
+        "references/ho-so-dia-chinh-va-tham-quyen-day-du.md:line:15"
+      ],
+      "context_excerpt": "ây dựng, quản lý trật tự xây dựng, quy hoạch đô thị nông thôn. Cũng kích hoạt với: sổ đỏ, GCN, GCNQSDĐ, CMĐSDĐ, thu hồi đất, bồi thường, tái định cư, cưỡng chế, quy hoạch SDĐ, biến động đất, hồ sơ địa chính, dự án liên xã, tổ chức thuê đất, Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm đất đai, tháo gỡ dự án tồn đọng, cấp phép XD, NĐ 140/2025, Luật XD 135/2025, Sở Xây dựng quy hoạch, NĐ 145/2025, Luật QH ĐT&NT.\" metadata:   author: UBND xã Ngh ... i thường, hỗ trợ, tái định cư | CT UBND xã phê duyệt phương án | | TT 09/2024/TT-BTNMT | 31/7/2024 | CSDL quốc gia về đất đai | CC Địa chính cập nhật dữ liệu | | TT 10/2024/TT-BTNMT | 31/7/2024 | Hồ sơ địa chính, GCN | CC Địa chính lập, chỉnh lý, cập nhật | | NĐ 151/2025/NĐ-CP | 12/6/2025 | Phân định thẩm quyền 2 cấp, phân cấp đất đai | Thẩm quyền cấp xã (hiệu lực đến 01/3/2027) | | NĐ 226/2025/NĐ-CP | 15/8/2025 | Sửa đổi các NĐ thi hành Luật ĐĐ | Bổ sung TTHC mới tại cấp xã | | NĐ 49/2026/NĐ-CP | 31/01/2026 | Chi tiết N",
+      "extracted": {
+        "document_type": "decree",
+        "number": "151",
+        "year": "2024",
+        "authority": "government",
+        "locality": null,
+        "title_hint": "Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 31/2026",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": " thị nông thôn. Cũng kích hoạt với: sổ đỏ, GCN, GCNQSDĐ, CMĐSDĐ, thu hồi đất, bồi thường, tái định cư, cưỡng chế, quy hoạch SDĐ, biến động đất, hồ sơ địa chính, dự án liên xã, tổ chức thuê đất, Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm đất đai, tháo gỡ dự án tồn đọng, cấp phép XD, NĐ 140/2025, Luật XD 135/2025, Sở Xây dựng quy hoạch, NĐ 145/2025, Luật QH ĐT&NT.\" metadata:   author: UBND xã Nghĩa Lâm   version: 2.2.0   updated: 2026-06-14   mer",
+      "extracted": {
+        "document_type": "decision",
+        "number": "31",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 32/2026",
+      "affected_skill": "cap-phep-xay-dung-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:394"
+      ],
+      "context_excerpt": "Đ-CP** | Phân quyền, phân cấp trong XD | Bổ sung thẩm quyền CT UBND xã | | **NĐ 102/2024/NĐ-CP** | Xử phạt VPHC lĩnh vực XD | Tra mức phạt cụ thể | | **Luật QH Đô thị và Nông thôn** | Quy hoạch làm căn cứ cấp phép | | | **QĐ 82/2025/QĐ-UBND Nghệ An** (sửa bởi QĐ 32/2026) | Điều kiện tách thửa, hạn mức — liên quan khi cấp phép kèm tách thửa | |  ---  ## 13. ĐIỀU PHỐI VỚI SKILL KHÁC  > 📌 **Từ ngày 24/8/2026, đây là nơi duy nhất giữ chi tiết cấp giấy phép xây dựng.** Skill `dat-dai-xa` (mục E) và `quy-hoach-xay-dung-xa` (mục 12",
+      "extracted": {
+        "document_type": "decision",
+        "number": "32",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "Luật QH Đô thị và Nông thôn** | Quy hoạch làm căn cứ cấp phép | | | **QĐ 82/2025/QĐ-UBND Nghệ An** (sửa bởi QĐ 32/2026) | Đi",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 32/2026",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:149"
+      ],
+      "context_excerpt": "| **Trưng dụng đất** | CT UBND **xã** ⭐ MỚI | A3.k | | Dự án liên 2 xã trở lên (bất kỳ) | CT UBND **tỉnh** | Điều 3.2.a | | Thu hồi đất NN khi phần còn lại < DT tối thiểu, dân đồng ý (cây hàng năm/lâu năm/NTTS: <100m²; rừng SX: <500m²) | CT UBND **xã** ⭐ MỚI (QĐ 32/2026) | Điều 3.3 QĐ 32 | | Dự án hỗn hợp nhiều hình thức giao thuê | CT UBND **tỉnh** | Điều 3.2.a |  ---  ### A6. ĐIỀU KHOẢN CHUYỂN TIẾP QĐ 30/2026  - Hồ sơ đang thực hiện **trước 11/6/2026**: cơ quan đang giải quyết tiếp tục thực hiện, không chuyển lại - Người c",
+      "extracted": {
+        "document_type": "decision",
+        "number": "32",
+        "year": "2026",
+        "authority": null,
+        "locality": null,
+        "title_hint": null,
+        "article": "Điều 3",
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.75,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "CV 2986",
+      "affected_skill": "sap-xep-nhan-su-giao-duc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "--- name: sap-xep-nhan-su-giao-duc-xa description: \"Hỗ trợ Chủ tịch UBND xã Nghĩa Lâm xây dựng tiêu chí, lựa chọn, bố trí nhân sự và cơ cấu tổ chức khi sắp xếp cơ sở giáo dục công lập thuộc thẩm quyền UBND cấp xã, theo CV 2986/SGDĐT-TCCB ngày 18/8/2026 và CV 10297/UBND-TH ngày 13/8/2026. Dùng khi hỏi về: sáp nhập trường, lựa chọn hiệu trưởng, bố trí phó hiệu trưởng, tiêu chí chọn hiệu trưởng, số phó hiệu trưởng theo phân hiệu, tiếp nhận nguyên trạng giáo viên, bố trí theo vị trí vi",
+      "extracted": {
+        "document_type": "official_letter",
+        "number": "2986",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 145",
+      "affected_skill": "quy-hoach-xay-dung-xa",
+      "source_file": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "source_location": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md:line:7"
+      ],
+      "context_excerpt": " QĐ 676/QĐ-UBND nêu trong tài liệu này cần kiểm tra hiệu lực trước khi dẫn chiếu.  ---  # Quy Hoạch Đô Thị và Nông Thôn — Trách Nhiệm UBND Xã Nghĩa Lâm  > **Căn cứ:** HD Sở Xây dựng Nghệ An (CV .../SXD-QHKT tháng 10/2025) | Luật Quy hoạch ĐT&NT 47/2024/QH15 | NĐ 145/2025/NĐ-CP | NĐ 178/2025/NĐ-CP | NQ 66.1/2025/NQ-CP | NQ 66.2/2025/NQ-CP | TT 16/2025/TT-BXD > **Hiệu lực NĐ 145:** đến 01/3/2027 (các quy định phân cấp 2 cấp)  ---  ## 1. BA VAI TRÒ CỦA UBND XÃ TRONG QUY HOẠCH  | Vai trò | Loại quy hoạch | Căn cứ | |---|---|",
+      "extracted": {
+        "document_type": "decree",
+        "number": "145",
+        "year": "2025",
+        "authority": "government",
+        "locality": "Nghệ An",
+        "title_hint": "Luật Quy hoạch ĐT&NT 47/2024/QH15 | NĐ 145/2025/NĐ-CP | NĐ 178/2025/NĐ-CP | NQ 66",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 71",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "references/ho-so-dia-chinh-va-tham-quyen-day-du.md"
+      ],
+      "source_location": [
+        "references/ho-so-dia-chinh-va-tham-quyen-day-du.md:line:142"
+      ],
+      "context_excerpt": " địa bàn cấp xã nơi có đất bị thu hồi** (ưu tiên số 1) 2. Tại cấp xã khác có điều kiện tương đương (khi cấp xã có đất thu hồi không có đất TĐC) 3. Ưu tiên vị trí thuận lợi để hình thành khu TĐC  ---  ## R. ĐỊNH GIÁ ĐẤT — THẨM QUYỀN CẤP XÃ (NĐ 226/2025 SỬA ĐỔI NĐ 71/2024)  **Điều 35.3 (mới theo NĐ 226) — Phê duyệt đồng thời giá đất và bồi thường:**  > *Trường hợp giá đất cụ thể được áp dụng để tính tiền bồi thường khi Nhà nước thu hồi đất:* > - CC Địa chính cấp xã **cung cấp phương án giá đất** cho đơn vị thực hiện bồi t",
+      "extracted": {
+        "document_type": "decree",
+        "number": "71",
+        "year": "2025",
+        "authority": "government",
+        "locality": null,
+        "title_hint": null,
+        "article": "Điều 35",
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.9,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 30",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "quy hoạch đô thị nông thôn. Cũng kích hoạt với: sổ đỏ, GCN, GCNQSDĐ, CMĐSDĐ, thu hồi đất, bồi thường, tái định cư, cưỡng chế, quy hoạch SDĐ, biến động đất, hồ sơ địa chính, dự án liên xã, tổ chức thuê đất, Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm đất đai, tháo gỡ dự án tồn đọng, cấp phép XD, NĐ 140/2025, Luật XD 135/2025, Sở Xây dựng quy hoạch, NĐ 145/2025, Luật QH ĐT&NT.\" metadata:   author: UBND xã Nghĩa Lâm   version: 2.2.0   updated:",
+      "extracted": {
+        "document_type": "decision",
+        "number": "30",
+        "year": "2024",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "CV 4168",
+      "affected_skill": "tham-dinh-van-ban-ubnd-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:571"
+      ],
+      "context_excerpt": "theo-linh-vuc.md` — Danh sách căn cứ đúng theo từng lĩnh vực tại Nghĩa Lâm  ---  ## BỔ SUNG: MẪU VĂN BẢN CHÍNH THỨC CẤP XÃ ### Căn cứ: Phụ lục ban hành kèm Công văn 4168/BNV-CQĐP ngày 23/6/2025 của Bộ Nội vụ  ---  ## A. PHÂN BIỆT 3 NHÓM CHỦ THỂ BAN HÀNH  Theo CV 4168/BNV-CQĐP, Phụ lục chia thành 3 nhóm mẫu rõ ràng:  | Nhóm | Chủ thể | Phần mở văn bản | Phần ký | |---|---|---|---| | **I** | **UBND xã** (tập thể) | `ỦY BAN NHÂN DÂN [tên xã]` | `TM. ỦY BAN NHÂN DÂN / CHỦ TỊCH` | | **II** | **Chủ tịch UBND xã** (cá nhân) | `C",
+      "extracted": {
+        "document_type": "official_letter",
+        "number": "4168",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Công văn 4168/BNV-CQĐP ngày 23/6/2025 của Bộ Nội vụ --- ## A",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 120",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": ", tài chính, ngân sách, tài sản công, nội vụ, cán bộ công chức, nông nghiệp, môi trường, khoa học công nghệ, văn hóa thể thao du lịch, công thương, xây dựng, quy hoạch đô thị nông thôn, thanh tra, giáo dục, y tế, đất đai, dân tộc tôn giáo. Cũng kích hoạt với: NĐ 120 đến NĐ 151/2025, phân quyền phân cấp 2 cấp, thẩm quyền xã trong lĩnh vực X, xã có được làm Y không, ai có thẩm quyền quyết định Z, phân định thẩm quyền tỉnh-xã, không còn cấp huyện, mô hình 2 cấp từ 01/7/2025, an toàn thực phẩm xã, ATTP cấp xã, cấp giấy chứng",
+      "extracted": {
+        "document_type": "decree",
+        "number": "120",
+        "year": "2025",
+        "authority": "government",
+        "locality": null,
+        "title_hint": "quyết định Z, phân định thẩm quyền tỉnh-xã, không còn cấp huyện, mô hình 2 cấp từ 01/7/2025, an toàn thực phẩm xã, ATTP cấp xã, cấ",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NQ 15",
+      "affected_skill": "giai-quyet-kien-nghi-cu-tri-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:391"
+      ],
+      "context_excerpt": " sát QH và HĐND 87/2015** | Quyền giám sát của HĐND với việc giải quyết KN | | **Quy chế làm việc HĐND xã Nghĩa Lâm** | Quy định cụ thể TXCT, kỳ họp, báo cáo | | **Quy chế làm việc UBND xã (QĐ 210/QĐ-UBND)** | Trách nhiệm UBND trong giải quyết KN cử tri | | **NQ 15-NQ/ĐU ngày 06/11/2025** | NQ Đảng ủy xã Nghĩa Lâm về tăng cường tiếp dân, GQ KN |  ---  ## 12. ĐIỀU PHỐI VỚI SKILL KHÁC  - **`tiep-cong-dan-khieu-nai-to-cao`** — khi cử tri đến trực tiếp phản ánh cá nhân (không qua kênh HĐND/TXCT) - **`bao-cao-kt-xh-xa`** — k",
+      "extracted": {
+        "document_type": "resolution",
+        "number": "15",
+        "year": "2015",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NQ 15",
+      "affected_skill": "tiep-cong-dan-khieu-nai-to-cao",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:44"
+      ],
+      "context_excerpt": "0 ngày) | Nghệ An | | TT 06/2025/TT-TTCP ngày 29/9/2025 | Chế độ thông tin, báo cáo — gửi qua I-office trước ngày 12 kỳ báo cáo | 01/10/2025 | | NĐ 141/2025/NĐ-CP ngày 12/6/2025 | Phân định thẩm quyền chính quyền 2 cấp trong lĩnh vực Thanh tra | 01/7/2025 | | NQ 15-NQ/ĐU ngày 06/11/2025 Đảng ủy xã | NQ BTV Đảng ủy Nghĩa Lâm về tăng cường lãnh đạo công tác tiếp dân | **Nghĩa Lâm** |  ---  ## I. TIẾP CÔNG DÂN TẠI XÃ NGHĨA LÂM  ### Lịch tiếp công dân bắt buộc  **Hiện hành (đến 30/6/2026):** - Chủ tịch UBND xã: **1 ngày/tuầ",
+      "extracted": {
+        "document_type": "resolution",
+        "number": "15",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NQ 15/2025",
+      "affected_skill": "tai-chinh-ngan-sach-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:205"
+      ],
+      "context_excerpt": "2026 của Chính phủ. **Hiệu lực kể từ ngày ký ban hành (08/7/2026).** Ký bởi Phó Chủ tịch UBND tỉnh Bùi Thanh An, theo đề nghị của Giám đốc Sở Tài chính tại Tờ trình số 5497/TTr-STC ngày 25/6/2026.  ⚠️ **Đây là văn bản phân cấp hiện hành, thay cho việc áp dụng NQ 15/2025/NQ-HĐND.** NQ 15/2025 được ban hành để triển khai NĐ 98/2025/NĐ-CP — nghị định này đã bị NĐ 104/2026/NĐ-CP thay thế. Khi soạn văn bản mua sắm, **viện dẫn QĐ 41/2026/QĐ-UBND**; không viện dẫn NQ 15/2025 để tránh mâu thuẫn căn cứ.  ### J1. Phạm vi điều chỉnh (Đ",
+      "extracted": {
+        "document_type": "resolution",
+        "number": "15",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "UBND tỉnh Bùi Thanh An",
+        "title_hint": "nghị định này đã bị NĐ 104/2026/NĐ-CP thay thế",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 3380",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:524"
+      ],
+      "context_excerpt": "hực hiện + CT UBND xã ký xác nhận | | Dân muốn hợp nhiều thửa thành 1 | Hợp thửa đất | CC Địa chính thực hiện + CT UBND xã ký xác nhận |  ---  ## M. DANH MỤC TTHC ĐẤT ĐAI CHÍNH THỨC TẠI CẤP XÃ  > Căn cứ: QĐ 2304/QĐ-BNNMT ngày 23/6/2025 (hiệu lực 01/7/2025) và QĐ 3380/QĐ-BNNMT ngày 25/8/2025 của Bộ Nông nghiệp và Môi trường — công bố danh mục TTHC lĩnh vực đất đai tại UBND cấp xã.  ### M1. TTHC do UBND xã / Chủ tịch UBND xã thực hiện (từ QĐ 2304)  | STT | Mã TTHC | Tên thủ tục | Cơ quan phối hợp | |---|---|---|---| | 1 | 1",
+      "extracted": {
+        "document_type": "decision",
+        "number": "3380",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": null,
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 72/2025",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:222"
+      ],
+      "context_excerpt": " SAU KHI** đã bàn giao mặt bằng đúng hạn - Nhiều hộ cùng thửa: hỗ trợ riêng từng hộ đã tách hộ khẩu hoặc đủ điều kiện tách hộ + có nhà ở riêng biệt - Kinh phí: tính vào kinh phí bồi thường, hỗ trợ, TĐC của dự án  ### C-BIS.1b. Điều kiện bồi thường bằng đất ở (QĐ 72/2025, sửa đổi bởi QĐ 32/2026 — HLực 11/6/2026)  Điều kiện để bồi thường bằng đất ở thay vì tiền (Điều 3 QĐ 72/2025, sửa Điều 2.1 QĐ 32/2026): - Thửa đất bồi thường phù hợp quy hoạch SDĐ cấp huyện trước 01/7/2025 hoặc quy hoạch phân khu đã duyệt, thuộc khu chia lô ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "72",
+        "year": "2025",
+        "authority": null,
+        "locality": null,
+        "title_hint": null,
+        "article": "Điều 3",
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.75,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 87",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:249"
+      ],
+      "context_excerpt": " > Ngoài 28 NĐ Chính phủ, tỉnh Nghệ An ban hành thêm các quyết định phân cấp cụ thể xuống cấp xã. Đây là lớp thứ hai — áp dụng cho toàn bộ xã tỉnh Nghệ An, trong đó có xã Nghĩa Lâm.  ### 1. PHÂN CẤP CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC  **Theo QĐ 86/2025/QĐ-CTUBND và QĐ 87/2025/QĐ-UBND tỉnh Nghệ An (ngày 10/11/2025, hiệu lực 21/11/2025)**  **Chủ tịch UBND xã được thêm 9 thẩm quyền (tổng hợp từ cả 2 QĐ):**  | STT | Thẩm quyền | Căn cứ | |-----|-----------|--------| | 1 | **Điều động, luân chuyển, biệt phái công chức** giữa các p",
+      "extracted": {
+        "document_type": "decision",
+        "number": "87",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "quyết định phân cấp cụ thể xuống cấp xã",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 87",
+      "affected_skill": "quan-ly-can-bo-cong-chuc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:8"
+      ],
+      "context_excerpt": "h nghề nghiệp, thay đổi vị trí việc làm.\" ---  # Quản Lý Cán Bộ, Công Chức, Viên Chức — Xã Nghĩa Lâm  > Khung pháp lý: Luật CBCC 80/2025/QH15 | NĐ 128/2025 | NĐ 129/2025 | NĐ 170/2025 | NĐ 173/2025 | NĐ 33/2023 (sửa đổi) | **QĐ 27/2026/QĐ-UBND Nghệ An** (thay QĐ 87/2025) | **QĐ 28/2026/QĐ-CTUBND Nghệ An** (thay QĐ 86/2025) | cả hai hiệu lực từ ngày ký **13/5/2026**  > ⚠️ **Từ 13/5/2026:** QĐ 86/2025/QĐ-CTUBND và QĐ 87/2025/QĐ-UBND **đã bị bãi bỏ**. Văn bản thay thế: QĐ 27/2026 (UBND tỉnh) và QĐ 28/2026 (CT UBND tỉnh).  ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "87",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "Luật CBCC 80/2025/QH15 | NĐ 128/2025 | NĐ 129/2025 | NĐ 170/2025 | NĐ 173/2025 | NĐ 33/2023 (sửa đổi) | **QĐ 27/2026/QĐ-UBND",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "CV 2402/2026",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:13"
+      ],
+      "context_excerpt": "Nghĩa Lâm  Khung pháp lý: Luật Đất đai 2024 | NĐ 151/2025 | NĐ 102/2024 | NĐ 88/2024 | NĐ 49/2026 | **QĐ 30/2026/QĐ-UBND Nghệ An** (thay khoản 1 Điều 1 QĐ 676, HLực 11/6/2026–01/3/2027) | QĐ 31/2026/QĐ-UBND Nghệ An (HLực 11/6/2026) | CV Sở NN&MT Nghệ An (thay CV 2402/2026)  > ⚠️ **Từ 11/6/2026:** QĐ 676/QĐ-UBND (khoản 1 Điều 1) HẾT HIỆU LỰC. Văn bản nền tảng mới về thẩm quyền đất đai cấp xã tại Nghệ An: **QĐ 30/2026/QĐ-UBND**. Hiệu lực đến 01/3/2027 — sau đó cần theo dõi văn bản thay thế.  ---  ## A. PHÂN CẤP THẨM QUYỀN ĐẤT ĐA",
+      "extracted": {
+        "document_type": "official_letter",
+        "number": "2402",
+        "year": "2026",
+        "authority": null,
+        "locality": "Nghệ An",
+        "title_hint": "Luật Đất đai 2024 | NĐ 151/2025 | NĐ 102/2024 | NĐ 88/2024 | NĐ 49/2026 | **QĐ 30/2026/QĐ-UBND Nghệ An** (thay khoản 1 Điều",
+        "article": "Điều 1",
+        "clause": "khoản 1"
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.75,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "CV 9270",
+      "affected_skill": "dieu-hanh-ubnd-xa",
+      "source_file": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "source_location": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md:line:116"
+      ],
+      "context_excerpt": " trụ sở UBND xã → Bước 1: Chánh VP/công chức trực tiếp ra tiếp nhận, mời vào phòng chờ → Bước 2: Báo cáo ngay CT UBND xã → Bước 3: CT quyết định: tiếp luôn hoặc hẹn ngày cụ thể (có văn bản) → Bước 4: Nếu đông, phức tạp → báo cáo ngay CT UBND tỉnh xin chỉ đạo (CV 9270) → Bước 5: Phối hợp Công an xã đảm bảo ANTT; mời đại diện MTTQ tham dự → Tuyệt đối không: từ chối, xua đuổi, không gặp mặt  TH8: Nhận được văn bản chỉ đạo khẩn của UBND tỉnh ngoài giờ → Văn thư báo cáo ngay CT/PCT trực → CT/PCT quyết định xử lý hay chờ đến gi",
+      "extracted": {
+        "document_type": "official_letter",
+        "number": "9270",
+        "year": null,
+        "authority": "local_people_committee",
+        "locality": null,
+        "title_hint": "quyết định: tiếp luôn hoặc hẹn ngày cụ thể (có văn bản) → Bước 4: Nếu đông, phức tạp → báo cáo ngay CT UBND tỉnh xin chỉ đạo (CV 9",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.55,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing year"
+      ]
+    },
+    {
+      "raw_citation": "CV 9270",
+      "affected_skill": "tiep-cong-dan-khieu-nai-to-cao",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:534"
+      ],
+      "context_excerpt": "`** — Thời hạn giải quyết chi tiết và các mẫu văn bản: đọc khi cần kiểm tra thời hạn pháp định hoặc soạn mẫu cụ thể - **`references/bao-cao-chi-dao-nghe-an.md`** — Chế độ báo cáo Nghệ An, chỉ đạo đặc biệt của tỉnh, NQ 15-NQ/ĐU Đảng ủy xã, hướng dẫn UBND tỉnh (CV 9270): đọc khi cần tra cứu yêu cầu báo cáo định kỳ hoặc chỉ đạo đặc thù Nghệ An ",
+      "extracted": {
+        "document_type": "official_letter",
+        "number": "9270",
+        "year": null,
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.55,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing year"
+      ]
+    },
+    {
+      "raw_citation": "NĐ 142",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:146"
+      ],
+      "context_excerpt": "t tự xây dựng, xử lý vi phạm trong thẩm quyền - Đề xuất, tổ chức lập quy hoạch xây dựng điểm dân cư nông thôn (tỉnh phê duyệt) - Theo dõi thi công công trình trên địa bàn  **Thuộc tỉnh:** Cấp phép dự án lớn, khu đô thị, công trình đặc biệt.  ### 3.7 Giáo dục (NĐ 142 + 143)  **Xã có thẩm quyền:** - Quản lý cơ sở giáo dục mầm non, tiểu học được phân cấp - Hỗ trợ phổ cập giáo dục, xóa mù chữ; vận động trẻ đến trường - **Hội đồng Tư vấn Giáo dục xã** (NĐ 142/2025 + NĐ 315/2025): tổ chức tư vấn, phản biện chính sách giáo dục ",
+      "extracted": {
+        "document_type": "decree",
+        "number": "142",
+        "year": "2025",
+        "authority": "government",
+        "locality": null,
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 142",
+      "affected_skill": "quan-ly-giao-duc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "--- name: quan-ly-giao-duc-xa description: \"Hỗ trợ nghiệp vụ quản lý giáo dục tại UBND xã Nghĩa Lâm theo NĐ 142/2025 và NĐ 143/2025. Dùng khi hỏi về: quản lý trường mầm non và tiểu học trực tiếp sau mô hình 2 cấp từ 01/7/2025, thẩm quyền xã trong phê duyệt kế hoạch năm học và tài chính trường, phổ cập giáo dục MN 5 tuổi/TH mức độ 3/THCS mức độ 2, xóa mù chữ mức độ 2, h",
+      "extracted": {
+        "document_type": "decree",
+        "number": "142",
+        "year": "2025",
+        "authority": "government",
+        "locality": "Nghĩa Lâm",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 147",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:154"
+      ],
+      "context_excerpt": " phổ cập giáo dục, xóa mù chữ; vận động trẻ đến trường - **Hội đồng Tư vấn Giáo dục xã** (NĐ 142/2025 + NĐ 315/2025): tổ chức tư vấn, phản biện chính sách giáo dục trên địa bàn - Phối hợp với Sở GD&ĐT trong kiểm tra, đánh giá các cơ sở giáo dục  ### 3.8 Y tế (NĐ 147 + 148)  **Xã có thẩm quyền:** - Quản lý Trạm Y tế xã; đảm bảo nhân lực, cơ sở vật chất Trạm - Triển khai các chương trình y tế quốc gia (tiêm chủng, kiểm soát dịch bệnh, SKSS) - Vệ sinh an toàn thực phẩm tại cơ sở — kiểm tra hộ kinh doanh nhỏ - Theo dõi, báo ",
+      "extracted": {
+        "document_type": "decree",
+        "number": "147",
+        "year": "2025",
+        "authority": "government",
+        "locality": null,
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 147",
+      "affected_skill": "quan-ly-y-te-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "ệ BHYT, bảo hiểm y tế toàn dân, sức khỏe bà mẹ trẻ em, suy dinh dưỡng trẻ em, kế hoạch hóa gia đình, an toàn thực phẩm, vệ sinh an toàn thực phẩm, cơ sở vật chất trạm y tế, kinh phí y tế xã. Cũng kích hoạt với: TYT, trạm xá, y tế thôn bản, cộng tác viên y tế, NĐ 147/2025, NĐ 148/2025, Sở Y tế Nghệ An, tiêu chí 13 NTM, tiêu chí 15 NTM, QĐ 1102/QĐ-BYT, SKSS, phòng chống sốt xuất huyết, tả lỵ, cúm, COVID, lao, tăng huyết áp, đái tháo đường, phục hồi chức năng.\" metadata:   author: UBND xã Nghĩa Lâm   version: 1.0.0   update",
+      "extracted": {
+        "document_type": "decree",
+        "number": "147",
+        "year": "2025",
+        "authority": "government",
+        "locality": "Nghệ An",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 150",
+      "affected_skill": "bo-may-phong-chuyen-mon-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "--- name: bo-may-phong-chuyen-mon-xa description: \"Hỗ trợ toàn bộ nghiệp vụ tổ chức, vận hành bộ máy các phòng chuyên môn thuộc UBND xã Nghĩa Lâm theo NĐ 150/2025/NĐ-CP và NĐ 370/2025/NĐ-CP. Sử dụng skill này BẮT BUỘC khi người dùng hỏi về: cơ cấu tổ chức UBND xã, phòng chuyên môn xã, Văn phòng HĐND-UBND, Phòng Kinh tế, Phòng Văn hóa-Xã hội, chức năng nhiệm vụ phòng, thành lập phòng, bổ nhiệm Trưởng phòng, Phó Trư",
+      "extracted": {
+        "document_type": "decree",
+        "number": "150",
+        "year": "2025",
+        "authority": "government",
+        "locality": "Nghĩa Lâm",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 370",
+      "affected_skill": "bo-may-phong-chuyen-mon-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "--- name: bo-may-phong-chuyen-mon-xa description: \"Hỗ trợ toàn bộ nghiệp vụ tổ chức, vận hành bộ máy các phòng chuyên môn thuộc UBND xã Nghĩa Lâm theo NĐ 150/2025/NĐ-CP và NĐ 370/2025/NĐ-CP. Sử dụng skill này BẮT BUỘC khi người dùng hỏi về: cơ cấu tổ chức UBND xã, phòng chuyên môn xã, Văn phòng HĐND-UBND, Phòng Kinh tế, Phòng Văn hóa-Xã hội, chức năng nhiệm vụ phòng, thành lập phòng, bổ nhiệm Trưởng phòng, Phó Trưởng phòng, biên chế p",
+      "extracted": {
+        "document_type": "decree",
+        "number": "370",
+        "year": "2025",
+        "authority": "government",
+        "locality": "Nghĩa Lâm",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 85",
+      "affected_skill": "dau-tu-cong-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "MTQG, vốn ngân sách xã, vốn tỉnh bổ sung có mục tiêu, nợ xây dựng cơ bản. Cũng kích hoạt với: ĐTC, vốn ĐTC, kế hoạch ĐTC, danh mục ĐTC, phê duyệt dự án, QĐ đầu tư, nguồn vốn, giải ngân, thanh toán khối lượng, quyết toán công trình, Luật ĐTC 2024, NĐ 127/2025, NĐ 85/2025, NĐ 275/2025, Luật 90/2025/QH15, Kho bạc NN, kiểm soát chi, tỷ lệ giải ngân, nợ đọng XDCB.\" ---  # Đầu Tư Công — Xã Nghĩa Lâm  > **Căn cứ:** Luật Đầu tư công 2024 (sửa đổi bởi Luật 90/2025/QH15) | NĐ 85/2025/NĐ-CP (sửa đổi bởi NĐ 275/2025) | NĐ 127/2025/",
+      "extracted": {
+        "document_type": "decree",
+        "number": "85",
+        "year": "2024",
+        "authority": "government",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Luật ĐTC 2024, NĐ 127/2025, NĐ 85/2025, NĐ 275/2025, Luật 90/2025/QH15, Kho bạc NN, kiểm soát chi, tỷ lệ giải ngân, nợ đọng",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NQ 12",
+      "affected_skill": "dieu-hanh-ubnd-xa",
+      "source_file": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "source_location": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md:line:156"
+      ],
+      "context_excerpt": "Ban hành, cập nhật theo NĐ 30/2020 | | 7 | Kế hoạch tiếp công dân | Đầu năm + lịch tuần | | 8 | Kế hoạch kiểm tra nội bộ | Đầu năm | | 9 | Báo cáo sơ kết 6 tháng | Tháng 6 | | 10 | Báo cáo tổng kết năm | Tháng 12 |  ---  ## 20. THẨM QUYỀN ĐẦU TƯ MUA SẮM CNTT (NQ 12/2025/NQ-HĐND ngày 10/7/2025)  Hiệu lực: từ ngày **21/7/2025**.  **Phạm vi áp dụng:** Mua sắm đầu tư hệ thống thông tin, phần cứng, phần mềm, cơ sở dữ liệu, thuê dịch vụ CNTT không có sẵn trên thị trường — sử dụng **kinh phí chi thường xuyên** ngân sách nhà nư",
+      "extracted": {
+        "document_type": "resolution",
+        "number": "12",
+        "year": "2020",
+        "authority": "ministry",
+        "locality": null,
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NQ 29",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": " với: sổ đỏ, GCN, GCNQSDĐ, CMĐSDĐ, thu hồi đất, bồi thường, tái định cư, cưỡng chế, quy hoạch SDĐ, biến động đất, hồ sơ địa chính, dự án liên xã, tổ chức thuê đất, Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm đất đai, tháo gỡ dự án tồn đọng, cấp phép XD, NĐ 140/2025, Luật XD 135/2025, Sở Xây dựng quy hoạch, NĐ 145/2025, Luật QH ĐT&NT.\" metadata:   author: UBND xã Nghĩa Lâm   version: 2.2.0   updated: 2026-06-14   merged-from: dat-dai-xay-dun",
+      "extracted": {
+        "document_type": "resolution",
+        "number": "29",
+        "year": "2024",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NQ 29/2026",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": " với: sổ đỏ, GCN, GCNQSDĐ, CMĐSDĐ, thu hồi đất, bồi thường, tái định cư, cưỡng chế, quy hoạch SDĐ, biến động đất, hồ sơ địa chính, dự án liên xã, tổ chức thuê đất, Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm đất đai, tháo gỡ dự án tồn đọng, cấp phép XD, NĐ 140/2025, Luật XD 135/2025, Sở Xây dựng quy hoạch, NĐ 145/2025, Luật QH ĐT&NT.\" metadata:   author: UBND xã Nghĩa Lâm   version: 2.2.0   updated: 2026-06-14   merged-from: dat-dai-xay-dung-xa ",
+      "extracted": {
+        "document_type": "resolution",
+        "number": "29",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Luật Đất đai 2024, NĐ 151, NĐ 102, NĐ 88, NĐ 49/2026, QĐ 30/2026, QĐ 31/2026, QĐ 676, Sở NN&MT, NQ 29/2026, miễn trách nhiệm",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NQ 37",
+      "affected_skill": "sap-xep-nhan-su-giao-duc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "heo vị trí việc làm, dạy liên trường, điều động biệt phái, nhân sự hỗ trợ giáo dục, kế toán văn thư thủ quỹ trường, viên chức dôi dư, tinh giản biên chế, giáo viên hợp đồng, tổ chuyên môn, tổ trưởng tổ phó, báo cáo sắp xếp nhân sự gửi Sở GD&ĐT. Kích hoạt với: NQ 37/2026/NQ-CP, NĐ 259/2026, NĐ 299/2026, NĐ 93/2026, NĐ 154/2025, Luật Nhà giáo, TT 15/2026, TT 12/2026, TT 51/2026, TT 52/2020, CV 5555/BGDĐT-GDPT, deadline 30/8/2026, phòng TCCB Sở.\" metadata:   author: UBND xã Nghĩa Lâm   version: 1.0.0   updated: 2026-08-20 ",
+      "extracted": {
+        "document_type": "resolution",
+        "number": "37",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Luật Nhà giáo, TT 15/2026, TT 12/2026, TT 51/2026, TT 52/2020, CV 5555/BGDĐT-GDPT, deadline 30/8/2026, phòng TCCB Sở",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NQ 66",
+      "affected_skill": "quy-hoach-xay-dung-xa",
+      "source_file": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "source_location": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md:line:7"
+      ],
+      "context_excerpt": "ần kiểm tra hiệu lực trước khi dẫn chiếu.  ---  # Quy Hoạch Đô Thị và Nông Thôn — Trách Nhiệm UBND Xã Nghĩa Lâm  > **Căn cứ:** HD Sở Xây dựng Nghệ An (CV .../SXD-QHKT tháng 10/2025) | Luật Quy hoạch ĐT&NT 47/2024/QH15 | NĐ 145/2025/NĐ-CP | NĐ 178/2025/NĐ-CP | NQ 66.1/2025/NQ-CP | NQ 66.2/2025/NQ-CP | TT 16/2025/TT-BXD > **Hiệu lực NĐ 145:** đến 01/3/2027 (các quy định phân cấp 2 cấp)  ---  ## 1. BA VAI TRÒ CỦA UBND XÃ TRONG QUY HOẠCH  | Vai trò | Loại quy hoạch | Căn cứ | |---|---|---| | **Tổ chức lập** | Quy hoạch chun",
+      "extracted": {
+        "document_type": "resolution",
+        "number": "66",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "Luật Quy hoạch ĐT&NT 47/2024/QH15 | NĐ 145/2025/NĐ-CP | NĐ 178/2025/NĐ-CP | NQ 66",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 2304",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:524"
+      ],
+      "context_excerpt": "Dân muốn tách thửa | Chia tách thửa đất | CC Địa chính thực hiện + CT UBND xã ký xác nhận | | Dân muốn hợp nhiều thửa thành 1 | Hợp thửa đất | CC Địa chính thực hiện + CT UBND xã ký xác nhận |  ---  ## M. DANH MỤC TTHC ĐẤT ĐAI CHÍNH THỨC TẠI CẤP XÃ  > Căn cứ: QĐ 2304/QĐ-BNNMT ngày 23/6/2025 (hiệu lực 01/7/2025) và QĐ 3380/QĐ-BNNMT ngày 25/8/2025 của Bộ Nông nghiệp và Môi trường — công bố danh mục TTHC lĩnh vực đất đai tại UBND cấp xã.  ### M1. TTHC do UBND xã / Chủ tịch UBND xã thực hiện (từ QĐ 2304)  | STT | Mã TTHC | Tê",
+      "extracted": {
+        "document_type": "decision",
+        "number": "2304",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": null,
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 27",
+      "affected_skill": "quan-ly-can-bo-cong-chuc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "ại cán bộ, quy hoạch cán bộ, đào tạo bồi dưỡng cán bộ, nghỉ hưu, thôi việc, tinh giản biên chế, vị trí việc làm, biên chế, hợp đồng lao động, tạm đình chỉ công tác. Cũng kích hoạt với: CC xã, CB xã, VC xã, NLĐ, lương CC, bổ nhiệm VC, điều động CC, kỷ luật CC, QĐ 27/2026 Nghệ An, QĐ 28/2026 Nghệ An, NĐ 128/2025, NĐ 129/2025, NĐ 33/2023, NĐ 170/2025, NĐ 173/2025, Sở Nội vụ, biên chế xã, thăng hạng viên chức, chuyển chức danh nghề nghiệp, thay đổi vị trí việc làm.\" ---  # Quản Lý Cán Bộ, Công Chức, Viên Chức — Xã Nghĩa Lâm",
+      "extracted": {
+        "document_type": "decision",
+        "number": "27",
+        "year": "2026",
+        "authority": null,
+        "locality": "Nghệ An",
+        "title_hint": "luật CC, QĐ 27/2026 Nghệ An, QĐ 28/2026 Nghệ An, NĐ 128/2025, NĐ 129/2025, NĐ 33/2023, NĐ 170/2025, NĐ 173/2025, Sở Nội vụ,",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 366",
+      "affected_skill": "danh-gia-cong-chuc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "hẩm chuẩn, tính điểm tiêu chí chung, điểm kết quả thực hiện nhiệm vụ, hoàn thành xuất sắc, hoàn thành tốt, không hoàn thành, xếp loại cuối năm, tự đánh giá, biểu mẫu đánh giá, phần mềm đánh giá. Cũng kích hoạt với: NĐ 335/2025, NĐ 361/2025, Luật CBCC 80/2025, QĐ 366-QĐ/TW, QĐ 2027/QĐ-UBND tỉnh Nghệ An, KH 151/KH-UBND tỉnh, Sở Nội vụ thẩm định danh mục, sản phẩm chuẩn, hệ số, quy đổi, chấm điểm CC, phần mềm đánh giá, biểu mẫu đánh giá xã Nghĩa Lâm, deadline 31/5/2026, thực hiện từ 01/6/2026.\" ---  # Đánh Giá, Xếp Loại Chấ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "366",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "Luật CBCC 80/2025, QĐ 366-QĐ/TW, QĐ 2027/QĐ-UBND tỉnh Nghệ An, KH 151/KH-UBND tỉnh, Sở Nội vụ thẩm định danh mục, sản phẩm c",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "CV 2402",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:326"
+      ],
+      "context_excerpt": "ỈNH NGHỆ AN (Đến 04/2026)  > **Lớp thứ 4** — Văn bản hướng dẫn cụ thể, xác nhận chính thức từ các Sở của tỉnh Nghệ An. Ưu tiên áp dụng khi có xung đột với lớp trên.  ### A. THẨM QUYỀN CẤP GCN SAU CHUYỂN MỤC ĐÍCH SDĐ  **Theo Công văn Sở NN&MT Nghệ An (thay thế CV 2402, tháng 3/2026):**  > ✅ **Chủ tịch UBND xã Nghĩa Lâm CÓ thẩm quyền ký GCN** đối với cá nhân, hộ gia đình trong các trường hợp **xã là cơ quan quyết định**: giao đất, cho thuê đất, cho phép CMĐSDĐ, điều chỉnh thời hạn, gia hạn, CHSDĐ, công nhận QSD đất, xác địn",
+      "extracted": {
+        "document_type": "official_letter",
+        "number": "2402",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "Công văn Sở NN&MT Nghệ An (thay thế CV 2402, tháng 3/2026):** > ✅ **Chủ tịch UBND xã Nghĩa Lâm CÓ thẩm quyền ký GCN** đối với c",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "CV 3987",
+      "affected_skill": "thi-dua-khen-thuong-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:414"
+      ],
+      "context_excerpt": " trừ** khỏi điều kiện \"nghỉ từ 40 ngày\" → vẫn xét LĐTT nếu đủ tiêu chuẩn khác. (Điều 24 khoản 6 Luật TĐKT 2022)  ---  ## 14. THI ĐUA, KHEN THƯỞNG NGÀNH GIÁO DỤC (LIÊN QUAN XÃ)  > **Căn cứ:** TT 07/2026/TT-BGDĐT ngày 15/02/2026 (thay thế TT 29/2023/TT-BGDĐT) | CV 3987/BGDĐT-TCCB tháng 6/2026 | NĐ 152/2025/NĐ-CP > **Liên quan xã:** Từ 01/7/2025 (mô hình 2 cấp), xã quản lý trực tiếp trường MN và TH → xã có trách nhiệm TĐKT đối với giáo viên, nhân viên, tập thể trường thuộc quyền quản lý.  ### 14.1 Thẩm quyền xã đối với TĐKT ",
+      "extracted": {
+        "document_type": "official_letter",
+        "number": "3987",
+        "year": "2022",
+        "authority": null,
+        "locality": null,
+        "title_hint": "Luật TĐKT 2022) --- ## 14",
+        "article": "Điều 24",
+        "clause": "khoản 6"
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.75,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "CV 8617",
+      "affected_skill": "ban-giao-ho-so-sap-xep-giao-duc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "nh giáo dục, bàn giao tài khoản hệ thống quản lý văn bản, sao lưu trích xuất dữ liệu số, hồ sơ đang giải quyết, hồ sơ nhân sự viên chức, tài liệu tài chính tài sản trường, tài liệu bí mật nhà nước, trách nhiệm hiệu trưởng khi bàn giao. Kích hoạt với: CV 6806, CV 8617/BNV-TCBC, TB 740/TB-UBND, TT 06/2025/TT-BNV, Luật Lưu trữ, phông lưu trữ, chỉnh lý sơ bộ, mét giá tài liệu, bàn giao nguyên trạng, Phụ lục I II III.\" metadata:   author: UBND xã Nghĩa Lâm   version: 1.1.0   updated: 2026-08-20 ---  # Bàn Giao Hồ Sơ, Tài Liệu ",
+      "extracted": {
+        "document_type": "official_letter",
+        "number": "8617",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Luật Lưu trữ, phông lưu trữ, chỉnh lý sơ bộ, mét giá tài liệu, bàn giao nguyên trạng, Phụ lục I II III",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 104",
+      "affected_skill": "tai-chinh-ngan-sach-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "n sách, Luật NSNN 89/2025, NĐ 125/2025, NĐ 127/2025, Sở Tài chính, Kho bạc, đầu tư phát triển, quyết định đầu tư, nợ XDCB, MTQG, QĐ 41/2026/QĐ-UBND Nghệ An, thẩm quyền phê duyệt chủ trương mua sắm, ngưỡng 500 triệu, thủ trưởng đơn vị sử dụng ngân sách cấp xã, NĐ 104/2026, chi thường xuyên Điều 40 Luật NSNN.\" ---  # Tài Chính — Ngân Sách — Đầu Tư Công Xã Nghĩa Lâm  > Khung pháp lý: Luật NSNN 89/2025/QH15 | NĐ 125/2025 | NĐ 127/2025 | NĐ 104/2026/NĐ-CP | Luật Đầu tư công 2024 | NQ 12/2025/NQ-HĐND và **QĐ 41/2026/QĐ-UBND** ",
+      "extracted": {
+        "document_type": "decree",
+        "number": "104",
+        "year": "2025",
+        "authority": "government",
+        "locality": "Nghệ An",
+        "title_hint": "Luật NSNN 89/2025, NĐ 125/2025, NĐ 127/2025, Sở Tài chính, Kho bạc, đầu tư phát triển, quyết định đầu tư, nợ XDCB, MTQG, QĐ",
+        "article": "Điều 40",
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.9,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 122",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:186"
+      ],
+      "context_excerpt": "m quyền:** - Theo dõi, nắm tình hình dân tộc, tôn giáo, tín ngưỡng trên địa bàn - Báo cáo định kỳ và đột xuất lên UBND tỉnh - Phối hợp giải quyết vụ việc phát sinh liên quan dân tộc, tôn giáo - Hỗ trợ thực hiện chính sách đối với đồng bào DTTS  ### 3.12 Thuế (NĐ 122)  **Lưu ý:** Quản lý thuế do cơ quan thuế thực hiện. UBND xã hỗ trợ: - Phối hợp khai thác thông tin về hộ kinh doanh, bất động sản trên địa bàn - Xác nhận các thông tin liên quan đến địa bàn theo yêu cầu của cơ quan thuế  ---  ## 4. BẢNG TRA CỨU NHANH  | Câu ",
+      "extracted": {
+        "document_type": "decree",
+        "number": "122",
+        "year": null,
+        "authority": "government",
+        "locality": null,
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.55,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing year"
+      ]
+    },
+    {
+      "raw_citation": "NĐ 124",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:178"
+      ],
+      "context_excerpt": "thẩm quyền:** - UBND xã tổ chức thanh tra, kiểm tra trong phạm vi QLNN của xã - Tiếp công dân, phân loại, xử lý đơn thư trong thẩm quyền - Phối hợp với thanh tra tỉnh khi được yêu cầu hoặc khi vụ việc vượt thẩm quyền  ### 3.11 Dân tộc – Tôn giáo – Tín ngưỡng (NĐ 124)  **Xã có thẩm quyền:** - Theo dõi, nắm tình hình dân tộc, tôn giáo, tín ngưỡng trên địa bàn - Báo cáo định kỳ và đột xuất lên UBND tỉnh - Phối hợp giải quyết vụ việc phát sinh liên quan dân tộc, tôn giáo - Hỗ trợ thực hiện chính sách đối với đồng bào DTTS  #",
+      "extracted": {
+        "document_type": "decree",
+        "number": "124",
+        "year": null,
+        "authority": "government",
+        "locality": null,
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.55,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing year"
+      ]
+    },
+    {
+      "raw_citation": "NĐ 125",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:92"
+      ],
+      "context_excerpt": "ông chức cấp xã theo phân cấp tỉnh - Quản lý người hoạt động không chuyên trách tại xã và tại thôn/xóm - Tổ chức hội nghị cán bộ, công chức; kiểm điểm đánh giá hằng năm - Báo cáo biên chế, tổ chức bộ máy lên tỉnh  ### 3.3 Tài chính – Ngân sách – Tài sản công (NĐ 125 + 127)  **Xã có thẩm quyền:** - Lập, chấp hành, quyết toán ngân sách xã trong phân cấp nguồn thu-nhiệm vụ chi - Quản lý quỹ dự phòng NS xã; phân bổ tăng thu theo Luật NSNN 2015 và Luật 89/2025 - Quản lý, sử dụng tài sản công tại UBND xã (trụ sở, xe cộ, máy mó",
+      "extracted": {
+        "document_type": "decree",
+        "number": "125",
+        "year": "2015",
+        "authority": "government",
+        "locality": null,
+        "title_hint": "Luật NSNN 2015 và Luật 89/2025 - Quản lý, sử dụng tài sản công tại UBND xã (trụ sở, xe cộ, máy mó",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 128",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:84"
+      ],
+      "context_excerpt": "c pháp luật tại xã; quản lý tủ sách pháp luật  **Thuộc tỉnh (không phải xã):** - Hộ tịch có yếu tố nước ngoài (kết hôn với người nước ngoài, nhận con nuôi nước ngoài) - Công chứng (do Phòng Công chứng hoặc VP Công chứng tư)  ### 3.2 Nội vụ – Cán bộ – Tổ chức (NĐ 128 + 129)  **Xã có thẩm quyền:** - Tuyển dụng, quản lý, đánh giá, kỷ luật công chức cấp xã theo phân cấp tỉnh - Quản lý người hoạt động không chuyên trách tại xã và tại thôn/xóm - Tổ chức hội nghị cán bộ, công chức; kiểm điểm đánh giá hằng năm - Báo cáo biên chế",
+      "extracted": {
+        "document_type": "decree",
+        "number": "128",
+        "year": null,
+        "authority": "government",
+        "locality": null,
+        "title_hint": "luật tại xã",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.55,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing year"
+      ]
+    },
+    {
+      "raw_citation": "NĐ 131",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:125"
+      ],
+      "context_excerpt": " Điều 83 — trường hợp vi phạm) - Dự án liên 2 xã trở lên; dự án hỗn hợp nhiều hình thức giao thuê - Chấp thuận thỏa thuận nhận QSD đất để thực hiện dự án đầu tư  > Xem chi tiết bảng tra nhanh tại skill `dat-dai-xa` — Mục A5.  ### 3.5 Nông nghiệp – Môi trường (NĐ 131 + 136)  **Xã có thẩm quyền:** - Quản lý sản xuất nông, lâm, ngư nghiệp trên địa bàn; hướng dẫn kỹ thuật - Theo dõi, phòng chống dịch bệnh cây trồng, vật nuôi; báo cáo Sở NNMT - Phòng chống thiên tai, dịch bệnh cấp xã; quản lý đê điều, thủy lợi nhỏ - Bảo vệ mô",
+      "extracted": {
+        "document_type": "decree",
+        "number": "131",
+        "year": null,
+        "authority": "government",
+        "locality": null,
+        "title_hint": null,
+        "article": "Điều 83",
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "authority available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing year"
+      ]
+    },
+    {
+      "raw_citation": "NĐ 137",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:162"
+      ],
+      "context_excerpt": "chất Trạm - Triển khai các chương trình y tế quốc gia (tiêm chủng, kiểm soát dịch bệnh, SKSS) - Vệ sinh an toàn thực phẩm tại cơ sở — kiểm tra hộ kinh doanh nhỏ - Theo dõi, báo cáo tình hình sức khỏe, dịch bệnh cộng đồng  ### 3.9 Văn hóa – Thể thao – Du lịch (NĐ 137 + 138)  **Xã có thẩm quyền:** - Quản lý nhà văn hóa xã, nhà văn hóa thôn/xóm - Tổ chức lễ hội truyền thống địa phương; quản lý hoạt động văn hóa - Xây dựng làng/thôn văn hóa, gia đình văn hóa - Quản lý di tích lịch sử được phân cấp - Phối hợp phát triển du lị",
+      "extracted": {
+        "document_type": "decree",
+        "number": "137",
+        "year": null,
+        "authority": "government",
+        "locality": null,
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.55,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing year"
+      ]
+    },
+    {
+      "raw_citation": "NĐ 140",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:136"
+      ],
+      "context_excerpt": "hu dân cư; xử lý vi phạm môi trường quy mô nhỏ - Quản lý nghĩa trang, bãi tập kết rác theo phân cấp  > **Sở quản lý chuyên ngành:** Sở Nông nghiệp và Môi trường tỉnh Nghệ An (hợp nhất từ 01/7/2025 — thay cho Sở TNMT + Sở NN cũ).  ### 3.6 Xây dựng – Quy hoạch (NĐ 140 + 144 + 145)  **Xã có thẩm quyền:** - Cấp phép xây dựng nhà ở riêng lẻ nông thôn (Luật XD 135/2025) - Quản lý trật tự xây dựng, xử lý vi phạm trong thẩm quyền - Đề xuất, tổ chức lập quy hoạch xây dựng điểm dân cư nông thôn (tỉnh phê duyệt) - Theo dõi thi công",
+      "extracted": {
+        "document_type": "decree",
+        "number": "140",
+        "year": "2025",
+        "authority": "government",
+        "locality": "Nghệ An",
+        "title_hint": "Luật XD 135/2025) - Quản lý trật tự xây dựng, xử lý vi phạm trong thẩm quyền - Đề xuất, tổ chức lập quy hoạch xây dựng điểm",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 141",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:171"
+      ],
+      "context_excerpt": "ng; quản lý hoạt động văn hóa - Xây dựng làng/thôn văn hóa, gia đình văn hóa - Quản lý di tích lịch sử được phân cấp - Phối hợp phát triển du lịch cộng đồng, du lịch nông nghiệp (liên quan: Cánh đồng hoa hướng dương — TH Group)  ### 3.10 Thanh tra – Kiểm tra (NĐ 141)  **Xã có thẩm quyền:** - UBND xã tổ chức thanh tra, kiểm tra trong phạm vi QLNN của xã - Tiếp công dân, phân loại, xử lý đơn thư trong thẩm quyền - Phối hợp với thanh tra tỉnh khi được yêu cầu hoặc khi vụ việc vượt thẩm quyền  ### 3.11 Dân tộc – Tôn giáo – T",
+      "extracted": {
+        "document_type": "decree",
+        "number": "141",
+        "year": null,
+        "authority": "government",
+        "locality": null,
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.55,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing year"
+      ]
+    },
+    {
+      "raw_citation": "NĐ 166",
+      "affected_skill": "tu-van-phap-luat",
+      "source_file": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "source_location": [
+        "resources/domains/02-hinh-su-hanh-chinh.md:line:24"
+      ],
+      "context_excerpt": " - *Nghị định 118/2021/NĐ-CP:* Trình tự gửi văn bản giải trình hoặc giải trình trực tiếp. | | 3. Ra Quyết định xử phạt | - *Nghị định 118/2021/NĐ-CP:* Thời hạn ra quyết định, giao quyết định. | | 4. Cưỡng chế thi hành | - *Nghị định 296/2025/NĐ-CP:* (Thay thế NĐ 166) Trình tự ra QĐ cưỡng chế, tạm đình chỉ, biên bản cưỡng chế. |  ## Vòng đời 3: Khiếu nại, Tố cáo & Hành chính (Micro-Lifecycle)  ### Chuỗi Khiếu nại Hành chính | Khâu Kỹ thuật | Căn cứ pháp lý (Luật Khiếu nại 2011 & NĐ 155/2026/NĐ-CP) | |---|---| | 1. Khiếu n",
+      "extracted": {
+        "document_type": "decree",
+        "number": "166",
+        "year": "2021",
+        "authority": "government",
+        "locality": null,
+        "title_hint": "Nghị định 118/2021/NĐ-CP:* Trình tự gửi văn bản giải trình hoặc giải trình trực tiếp",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 299",
+      "affected_skill": "sap-xep-nhan-su-giao-duc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "rường, điều động biệt phái, nhân sự hỗ trợ giáo dục, kế toán văn thư thủ quỹ trường, viên chức dôi dư, tinh giản biên chế, giáo viên hợp đồng, tổ chuyên môn, tổ trưởng tổ phó, báo cáo sắp xếp nhân sự gửi Sở GD&ĐT. Kích hoạt với: NQ 37/2026/NQ-CP, NĐ 259/2026, NĐ 299/2026, NĐ 93/2026, NĐ 154/2025, Luật Nhà giáo, TT 15/2026, TT 12/2026, TT 51/2026, TT 52/2020, CV 5555/BGDĐT-GDPT, deadline 30/8/2026, phòng TCCB Sở.\" metadata:   author: UBND xã Nghĩa Lâm   version: 1.0.0   updated: 2026-08-20 ---  # Sắp Xếp Cơ Cấu Tổ Chức Và",
+      "extracted": {
+        "document_type": "decree",
+        "number": "299",
+        "year": "2026",
+        "authority": "government",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Luật Nhà giáo, TT 15/2026, TT 12/2026, TT 51/2026, TT 52/2020, CV 5555/BGDĐT-GDPT, deadline 30/8/2026, phòng TCCB Sở",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NĐ 76",
+      "affected_skill": "bao-tro-xa-hoi-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "--- name: bao-tro-xa-hoi-xa description: \"Hỗ trợ nghiệp vụ xét duyệt, quản lý đối tượng bảo trợ xã hội (BTXH) tại UBND xã Nghĩa Lâm theo NĐ 76/2024/NĐ-CP. Dùng khi hỏi về: trợ cấp xã hội hàng tháng, đối tượng BTXH, người khuyết tật nặng/đặc biệt nặng, người cao tuổi cô đơn (60–80 tuổi hộ nghèo; từ 80 tuổi không lương hưu), trẻ em mồ côi cha lẫn mẹ hoặc cha hoặc mẹ, trẻ em bị bỏ rơi, người đơn thân n",
+      "extracted": {
+        "document_type": "decree",
+        "number": "76",
+        "year": "2024",
+        "authority": "government",
+        "locality": "Nghĩa Lâm",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NQ 105",
+      "affected_skill": "mtqg-dieu-phoi-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:150"
+      ],
+      "context_excerpt": " Giảm nghèo | DTTS 1719 | |---|---|---|---| | Đối tượng chính? | Toàn xã | Hộ nghèo, cận nghèo | Hộ DTTS thiếu đất, nhà, nước | | Tổng vốn? | Theo KH tỉnh | 1.933,2 triệu | 6.401,45 triệu | | NQ phân bổ xã? | KH ĐTC hàng năm | NQ HĐND 08/12/2025 | NQ thay thế NQ 105 | | DA lớn nhất? | Tiêu chí hạ tầng | DA2 sinh kế 718tr | DA4 hạ tầng 4.387tr | | Phòng chủ trì? | Phòng Kinh tế (thường trực) | PK + PVH-XH tùy DA | PK + PVH-XH + Hội PN | | Rủi ro đặc thù? | Áp nhầm nhóm xã | Sai dự án/tiểu dự án | Sai năm vốn, sai địa bàn ",
+      "extracted": {
+        "document_type": "resolution",
+        "number": "105",
+        "year": "2025",
+        "authority": null,
+        "locality": null,
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "NQ 12/2025",
+      "affected_skill": "dieu-hanh-ubnd-xa",
+      "source_file": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "source_location": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md:line:156"
+      ],
+      "context_excerpt": "Ban hành, cập nhật theo NĐ 30/2020 | | 7 | Kế hoạch tiếp công dân | Đầu năm + lịch tuần | | 8 | Kế hoạch kiểm tra nội bộ | Đầu năm | | 9 | Báo cáo sơ kết 6 tháng | Tháng 6 | | 10 | Báo cáo tổng kết năm | Tháng 12 |  ---  ## 20. THẨM QUYỀN ĐẦU TƯ MUA SẮM CNTT (NQ 12/2025/NQ-HĐND ngày 10/7/2025)  Hiệu lực: từ ngày **21/7/2025**.  **Phạm vi áp dụng:** Mua sắm đầu tư hệ thống thông tin, phần cứng, phần mềm, cơ sở dữ liệu, thuê dịch vụ CNTT không có sẵn trên thị trường — sử dụng **kinh phí chi thường xuyên** ngân sách nhà nước.  ",
+      "extracted": {
+        "document_type": "resolution",
+        "number": "12",
+        "year": "2025",
+        "authority": "ministry",
+        "locality": null,
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "NQ 254",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:266"
+      ],
+      "context_excerpt": "hưng bị ảnh hưởng trực tiếp, mất khả năng sử dụng | 100% đơn giá bồi thường vật kiến trúc | | 5 | Hộ SX NN trên đất không đủ điều kiện bồi thường đất và chi phí đầu tư vào đất | 01 lần giá đất NN cùng loại | | 6 | TĐC bằng đất ở (không thuộc TH khoản 4 Điều 3 NQ 254 và khoản 7 Điều 111 Luật ĐĐ) | 4 triệu/tháng × **06 tháng** (cố định) | | 7 | Hạ tầng kỹ thuật (viễn thông, điện, nước…) bị ảnh hưởng | 50% giá trị di dời; **CT UBND xã quyết định** |  > **Hỗ trợ ngoài 7 khoản trên:** UBND xã đề xuất → báo cáo UBND tỉnh qua *",
+      "extracted": {
+        "document_type": "resolution",
+        "number": "254",
+        "year": null,
+        "authority": "local_people_committee",
+        "locality": null,
+        "title_hint": "Luật ĐĐ) | 4 triệu/tháng × **06 tháng** (cố định) | | 7 | Hạ tầng kỹ thuật (viễn thông, điện, nước…) bị ảnh hưởng | 50% giá",
+        "article": "Điều 3",
+        "clause": "khoản 4"
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "authority available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing year"
+      ]
+    },
+    {
+      "raw_citation": "NQ 53",
+      "affected_skill": "mtqg-dtts-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": " nhà ở DTTS, đất sản xuất DTTS, nước sinh hoạt DTTS, phát triển sản xuất DTTS, hạ tầng DTTS, văn hóa DTTS, giáo dục DTTS, bình đẳng giới DTTS, tảo hôn. Cũng kích hoạt với: DTTS, 1719, vùng DTTS, đồng bào dân tộc, vốn 2022 2023 2024 2025 DTTS, QĐ 1719, QĐ 920, NQ 53/NQ-HĐND, NQ 54/NQ-HĐND, QĐ 14/2026/QĐ-UBND, QĐ 1085/QĐ-UBND, 6.401.450.000, Dự án 1 DTTS, Dự án 3 DTTS, Dự án 4 DTTS, Dự án 5 6 7 8 9 10 DTTS, Hội LHPN DTTS.\" ---  # CTMTQG DTTS&MN — Nguồn Vốn Chuyển Tiếp 2022–2025 — Xã Nghĩa Lâm  > **Chỉ áp dụng cho xã Nghĩa",
+      "extracted": {
+        "document_type": "resolution",
+        "number": "53",
+        "year": "2022",
+        "authority": null,
+        "locality": "Nghĩa Lâm",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 1085/2026",
+      "affected_skill": "mtqg-dieu-phoi-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": " vốn, sai chương trình, sai thẩm quyền. Cũng kích hoạt với: 3 CTMTQG, phân loại chương trình, lồng ghép vốn MTQG, điều phối MTQG, NTM + giảm nghèo + 1719, Chủ tịch có ký được không, hướng xử lý an toàn, phân loại hồ sơ MTQG, NĐ 358/2025, QĐ 1451/2026 nhóm xã, QĐ 1085/2026 vùng DTTS, rủi ro trước khi ký, kích hoạt skill con NTM giảm nghèo DTTS.\" ---  # Skill Mẹ — Điều Phối 03 CTMTQG Xã Nghĩa Lâm 2026–2030  > **Chỉ áp dụng cho xã Nghĩa Lâm, tỉnh Nghệ An.** > **Vai trò:** Phân loại hồ sơ → Kích hoạt đúng skill con → 9 bước rà soá",
+      "extracted": {
+        "document_type": "decision",
+        "number": "1085",
+        "year": "2026",
+        "authority": null,
+        "locality": "Nghệ An",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 1451/2026",
+      "affected_skill": "mtqg-dieu-phoi-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "ơ có nguy cơ sai nguồn vốn, sai chương trình, sai thẩm quyền. Cũng kích hoạt với: 3 CTMTQG, phân loại chương trình, lồng ghép vốn MTQG, điều phối MTQG, NTM + giảm nghèo + 1719, Chủ tịch có ký được không, hướng xử lý an toàn, phân loại hồ sơ MTQG, NĐ 358/2025, QĐ 1451/2026 nhóm xã, QĐ 1085/2026 vùng DTTS, rủi ro trước khi ký, kích hoạt skill con NTM giảm nghèo DTTS.\" ---  # Skill Mẹ — Điều Phối 03 CTMTQG Xã Nghĩa Lâm 2026–2030  > **Chỉ áp dụng cho xã Nghĩa Lâm, tỉnh Nghệ An.** > **Vai trò:** Phân loại hồ sơ → Kích hoạt đúng ski",
+      "extracted": {
+        "document_type": "decision",
+        "number": "1451",
+        "year": "2026",
+        "authority": null,
+        "locality": "Nghệ An",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 1719",
+      "affected_skill": "mtqg-dtts-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "ất ở DTTS, hỗ trợ nhà ở DTTS, đất sản xuất DTTS, nước sinh hoạt DTTS, phát triển sản xuất DTTS, hạ tầng DTTS, văn hóa DTTS, giáo dục DTTS, bình đẳng giới DTTS, tảo hôn. Cũng kích hoạt với: DTTS, 1719, vùng DTTS, đồng bào dân tộc, vốn 2022 2023 2024 2025 DTTS, QĐ 1719, QĐ 920, NQ 53/NQ-HĐND, NQ 54/NQ-HĐND, QĐ 14/2026/QĐ-UBND, QĐ 1085/QĐ-UBND, 6.401.450.000, Dự án 1 DTTS, Dự án 3 DTTS, Dự án 4 DTTS, Dự án 5 6 7 8 9 10 DTTS, Hội LHPN DTTS.\" ---  # CTMTQG DTTS&MN — Nguồn Vốn Chuyển Tiếp 2022–2025 — Xã Nghĩa Lâm  > **Chỉ áp dụ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "1719",
+        "year": "2022",
+        "authority": null,
+        "locality": "Nghĩa Lâm",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 19/2026",
+      "affected_skill": "mtqg-ntm-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "–2030. Sử dụng skill này BẮT BUỘC khi người dùng hỏi về: tiêu chí NTM, xã nhóm 3 NTM, bộ tiêu chí NTM 2026-2030, hồ sơ minh chứng NTM, rà soát tiêu chí NTM, kế hoạch NTM, Ban Chỉ đạo NTM, Ban phát triển thôn, hồ sơ công nhận xã NTM, công nhận NTM, QĐ 51/2025, QĐ 19/2026, lấy ý kiến hài lòng người dân NTM, xét công nhận NTM. Cũng kích hoạt với: NTM, nông thôn mới, tiêu chí NTM, nhóm 3, xây dựng NTM, kế hoạch NTM, BCĐ NTM, đạt chuẩn NTM, NTM hiện đại, thu hồi công nhận NTM, hồ sơ NTM, minh chứng NTM, Thông tư 14/2026/TT-BNNMT,",
+      "extracted": {
+        "document_type": "decision",
+        "number": "19",
+        "year": "2026",
+        "authority": "ministry",
+        "locality": null,
+        "title_hint": "Thông tư 14/2026/TT-BNNMT,",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 1942",
+      "affected_skill": "cap-giay-chung-nhan-qsd-dat",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": " đất, biên bản đất, tranh chấp đất, thửa đất, đất ở, đất nông nghiệp, chuyển nhượng, thừa kế, cấp đổi, cấp lại, đính chính, thu hồi GCN, chuyển mục đích, CLN sang ONT, Điều 137 138 139 140 Luật ĐĐ 2024, NĐ 151/2025, NĐ 101/2024, NĐ 102/2024, VB 51/VBHN-BNNMT, QĐ 1942 UBND Nghệ An, QĐ 676, bảo vệ Chủ tịch ký, hồ sơ thẩm định GCN, CC địa chính, PVHCC đất đai.\" ---  ## 1. Mục tiêu của Skill  Skill này được sử dụng để:  - Rà soát, thẩm định hồ sơ đăng ký đất đai, tài sản gắn liền với đất, cấp Giấy chứng nhận lần đầu. - Kiểm t",
+      "extracted": {
+        "document_type": "decision",
+        "number": "1942",
+        "year": "1942",
+        "authority": "ministry",
+        "locality": "Nghệ An",
+        "title_hint": "Luật ĐĐ 2024, NĐ 151/2025, NĐ 101/2024, NĐ 102/2024, VB 51/VBHN-BNNMT, QĐ 1942 UBND Nghệ An, QĐ 676, bảo vệ Chủ tịch ký, hồ",
+        "article": "Điều 137",
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.9,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 2027",
+      "affected_skill": "danh-gia-cong-chuc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "h điểm tiêu chí chung, điểm kết quả thực hiện nhiệm vụ, hoàn thành xuất sắc, hoàn thành tốt, không hoàn thành, xếp loại cuối năm, tự đánh giá, biểu mẫu đánh giá, phần mềm đánh giá. Cũng kích hoạt với: NĐ 335/2025, NĐ 361/2025, Luật CBCC 80/2025, QĐ 366-QĐ/TW, QĐ 2027/QĐ-UBND tỉnh Nghệ An, KH 151/KH-UBND tỉnh, Sở Nội vụ thẩm định danh mục, sản phẩm chuẩn, hệ số, quy đổi, chấm điểm CC, phần mềm đánh giá, biểu mẫu đánh giá xã Nghĩa Lâm, deadline 31/5/2026, thực hiện từ 01/6/2026.\" ---  # Đánh Giá, Xếp Loại Chất Lượng Công Ch",
+      "extracted": {
+        "document_type": "decision",
+        "number": "2027",
+        "year": "2027",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": "Luật CBCC 80/2025, QĐ 366-QĐ/TW, QĐ 2027/QĐ-UBND tỉnh Nghệ An, KH 151/KH-UBND tỉnh, Sở Nội vụ thẩm định danh mục, sản phẩm c",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 24/2021",
+      "affected_skill": "ho-ngheo-can-ngheo-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:30"
+      ],
+      "context_excerpt": "ng năm 2025) Tỷ lệ nghèo toàn tỉnh Nghệ An: 3,71% | Cận nghèo: 5,36% ```  ---  ## Khung pháp lý (từ 01/01/2026)  | Văn bản | Nội dung | Hiệu lực | |---|---|---| | NĐ 351/2025/NĐ-CP ngày 30/12/2025 | Chuẩn nghèo đa chiều QG giai đoạn 2026-2030 | 01/01/2026 | | QĐ 24/2021/QĐ-TTg | Quy trình rà soát hộ nghèo, hộ cận nghèo hằng năm | Còn hiệu lực | | VBHN 24/BNNMT ngày 30/7/2025 | Hợp nhất TT 13/2025 + TT 07/2021 — phương pháp rà soát | Còn hiệu lực | | NĐ 07/2021/NĐ-CP (sửa đổi NĐ 30/2025) | Chuẩn nghèo 2021-2025 (tham chiếu ch",
+      "extracted": {
+        "document_type": "decision",
+        "number": "24",
+        "year": "2021",
+        "authority": "ministry",
+        "locality": "Nghệ An",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 28",
+      "affected_skill": "quan-ly-can-bo-cong-chuc-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": " cán bộ, đào tạo bồi dưỡng cán bộ, nghỉ hưu, thôi việc, tinh giản biên chế, vị trí việc làm, biên chế, hợp đồng lao động, tạm đình chỉ công tác. Cũng kích hoạt với: CC xã, CB xã, VC xã, NLĐ, lương CC, bổ nhiệm VC, điều động CC, kỷ luật CC, QĐ 27/2026 Nghệ An, QĐ 28/2026 Nghệ An, NĐ 128/2025, NĐ 129/2025, NĐ 33/2023, NĐ 170/2025, NĐ 173/2025, Sở Nội vụ, biên chế xã, thăng hạng viên chức, chuyển chức danh nghề nghiệp, thay đổi vị trí việc làm.\" ---  # Quản Lý Cán Bộ, Công Chức, Viên Chức — Xã Nghĩa Lâm  > Khung pháp lý: L",
+      "extracted": {
+        "document_type": "decision",
+        "number": "28",
+        "year": "2026",
+        "authority": null,
+        "locality": "Nghệ An",
+        "title_hint": "luật CC, QĐ 27/2026 Nghệ An, QĐ 28/2026 Nghệ An, NĐ 128/2025, NĐ 129/2025, NĐ 33/2023, NĐ 170/2025, NĐ 173/2025, Sở Nội vụ,",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 294",
+      "affected_skill": "dieu-hanh-dang-uy-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "trước khi UBND triển khai, báo cáo Đảng ủy, xin chủ trương đầu tư, cho ý kiến ngân sách, chương trình kiểm tra giám sát, tự phê bình phê bình, lấy phiếu tín nhiệm trong Đảng. Cũng kích hoạt với: BCH Đảng bộ, BTV Đảng ủy, Thường trực Đảng ủy, Quy chế 01-QC/ĐU, QĐ 294-QĐ/TW, QĐ 298-QĐ/TW, QĐ 299-QĐ/TW, QĐ 302-QĐ/TW, Bí thư Phan Văn Hiển, mối quan hệ Đảng-chính quyền, chủ trương Đảng ủy, xin ý kiến BTV, xin ý kiến Thường trực, ủy quyền Thường trực.\" ---  # Điều Hành Đảng Ủy Xã Nghĩa Lâm  > **Căn cứ gốc:** Quy chế làm việc B",
+      "extracted": {
+        "document_type": "decision",
+        "number": "294",
+        "year": null,
+        "authority": null,
+        "locality": "Nghĩa Lâm",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.4,
+        "level": "low",
+        "reasons": [
+          "document type extracted",
+          "number extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing year",
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 298",
+      "affected_skill": "dieu-hanh-dang-uy-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": " triển khai, báo cáo Đảng ủy, xin chủ trương đầu tư, cho ý kiến ngân sách, chương trình kiểm tra giám sát, tự phê bình phê bình, lấy phiếu tín nhiệm trong Đảng. Cũng kích hoạt với: BCH Đảng bộ, BTV Đảng ủy, Thường trực Đảng ủy, Quy chế 01-QC/ĐU, QĐ 294-QĐ/TW, QĐ 298-QĐ/TW, QĐ 299-QĐ/TW, QĐ 302-QĐ/TW, Bí thư Phan Văn Hiển, mối quan hệ Đảng-chính quyền, chủ trương Đảng ủy, xin ý kiến BTV, xin ý kiến Thường trực, ủy quyền Thường trực.\" ---  # Điều Hành Đảng Ủy Xã Nghĩa Lâm  > **Căn cứ gốc:** Quy chế làm việc BCH Đảng bộ, Ba",
+      "extracted": {
+        "document_type": "decision",
+        "number": "298",
+        "year": null,
+        "authority": null,
+        "locality": "Nghĩa Lâm",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.4,
+        "level": "low",
+        "reasons": [
+          "document type extracted",
+          "number extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing year",
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 299",
+      "affected_skill": "dieu-hanh-dang-uy-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "áo cáo Đảng ủy, xin chủ trương đầu tư, cho ý kiến ngân sách, chương trình kiểm tra giám sát, tự phê bình phê bình, lấy phiếu tín nhiệm trong Đảng. Cũng kích hoạt với: BCH Đảng bộ, BTV Đảng ủy, Thường trực Đảng ủy, Quy chế 01-QC/ĐU, QĐ 294-QĐ/TW, QĐ 298-QĐ/TW, QĐ 299-QĐ/TW, QĐ 302-QĐ/TW, Bí thư Phan Văn Hiển, mối quan hệ Đảng-chính quyền, chủ trương Đảng ủy, xin ý kiến BTV, xin ý kiến Thường trực, ủy quyền Thường trực.\" ---  # Điều Hành Đảng Ủy Xã Nghĩa Lâm  > **Căn cứ gốc:** Quy chế làm việc BCH Đảng bộ, Ban Thường vụ, T",
+      "extracted": {
+        "document_type": "decision",
+        "number": "299",
+        "year": null,
+        "authority": null,
+        "locality": "Nghĩa Lâm",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.4,
+        "level": "low",
+        "reasons": [
+          "document type extracted",
+          "number extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing year",
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 302",
+      "affected_skill": "dieu-hanh-dang-uy-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": ", xin chủ trương đầu tư, cho ý kiến ngân sách, chương trình kiểm tra giám sát, tự phê bình phê bình, lấy phiếu tín nhiệm trong Đảng. Cũng kích hoạt với: BCH Đảng bộ, BTV Đảng ủy, Thường trực Đảng ủy, Quy chế 01-QC/ĐU, QĐ 294-QĐ/TW, QĐ 298-QĐ/TW, QĐ 299-QĐ/TW, QĐ 302-QĐ/TW, Bí thư Phan Văn Hiển, mối quan hệ Đảng-chính quyền, chủ trương Đảng ủy, xin ý kiến BTV, xin ý kiến Thường trực, ủy quyền Thường trực.\" ---  # Điều Hành Đảng Ủy Xã Nghĩa Lâm  > **Căn cứ gốc:** Quy chế làm việc BCH Đảng bộ, Ban Thường vụ, Thường trực Đản",
+      "extracted": {
+        "document_type": "decision",
+        "number": "302",
+        "year": null,
+        "authority": null,
+        "locality": "Nghĩa Lâm",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.4,
+        "level": "low",
+        "reasons": [
+          "document type extracted",
+          "number extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing year",
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 32",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:149"
+      ],
+      "context_excerpt": "| **Trưng dụng đất** | CT UBND **xã** ⭐ MỚI | A3.k | | Dự án liên 2 xã trở lên (bất kỳ) | CT UBND **tỉnh** | Điều 3.2.a | | Thu hồi đất NN khi phần còn lại < DT tối thiểu, dân đồng ý (cây hàng năm/lâu năm/NTTS: <100m²; rừng SX: <500m²) | CT UBND **xã** ⭐ MỚI (QĐ 32/2026) | Điều 3.3 QĐ 32 | | Dự án hỗn hợp nhiều hình thức giao thuê | CT UBND **tỉnh** | Điều 3.2.a |  ---  ### A6. ĐIỀU KHOẢN CHUYỂN TIẾP QĐ 30/2026  - Hồ sơ đang thực hiện **trước 11/6/2026**: cơ quan đang giải quyết tiếp tục thực hiện, không chuyển lại - Ng",
+      "extracted": {
+        "document_type": "decision",
+        "number": "32",
+        "year": "2026",
+        "authority": null,
+        "locality": null,
+        "title_hint": null,
+        "article": "Điều 3",
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.75,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 3758",
+      "affected_skill": "dieu-hanh-dang-uy-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:9"
+      ],
+      "context_excerpt": " Đảng Ủy Xã Nghĩa Lâm  > **Căn cứ gốc:** Quy chế làm việc BCH Đảng bộ, Ban Thường vụ, Thường trực Đảng ủy xã Nghĩa Lâm Khóa I, nhiệm kỳ 2025–2030, ban hành theo Số **01-QC/ĐU** ngày 01/7/2025. > Bí thư Đảng ủy xã: **Phan Văn Hiển** | Phó BT Thường trực: (theo QĐ 3758-QĐ/TU ngày 18/6/2025) | Phó BT – Chủ tịch UBND: **Nguyễn Hùng Cường**  ---  ## 1. CẤU TRÚC LÃNH ĐẠO ĐẢNG ỦY XÃ  ### 1.1 Ba tầng ra quyết định  ``` BAN CHẤP HÀNH ĐẢNG BỘ (Đảng ủy) — Khóa I, nhiệm kỳ 2025-2030 │  Họp định kỳ: 3 tháng/lần | Đột xuất khi BTV thấy",
+      "extracted": {
+        "document_type": "decision",
+        "number": "3758",
+        "year": "2025",
+        "authority": "ministry",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "quyết định ``` BAN CHẤP HÀNH ĐẢNG BỘ (Đảng ủy) — Khóa I, nhiệm kỳ 2025-2030 │ Họp định kỳ: 3 tháng/lần | Đột xuất khi BTV thấy",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 51/2025",
+      "affected_skill": "mtqg-ntm-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "ai đoạn 2026–2030. Sử dụng skill này BẮT BUỘC khi người dùng hỏi về: tiêu chí NTM, xã nhóm 3 NTM, bộ tiêu chí NTM 2026-2030, hồ sơ minh chứng NTM, rà soát tiêu chí NTM, kế hoạch NTM, Ban Chỉ đạo NTM, Ban phát triển thôn, hồ sơ công nhận xã NTM, công nhận NTM, QĐ 51/2025, QĐ 19/2026, lấy ý kiến hài lòng người dân NTM, xét công nhận NTM. Cũng kích hoạt với: NTM, nông thôn mới, tiêu chí NTM, nhóm 3, xây dựng NTM, kế hoạch NTM, BCĐ NTM, đạt chuẩn NTM, NTM hiện đại, thu hồi công nhận NTM, hồ sơ NTM, minh chứng NTM, Thông tư 14/20",
+      "extracted": {
+        "document_type": "decision",
+        "number": "51",
+        "year": "2025",
+        "authority": "ministry",
+        "locality": null,
+        "title_hint": "Thông tư 14/20",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 64",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:725"
+      ],
+      "context_excerpt": " dụng đất - CT UBND tỉnh (ủy quyền): giữ lại giao/thuê đất có thu tiền một lần không miễn, thu hồi đất vi phạm PL, dự án liên xã - QĐ 30 có HIỆU LỰC CÓ THỜI HẠN đến 01/3/2027 — cần theo dõi văn bản tiếp theo  **11/6/2026 | QĐ 32/2026/QĐ-UBND Nghệ An | Sửa đổi QĐ 64, 72, 82/2025 về đất đai | HLực 11/6/2026** - **Sửa QĐ 64/2025** (đất nhỏ hẹp xen kẹp): bỏ yêu cầu phải có kế hoạch SDĐ duyệt trước khi giao/cho thuê; thay bằng \"sau khi kết quả rà soát được phê duyệt\" - **Sửa QĐ 72/2025** (bồi thường, TĐC): bổ sung điều kiện ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "64",
+        "year": "2027",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 64/2025",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:726"
+      ],
+      "context_excerpt": "t có thu tiền một lần không miễn, thu hồi đất vi phạm PL, dự án liên xã - QĐ 30 có HIỆU LỰC CÓ THỜI HẠN đến 01/3/2027 — cần theo dõi văn bản tiếp theo  **11/6/2026 | QĐ 32/2026/QĐ-UBND Nghệ An | Sửa đổi QĐ 64, 72, 82/2025 về đất đai | HLực 11/6/2026** - **Sửa QĐ 64/2025** (đất nhỏ hẹp xen kẹp): bỏ yêu cầu phải có kế hoạch SDĐ duyệt trước khi giao/cho thuê; thay bằng \"sau khi kết quả rà soát được phê duyệt\" - **Sửa QĐ 72/2025** (bồi thường, TĐC): bổ sung điều kiện bồi thường bằng đất ở — phải đạt ngưỡng DT NN tối thiểu (đất t",
+      "extracted": {
+        "document_type": "decision",
+        "number": "64",
+        "year": "2025",
+        "authority": null,
+        "locality": "Nghệ An",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 641/QĐ-UBND",
+      "affected_skill": "bo-may-phong-chuyen-mon-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:35"
+      ],
+      "context_excerpt": "UYÊN MÔN (cơ quan QLNN — công chức) │   ├── Văn phòng HĐND-UBND │   ├── Phòng Kinh tế │   └── Phòng Văn hóa-Xã hội │ └── ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP (viên chức)     ├── Trung tâm Phục vụ Hành chính công (Trung tâm PVHCC)     └── Trung tâm Cung ứng Dịch vụ công (QĐ 641/QĐ-UBND ngày 30/10/2025) ```  > ⚠️ **Phân biệt quan trọng:** > - **Phòng chuyên môn** = cơ quan quản lý nhà nước, tham mưu — do **công chức** đảm nhiệm > - **Trung tâm** = đơn vị sự nghiệp, cung ứng dịch vụ — do **viên chức** đảm nhiệm > - Hai loại **KHÔNG thay thế n",
+      "extracted": {
+        "document_type": "decision",
+        "number": "641",
+        "year": "2025",
+        "authority": "local_people_committee",
+        "locality": null,
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 65/2025",
+      "affected_skill": "cap-giay-chung-nhan-qsd-dat",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:682"
+      ],
+      "context_excerpt": " - Thay thế Công văn 2402/SNNMT-QLĐĐ ngày 07/3/2026  *(Paste văn bản hướng dẫn mới nhất của Sở NN&MT Nghệ An về GCN, chuyển mục đích, nghĩa vụ tài chính vào đây)*   ---  ## Tài liệu tham chiếu chi tiết  - **`references/van-ban-phap-ly.md`** — Văn bản Nghệ An, QĐ 65/2025, Sổ tay Cục QLĐĐ, hướng dẫn CMĐSDĐ, chấn chỉnh hồ sơ 2026: đọc khi cần tra căn cứ pháp lý chi tiết hoặc văn bản mới nhất - **`references/chuyen-de-cmdsdd.md`** — Quy trình thẩm định, mẫu Quyết định, mẫu Báo cáo thẩm định, kiểm soát trước khi trình ký hồ sơ CM",
+      "extracted": {
+        "document_type": "decision",
+        "number": "65",
+        "year": "2025",
+        "authority": null,
+        "locality": "Nghệ An",
+        "title_hint": "Công văn 2402/SNNMT-QLĐĐ ngày 07/3/2026 *(Paste văn bản hướng dẫn mới nhất của Sở NN&MT Nghệ An về GCN, chuyển mục đích, nghĩa",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 763/QĐ-UBND",
+      "affected_skill": "phan-cap-tham-quyen-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:403"
+      ],
+      "context_excerpt": "ND tỉnh → HĐND tỉnh duyệt UBND tỉnh giao dự toán → UBND xã phân bổ cho đơn vị thuộc phạm vi Trước 15/10: UBND xã rà soát lại đối tượng + KP → gửi Sở NV Cuối năm: Sở NV thu hồi KP dư / bổ sung KP thiếu cho xã ```  ### F. THỦ TỤC HÀNH CHÍNH ĐỊA CHẤT KHOÁNG SẢN (QĐ 763/QĐ-UBND ngày 05/3/2026)  **UBND tỉnh Nghệ An công bố 38 TTHC lĩnh vực địa chất và khoáng sản thuộc phạm vi chức năng của Sở NN&MT và UBND cấp xã.**  **Liên quan UBND xã:** UBND xã có vai trò phối hợp, tham gia ý kiến trong các TTHC khoáng sản trên địa bàn (theo phân ",
+      "extracted": {
+        "document_type": "decision",
+        "number": "763",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghệ An",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    },
+    {
+      "raw_citation": "QĐ 82/2025",
+      "affected_skill": "dat-dai-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:280"
+      ],
+      "context_excerpt": "n tích thửa > hạn mức giao đất ở:**   - Phần = hạn mức → **đất ở**   - Phần vượt → xác định theo **hiện trạng thực tế**: đã xây nhà ở → đất ở; có công trình SXKD/TM-DV → đất SXKD/TM-DV (phải nộp nghĩa vụ tài chính)  Hạn mức giao đất ở tại Nghệ An: đối chiếu **QĐ 82/2025/QĐ-UBND Nghệ An**.  ### C-BIS.6. Điều khoản chuyển tiếp (Điều 7)  - Hồ sơ đang thực hiện trước 11/6/2026: **áp dụng theo quy định hiện hành**, không bắt buộc làm lại - Chính sách hỗ trợ đã được cấp có thẩm quyền quyết định: tiếp tục áp dụng  ```text CẢNH BÁO:",
+      "extracted": {
+        "document_type": "decision",
+        "number": "82",
+        "year": "2025",
+        "authority": null,
+        "locality": "Nghệ An",
+        "title_hint": "quyết định: tiếp tục áp dụng ```text CẢNH BÁO:",
+        "article": "Điều 7",
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.75,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "article or clause extracted"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "QĐ 920",
+      "affected_skill": "mtqg-dtts-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": ", hỗ trợ nhà ở DTTS, đất sản xuất DTTS, nước sinh hoạt DTTS, phát triển sản xuất DTTS, hạ tầng DTTS, văn hóa DTTS, giáo dục DTTS, bình đẳng giới DTTS, tảo hôn. Cũng kích hoạt với: DTTS, 1719, vùng DTTS, đồng bào dân tộc, vốn 2022 2023 2024 2025 DTTS, QĐ 1719, QĐ 920, NQ 53/NQ-HĐND, NQ 54/NQ-HĐND, QĐ 14/2026/QĐ-UBND, QĐ 1085/QĐ-UBND, 6.401.450.000, Dự án 1 DTTS, Dự án 3 DTTS, Dự án 4 DTTS, Dự án 5 6 7 8 9 10 DTTS, Hội LHPN DTTS.\" ---  # CTMTQG DTTS&MN — Nguồn Vốn Chuyển Tiếp 2022–2025 — Xã Nghĩa Lâm  > **Chỉ áp dụng cho x",
+      "extracted": {
+        "document_type": "decision",
+        "number": "920",
+        "year": "2022",
+        "authority": null,
+        "locality": "Nghĩa Lâm",
+        "title_hint": null,
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "INSUFFICIENT_CONTEXT",
+      "confidence": {
+        "score": 0.65,
+        "level": "medium",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": [
+        "missing issuing authority"
+      ]
+    },
+    {
+      "raw_citation": "Quyết định 210/QĐ-UBND",
+      "affected_skill": "dieu-hanh-ubnd-xa",
+      "source_file": [
+        "SKILL.md"
+      ],
+      "source_location": [
+        "SKILL.md:line:3"
+      ],
+      "context_excerpt": "--- name: dieu-hanh-ubnd-xa description: \"Hỗ trợ toàn bộ nghiệp vụ điều hành nội bộ UBND xã Nghĩa Lâm theo Quy chế làm việc ban hành kèm theo Quyết định 210/QĐ-UBND ngày 29/4/2026. Sử dụng skill này BẮT BUỘC khi người dùng đề cập đến bất kỳ nội dung nào liên quan vận hành UBND xã: tổ chức phiên họp UBND, họp giao ban, biên bản họp, thông báo kết luận, phiếu biểu quyết, phiếu trình ký, chương trình công tác (năm/quý/tháng",
+      "extracted": {
+        "document_type": "decision",
+        "number": "210",
+        "year": "2026",
+        "authority": "local_people_committee",
+        "locality": "Nghĩa Lâm",
+        "title_hint": "Quyết định 210/QĐ-UBND ngày 29/4/2026",
+        "article": null,
+        "clause": null
+      },
+      "resolution_status": "MANUAL_REVIEW",
+      "confidence": {
+        "score": 0.8,
+        "level": "high",
+        "reasons": [
+          "document type extracted",
+          "number extracted",
+          "year available from citation/context",
+          "authority available from citation/context"
+        ]
+      },
+      "candidate_documents": [],
+      "unresolved_reason": []
+    }
+  ]
+}
