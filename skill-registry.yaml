@@ -15,7 +15,11 @@
       "last_verified": "2026-08-24",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 0
+      "reference_count": 0,
+      "migration_priority": "canonical",
+      "localization_required": false,
+      "legal_verification_required": false,
+      "runtime_status": "canonical_runtime"
     },
     {
       "id": "an-ninh-trat-tu-xa",
@@ -31,7 +35,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 11
+      "reference_count": 11,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "ban-giao-ho-so-sap-xep-giao-duc-xa",
@@ -47,7 +55,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 16
+      "reference_count": 16,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "bao-cao-kt-xh-xa",
@@ -63,7 +75,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 4
+      "reference_count": 4,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "bao-tro-xa-hoi-xa",
@@ -79,7 +95,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 11
+      "reference_count": 11,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "bo-may-phong-chuyen-mon-xa",
@@ -95,7 +115,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 9
+      "reference_count": 9,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "cap-giay-chung-nhan-qsd-dat",
@@ -111,7 +135,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 45
+      "reference_count": 45,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "cap-phep-xay-dung-xa",
@@ -127,7 +155,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 17
+      "reference_count": 17,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "cchc-chuyen-doi-so-xa",
@@ -143,7 +175,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 4
+      "reference_count": 4,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "chuong-trinh-mtqg-xa",
@@ -159,7 +195,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 7
+      "reference_count": 7,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "chuyen-doi-so-xa",
@@ -175,7 +215,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 7
+      "reference_count": 7,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "cong-dan-cu-tru-xa",
@@ -191,7 +235,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 5
+      "reference_count": 5,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "dan-toc-ton-giao-xa",
@@ -207,7 +255,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 6
+      "reference_count": 6,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "dang-ky-kinh-doanh-kinh-te-xa",
@@ -223,7 +275,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 5
+      "reference_count": 5,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "danh-gia-cong-chuc-xa",
@@ -239,7 +295,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 11
+      "reference_count": 11,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "dat-dai-xa",
@@ -255,7 +315,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 96
+      "reference_count": 96,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "dau-tu-cong-xa",
@@ -271,7 +335,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 22
+      "reference_count": 22,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "dich-vu-cong-ich-xa",
@@ -287,7 +355,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 6
+      "reference_count": 6,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "dieu-hanh-dang-uy-xa",
@@ -303,7 +375,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 11
+      "reference_count": 11,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "dieu-hanh-ubnd-xa",
@@ -319,7 +395,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 29
+      "reference_count": 29,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "giai-quyet-kien-nghi-cu-tri-xa",
@@ -335,7 +415,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 7
+      "reference_count": 7,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "ho-ngheo-can-ngheo-xa",
@@ -351,7 +435,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 12
+      "reference_count": 12,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "kinh-te-hop-tac-lang-nghe-xa",
@@ -367,7 +455,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 7
+      "reference_count": 7,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "lao-dong-viec-lam-xa",
@@ -383,7 +475,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 10
+      "reference_count": 10,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "lua-chon-nha-thau-hop-dong-xa",
@@ -399,7 +495,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 9
+      "reference_count": 9,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "mot-cua-pvhcc-xa",
@@ -415,7 +515,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 5
+      "reference_count": 5,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "mtqg-dieu-phoi-xa",
@@ -431,7 +535,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 15
+      "reference_count": 15,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "mtqg-dtts-xa",
@@ -447,7 +555,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 16
+      "reference_count": 16,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "mtqg-giam-ngheo-xa",
@@ -463,7 +575,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 10
+      "reference_count": 10,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "mtqg-ntm-xa",
@@ -479,7 +595,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 19
+      "reference_count": 19,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "phan-cap-tham-quyen-xa",
@@ -495,7 +615,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 42
+      "reference_count": 42,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "phong-chong-te-nan-xa-hoi-xa",
@@ -511,7 +635,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 8
+      "reference_count": 8,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "phong-chong-tham-nhung-xa",
@@ -527,7 +655,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 12
+      "reference_count": 12,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "quan-he-cap-tren-ubnd-xa",
@@ -543,7 +675,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 8
+      "reference_count": 8,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "quan-ly-can-bo-cong-chuc-xa",
@@ -559,7 +695,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 27
+      "reference_count": 27,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "quan-ly-cong-thuong-xa",
@@ -575,7 +715,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 5
+      "reference_count": 5,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "quan-ly-giao-duc-xa",
@@ -591,7 +735,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 10
+      "reference_count": 10,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "quan-ly-khoang-san-nghia-lam",
@@ -607,7 +755,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 80
+      "reference_count": 80,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "quan-ly-lam-nghiep-xa",
@@ -623,7 +775,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 4
+      "reference_count": 4,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "quan-ly-moi-truong-xa",
@@ -639,7 +795,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 18
+      "reference_count": 18,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "quan-ly-nong-nghiep-xa",
@@ -655,7 +815,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 6
+      "reference_count": 6,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "quan-ly-y-te-xa",
@@ -671,23 +835,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 11
-    },
-    {
-      "id": "quan-tri-bo-skill-xa",
-      "name": "quan-tri-bo-skill-xa",
-      "group": "unclassified",
-      "path": "skills/unclassified/quan-tri-bo-skill-xa",
-      "version": "1.1.0",
-      "status": "legacy_imported",
-      "compliance_state": "legacy_needs_migration",
-      "review_state": "pending_review",
-      "risk_level": "high",
-      "dependencies": [],
-      "last_verified": "2026-08-25",
-      "manifest_present": true,
-      "references_present": true,
-      "reference_count": 25
+      "reference_count": 11,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "quy-hoach-xay-dung-xa",
@@ -703,7 +855,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 27
+      "reference_count": 27,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "sap-xep-nhan-su-giao-duc-xa",
@@ -719,7 +875,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 32
+      "reference_count": 32,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "tai-chinh-ngan-sach-xa",
@@ -735,7 +895,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 35
+      "reference_count": 35,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "tham-dinh-du-an-xay-dung-xa",
@@ -751,7 +915,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 7
+      "reference_count": 7,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "tham-dinh-van-ban-ubnd-xa",
@@ -767,7 +935,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 82
+      "reference_count": 82,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "thi-dua-khen-thuong-xa",
@@ -783,7 +955,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 22
+      "reference_count": 22,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "tiep-cong-dan-khieu-nai-to-cao",
@@ -799,7 +975,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 35
+      "reference_count": 35,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "tu-phap-ho-tich-xa",
@@ -815,7 +995,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 19
+      "reference_count": 19,
+      "migration_priority": "P0",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "tu-van-phap-luat",
@@ -831,7 +1015,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 152
+      "reference_count": 152,
+      "migration_priority": "P1",
+      "localization_required": false,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "van-hoa-the-thao-xa",
@@ -847,7 +1035,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 7
+      "reference_count": 7,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     },
     {
       "id": "van-thu-luu-tru-xa",
@@ -863,7 +1055,11 @@
       "last_verified": "2026-08-25",
       "manifest_present": true,
       "references_present": true,
-      "reference_count": 6
+      "reference_count": 6,
+      "migration_priority": "P1",
+      "localization_required": true,
+      "legal_verification_required": true,
+      "runtime_status": "legacy_runtime_needs_migration"
     }
   ]
 }

@@ -7,23 +7,23 @@ Working branch: feat/v0.8-foundation
 
 ## Summary
 
-- Total skills: 54
+- Total runtime skills: 53
 - Standard-compliant skills: 1
-- Legacy / needs-migration skills: 53
-- Non-compliant skills: 53
-- Duplicate skill IDs: 1
+- Legacy / needs-migration skills: 52
+- Non-compliant skills: 52
+- Duplicate skill IDs: 0
 - Skills requiring merge: 0
 - Broken dependencies: 0
-- Unclassified skills: 53
+- Unclassified runtime skills: 52
 - Missing manifest after metadata import: 0
 - Missing references after metadata import: 0
-- Skills with Nghia Lam hard-code: 52
+- Skills with Nghia Lam hard-code: 51
 - Missing internal markdown references: 43
-- Legal references scanned: 1112
+- Legal references scanned: 1087
 - Effective references: 0
 - Expired references: 0
 - Superseded references: 0
-- Pending verification references: 1112
+- Pending verification references: 1087
 - Unknown references: 0
 - References missing registry: 0
 - Pending Legal Registry documents: 934
@@ -33,7 +33,7 @@ Working branch: feat/v0.8-foundation
 | Skill ID | Group | Version | Status | Path | Manifest | References | Tests | Risk |
 |---|---|---:|---|---|---|---|---|---|
 | quan-tri-bo-skill-xa | common | 0.8.0 | foundation | skills/common/quan-tri-bo-skill-xa | present | present | present | high |
-| 53 imported legacy skills | unclassified | 0.0.0/legacy | legacy_imported | skills/unclassified/* | generated | generated | generated placeholders | medium/high |
+| 52 imported legacy runtime skills | unclassified | 0.0.0/legacy | legacy_imported | skills/unclassified/* | generated | generated | generated placeholders | medium/high |
 
 ## Compliance
 
@@ -47,22 +47,15 @@ Working branch: feat/v0.8-foundation
 - `tests/edge-cases.yaml`
 - `tests/authority.yaml`
 
-The validator exits successfully for the current inventory and reports only migration findings:
-
-- duplicate skill ID: `quan-tri-bo-skill-xa`;
-- pending legal verification findings for imported legacy references.
+The validator exits successfully for the current inventory and reports only pending legal verification findings for imported legacy references.
 
 ## Duplicates
 
-One duplicate skill ID was found:
-
-- `quan-tri-bo-skill-xa` exists as the v0.8 foundation management skill under `skills/common/quan-tri-bo-skill-xa` and as the source library legacy skill under `skills/unclassified/quan-tri-bo-skill-xa`.
-
-No exact duplicate content groups were confirmed in this pass.
+Duplicate runtime skill IDs have been resolved. The foundation `skills/common/quan-tri-bo-skill-xa` is canonical. The source-library legacy `quan-tri-bo-skill-xa` was preserved as historical migration material under `reports/repository-audit/legacy-source/quan-tri-bo-skill-xa` and is no longer counted in the runtime skill registry.
 
 ## Skills To Merge
 
-No skills were merged in this pass. The duplicate `quan-tri-bo-skill-xa` requires a later review to decide canonical content, migration strategy, and whether the legacy source should remain as historical source material or be folded into the foundation skill.
+No skills were merged in this pass. The legacy `quan-tri-bo-skill-xa` remains available as source material for later selective migration into the canonical foundation management skill.
 
 ## Missing Skills
 
@@ -72,13 +65,13 @@ No authoritative detailed skill IDs are present in the inspected root specificat
 
 ## Hard-Coded Locality Data
 
-52 imported legacy skills contain hard-coded Nghia Lam locality context. This was preserved intentionally to avoid changing business meaning during import.
+51 imported legacy runtime skills contain hard-coded Nghia Lam locality context. This was preserved intentionally to avoid changing business meaning during import.
 
 The repository does include a province-level scaffold, `legal/provinces/nghe-an.yaml`, because the architecture explicitly requires an Nghe An provincial registry file. It is empty and makes no legal status assertion.
 
 ## Legal Risks
 
-- 1112 legal reference occurrences were extracted from imported legacy skills.
+- 1087 legal reference occurrences are scanned from current runtime skills.
 - 934 unique pending Legal Registry document records were created in `legal/national.yaml`.
 - All imported legal records are `pending_verification`; no `effective` status was asserted.
 - No missing-registry references remain after this initial extraction because every extracted raw citation was mapped to a pending registry ID.
@@ -141,6 +134,16 @@ Lock v0.8.0 to:
 - tests for manifest validation, legal status handling, missing registry references, multiple references, dependency failure, and audit report generation.
 
 Defer all domain skill creation and the unresolved 24-vs-27 catalog decision to the next scoped issue or milestone.
+
+## Migration Classification
+
+- P0: 18
+- P1: 34
+- P2: 0
+- P3: 0
+- Batch 1 legal triage file: `reports/legal-audit/legal-triage-batch-01.md`
+- Legal verification queue: `legal/verification-queue.yaml`
+- Localization backlog: `reports/repository-audit/localization-backlog.md`
 
 ## Source Import
 
