@@ -31,6 +31,8 @@ LEGAL_STATUSES = {
     "unknown",
 }
 
+SEMVER_PATTERN = re.compile(r"^\d+\.\d+\.\d+$")
+
 
 def load_data(path: Path) -> dict:
     if not path.exists():
@@ -127,6 +129,16 @@ def validate_manifest(path: Path) -> list[dict]:
                 "message": "dependencies must be a list",
             }
         )
+    version = manifest.get("version")
+    if version is not None and not SEMVER_PATTERN.match(str(version)):
+        findings.append(
+            {
+                "severity": "HIGH",
+                "type": "invalid_version",
+                "skill": manifest.get("id", path.name),
+                "message": "version must use MAJOR.MINOR.PATCH",
+            }
+        )
     return findings
 
 
@@ -154,13 +166,15 @@ def extract_inline_reference_ids(skill_md: Path) -> list[str]:
     return sorted(set(re.findall(r"LEGAL\(([A-Za-z0-9_.:-]+)\)", text)))
 
 
-def legal_findings(root: Path, review_days: int = 180) -> tuple[list[dict], int, int]:
+def legal_findings(root: Path, review_days: int = 180) -> dict:
     findings = []
     registry = load_registry(root)
     skills = inventory(root)
     today = dt.date.today()
     references_scanned = 0
-    pending = 0
+    status_counts = {status: 0 for status in sorted(LEGAL_STATUSES)}
+    status_counts["missing_registry"] = 0
+    affected_skills: set[str] = set()
 
     for row in skills:
         skill_path = root / row["path"]
@@ -179,6 +193,8 @@ def legal_findings(root: Path, review_days: int = 180) -> tuple[list[dict], int,
             ref_id = ref.get("registry_id") or ref.get("id")
             doc = registry.get(ref_id)
             if not doc:
+                status_counts["missing_registry"] += 1
+                affected_skills.add(row["id"])
                 findings.append(
                     {
                         "severity": "MEDIUM",
@@ -191,10 +207,12 @@ def legal_findings(root: Path, review_days: int = 180) -> tuple[list[dict], int,
                 )
                 continue
             status = doc.get("status", "unknown")
-            if status in {"pending_verification", "unknown"}:
-                pending += 1
+            if status not in status_counts:
+                status_counts[status] = 0
+            status_counts[status] += 1
             if status == "expired":
                 severity = "CRITICAL" if row.get("risk_level") == "high" else "HIGH"
+                affected_skills.add(row["id"])
                 findings.append(
                     {
                         "severity": severity,
@@ -208,6 +226,7 @@ def legal_findings(root: Path, review_days: int = 180) -> tuple[list[dict], int,
             elif status == "superseded":
                 replacement = ", ".join(doc.get("superseded_by", [])) or "PENDING_VERIFICATION"
                 severity = "CRITICAL" if row.get("risk_level") == "high" else "HIGH"
+                affected_skills.add(row["id"])
                 findings.append(
                     {
                         "severity": severity,
@@ -219,6 +238,7 @@ def legal_findings(root: Path, review_days: int = 180) -> tuple[list[dict], int,
                     }
                 )
             elif status in {"pending_verification", "unknown"}:
+                affected_skills.add(row["id"])
                 findings.append(
                     {
                         "severity": "MEDIUM",
@@ -230,6 +250,7 @@ def legal_findings(root: Path, review_days: int = 180) -> tuple[list[dict], int,
                     }
                 )
             elif status not in LEGAL_STATUSES:
+                affected_skills.add(row["id"])
                 findings.append(
                     {
                         "severity": "HIGH",
@@ -246,6 +267,7 @@ def legal_findings(root: Path, review_days: int = 180) -> tuple[list[dict], int,
             try:
                 verified_date = dt.date.fromisoformat(last_verified)
                 if (today - verified_date).days > review_days:
+                    affected_skills.add(row["id"])
                     findings.append(
                         {
                             "severity": "MEDIUM",
@@ -257,6 +279,7 @@ def legal_findings(root: Path, review_days: int = 180) -> tuple[list[dict], int,
                         }
                     )
             except ValueError:
+                affected_skills.add(row["id"])
                 findings.append(
                     {
                         "severity": "LOW",
@@ -267,7 +290,12 @@ def legal_findings(root: Path, review_days: int = 180) -> tuple[list[dict], int,
                         "action": "Use YYYY-MM-DD for manifest last_verified.",
                     }
                 )
-    return findings, references_scanned, pending
+    return {
+        "findings": findings,
+        "references_scanned": references_scanned,
+        "status_counts": status_counts,
+        "affected_skills": sorted(affected_skills),
+    }
 
 
 def validate(root: Path) -> int:
@@ -283,7 +311,7 @@ def validate(root: Path) -> int:
             if not (path / "tests" / test_name).exists():
                 findings.append({"severity": "MEDIUM", "type": "missing_test", "skill": path.name, "message": f"tests/{test_name} is missing"})
     findings.extend(validate_dependencies(skills))
-    legal, _, _ = legal_findings(root)
+    legal = legal_findings(root)["findings"]
     findings.extend({"type": "legal", "message": item["action"], **item} for item in legal)
 
     print(json.dumps({"skills": len(skills), "findings": findings}, ensure_ascii=False, indent=2))
@@ -297,23 +325,38 @@ def write_skill_registry(root: Path) -> None:
 def legal_audit(root: Path, report_date: str | None = None, create_issue: bool = False) -> Path:
     report_day = report_date or dt.date.today().isoformat()
     skills = inventory(root)
-    findings, references_scanned, pending = legal_findings(root)
+    audit = legal_findings(root)
+    findings = audit["findings"]
+    references_scanned = audit["references_scanned"]
+    status_counts = audit["status_counts"]
+    affected_skills = audit["affected_skills"]
     counts = {key: 0 for key in ("CRITICAL", "HIGH", "MEDIUM", "LOW")}
     for item in findings:
         counts[item["severity"]] = counts.get(item["severity"], 0) + 1
     status = "FINDINGS" if findings else "PASS"
+    audit_time = dt.datetime.now().astimezone().isoformat(timespec="seconds")
     lines = [
         f"# Weekly Legal Audit - {report_day}",
         f"Status: {status}",
+        f"Audit time: {audit_time}",
         "",
         "## Summary",
         f"- Skills scanned: {len(skills)}",
         f"- References scanned: {references_scanned}",
+        f"- Effective: {status_counts.get('effective', 0)}",
+        f"- Expired: {status_counts.get('expired', 0)}",
+        f"- Superseded: {status_counts.get('superseded', 0)}",
+        f"- Pending verification: {status_counts.get('pending_verification', 0)}",
+        f"- Unknown: {status_counts.get('unknown', 0)}",
+        f"- Missing registry: {status_counts.get('missing_registry', 0)}",
         f"- Critical: {counts['CRITICAL']}",
         f"- High: {counts['HIGH']}",
         f"- Medium: {counts['MEDIUM']}",
         f"- Low: {counts['LOW']}",
-        f"- Pending verification: {pending}",
+        f"- Affected skills: {len(affected_skills)}",
+        "",
+        "## Affected Skills",
+        ", ".join(affected_skills) if affected_skills else "None",
         "",
         "## Findings",
         "| Severity | Skill | Legal document | Status | Verified replacement | Action |",
@@ -327,8 +370,8 @@ def legal_audit(root: Path, report_date: str | None = None, create_issue: bool =
     else:
         lines.append("| LOW | NONE | NONE | effective | NONE | No action required. |")
     lines.extend(["", "## Unverified / unresolved", "None" if not findings else "See findings above.", "", "## GitHub issue"])
-    issue_state = "NOT_CREATED_LOCAL_GIT_OR_REMOTE_UNAVAILABLE"
-    if create_issue:
+    issue_state = "NONE"
+    if create_issue and findings:
         issue_state = "PENDING_MANUAL_GITHUB_CLI_OR_API_INTEGRATION"
     lines.append(f"Created/updated: {issue_state}")
     lines.append("")

@@ -5,7 +5,8 @@
   "day": "Monday",
   "time": "07:30",
   "timezone": "Asia/Bangkok",
-  "command": "scripts/commune-skills.ps1 legal-audit",
+  "command": "python scripts/commune_skills.py --repo . legal-audit",
+  "powershell_command": "scripts/commune-skills.ps1 legal-audit",
   "codex_automation_id": "weekly-legal-audit-commune-ai-skills",
   "github_issue_policy": {
     "when": "CRITICAL_OR_HIGH",
@@ -17,5 +18,12 @@
     "do_not_infer_unverified_replacements"
   ],
   "status": "active_thread_heartbeat",
-  "note": "Current Codex project list does not include this path as a standalone Git project. Convert to a cron project automation after the repository is initialized or opened as a saved Git project."
+  "restore_instructions": [
+    "Open the repository in Codex.",
+    "Create or restore an automation named Weekly Legal Audit - Commune AI Skills.",
+    "Set cadence to weekly, Monday, 07:30, Asia/Bangkok.",
+    "Use command: python scripts/commune_skills.py --repo . legal-audit.",
+    "Enable failed-run notifications and do not enable deploy, merge, release, or citation auto-fix actions."
+  ],
+  "note": "The active Codex automation is a thread heartbeat. Prefer a repository cron automation once this Git repository is registered as a saved Codex project."
 }

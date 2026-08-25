@@ -111,6 +111,15 @@ class CommuneSkillsTests(unittest.TestCase):
         report = (root / "reports" / "legal-audit" / "2026-08-24.md").read_text(encoding="utf-8")
         self.assertIn("missing_registry", report)
 
+    def test_legal_unknown(self):
+        root = self.with_repo()
+        write_json(root / "legal" / "national.yaml", {"documents": [{"id": "doc-unknown", "status": "unknown"}]})
+        make_skill(root, "unknown-skill", refs=[{"registry_id": "doc-unknown"}])
+        run_cli(root, "legal-audit", "--date", "2026-08-24")
+        report = (root / "reports" / "legal-audit" / "2026-08-24.md").read_text(encoding="utf-8")
+        self.assertIn("Unknown: 1", report)
+        self.assertIn("unknown-skill", report)
+
     def test_multiple_legal_references(self):
         root = self.with_repo()
         write_json(root / "legal" / "national.yaml", {"documents": [{"id": "doc-a", "status": "effective"}, {"id": "doc-b", "status": "pending_verification"}]})
@@ -126,6 +135,21 @@ class CommuneSkillsTests(unittest.TestCase):
         result = run_cli(root, "validate")
         self.assertEqual(result.returncode, 1)
         self.assertIn("missing_dependency", result.stdout)
+
+    def test_invalid_version(self):
+        root = self.with_repo()
+        make_skill(root, "invalid-version-skill", manifest_extra={"version": "v1"})
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("invalid_version", result.stdout)
+
+    def test_stale_review_date(self):
+        root = self.with_repo()
+        make_skill(root, "stale-skill", manifest_extra={"last_verified": "2020-01-01"})
+        result = run_cli(root, "legal-audit", "--date", "2026-08-24")
+        report = root / "reports" / "legal-audit" / "2026-08-24.md"
+        self.assertEqual(result.returncode, 0)
+        self.assertIn("stale_review", report.read_text(encoding="utf-8"))
 
     def test_weekly_legal_audit_report(self):
         root = self.with_repo()

@@ -19,6 +19,16 @@ Thanh phan quan tri trung tam cua thu vien Commune AI Skills.
 
 ## Lenh
 
+Tu root repository:
+
+```bash
+python scripts/commune_skills.py --repo . inventory
+python scripts/commune_skills.py --repo . validate
+python scripts/commune_skills.py --repo . legal-audit
+```
+
+PowerShell wrapper:
+
 ```powershell
 ./scripts/commune-skills.ps1 inventory
 ./scripts/commune-skills.ps1 validate
