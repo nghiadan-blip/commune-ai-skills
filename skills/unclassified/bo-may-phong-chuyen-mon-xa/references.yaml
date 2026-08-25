@@ -1,0 +1,85 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-tccqdp-72-2025-qh15-28a08a16e8",
+      "raw_citation": "Luật TCCQĐP 72/2025/QH15",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-150-aeb0c5bc62",
+      "raw_citation": "NĐ 150",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-150-2025-80ddeef0e3",
+      "raw_citation": "NĐ 150/2025",
+      "occurrences": 4,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-150-2025-nd-cp-f954731013",
+      "raw_citation": "NĐ 150/2025/NĐ-CP",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-370-873ca0a18d",
+      "raw_citation": "NĐ 370",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-370-2025-81f97a6255",
+      "raw_citation": "NĐ 370/2025",
+      "occurrences": 4,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-370-2025-nd-cp-962265b422",
+      "raw_citation": "NĐ 370/2025/NĐ-CP",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-45-2025-nd-cp-6d7f1112e3",
+      "raw_citation": "NĐ 45/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-641-qd-ubnd-b2bed2b6c8",
+      "raw_citation": "QĐ 641/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

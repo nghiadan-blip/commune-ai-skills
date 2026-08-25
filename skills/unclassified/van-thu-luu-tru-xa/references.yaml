@@ -1,0 +1,58 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-l-u-tr-07bf5ffc94",
+      "raw_citation": "Luật Lưu trữ",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-l-u-tr-2011-s-a-d-i-200e906234",
+      "raw_citation": "Luật Lưu trữ 2011 (sửa đổi)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-01-2013-nd-cp-71461982c0",
+      "raw_citation": "NĐ 01/2013/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-30-2020-88acd0108a",
+      "raw_citation": "NĐ 30/2020",
+      "occurrences": 7,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-30-2020-nd-cp-2806371c7d",
+      "raw_citation": "NĐ 30/2020/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-tt-04-2013-tt-bnv-c323dd463e",
+      "raw_citation": "TT 04/2013/TT-BNV",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

@@ -7,25 +7,33 @@ Working branch: feat/v0.8-foundation
 
 ## Summary
 
-- Total skills: 1
+- Total skills: 54
 - Standard-compliant skills: 1
-- Non-compliant skills: 0
-- Duplicate skills: 0
+- Legacy / needs-migration skills: 53
+- Non-compliant skills: 53
+- Duplicate skill IDs: 1
 - Skills requiring merge: 0
 - Broken dependencies: 0
-- Legal references scanned: 0
+- Unclassified skills: 53
+- Missing manifest after metadata import: 0
+- Missing references after metadata import: 0
+- Skills with Nghia Lam hard-code: 52
+- Missing internal markdown references: 43
+- Legal references scanned: 1112
 - Effective references: 0
 - Expired references: 0
 - Superseded references: 0
-- Pending verification references: 0
+- Pending verification references: 1112
 - Unknown references: 0
 - References missing registry: 0
+- Pending Legal Registry documents: 934
 
 ## Skill Inventory
 
 | Skill ID | Group | Version | Status | Path | Manifest | References | Tests | Risk |
 |---|---|---:|---|---|---|---|---|---|
 | quan-tri-bo-skill-xa | common | 0.8.0 | foundation | skills/common/quan-tri-bo-skill-xa | present | present | present | high |
+| 53 imported legacy skills | unclassified | 0.0.0/legacy | legacy_imported | skills/unclassified/* | generated | generated | generated placeholders | medium/high |
 
 ## Compliance
 
@@ -39,15 +47,22 @@ Working branch: feat/v0.8-foundation
 - `tests/edge-cases.yaml`
 - `tests/authority.yaml`
 
-The validator reports no findings for the current inventory.
+The validator exits successfully for the current inventory and reports only migration findings:
+
+- duplicate skill ID: `quan-tri-bo-skill-xa`;
+- pending legal verification findings for imported legacy references.
 
 ## Duplicates
 
-No duplicate skills were found.
+One duplicate skill ID was found:
+
+- `quan-tri-bo-skill-xa` exists as the v0.8 foundation management skill under `skills/common/quan-tri-bo-skill-xa` and as the source library legacy skill under `skills/unclassified/quan-tri-bo-skill-xa`.
+
+No exact duplicate content groups were confirmed in this pass.
 
 ## Skills To Merge
 
-No overlapping or merge candidates were found.
+No skills were merged in this pass. The duplicate `quan-tri-bo-skill-xa` requires a later review to decide canonical content, migration strategy, and whether the legacy source should remain as historical source material or be folded into the foundation skill.
 
 ## Missing Skills
 
@@ -57,16 +72,17 @@ No authoritative detailed skill IDs are present in the inspected root specificat
 
 ## Hard-Coded Locality Data
 
-No active skill contains hard-coded Nghia Lam official names, villages, secrets, tokens, or local machine paths.
+52 imported legacy skills contain hard-coded Nghia Lam locality context. This was preserved intentionally to avoid changing business meaning during import.
 
 The repository does include a province-level scaffold, `legal/provinces/nghe-an.yaml`, because the architecture explicitly requires an Nghe An provincial registry file. It is empty and makes no legal status assertion.
 
 ## Legal Risks
 
-- No legal documents are registered yet.
-- No active skill currently declares legal references.
-- Empty registry files are not evidence that legal risk is absent; they only mean no references are declared yet.
-- Future legal citations must be added to the Legal Registry with verification metadata and one of the allowed statuses.
+- 1112 legal reference occurrences were extracted from imported legacy skills.
+- 934 unique pending Legal Registry document records were created in `legal/national.yaml`.
+- All imported legal records are `pending_verification`; no `effective` status was asserted.
+- No missing-registry references remain after this initial extraction because every extracted raw citation was mapped to a pending registry ID.
+- The extraction is intentionally conservative and requires legal review before any authority, validity, expiry, or supersession conclusion is used operationally.
 
 ## Dependency Risks
 
@@ -87,11 +103,15 @@ Latest report: `reports/legal-audit/2026-08-25.md`
 
 Current result:
 
-- Status: PASS
-- Skills scanned: 1
-- References scanned: 0
-- Findings: 0
-- GitHub issue: NONE
+- Status: FINDINGS
+- Skills scanned: 54
+- References scanned: 1112
+- Pending verification: 1112
+- Missing registry: 0
+- Critical: 0
+- High: 0
+- Medium: 1112
+- GitHub issue: NONE in this local command run; issue creation remains a later GitHub integration task.
 
 ## Schedule
 
@@ -121,3 +141,16 @@ Lock v0.8.0 to:
 - tests for manifest validation, legal status handling, missing registry references, multiple references, dependency failure, and audit report generation.
 
 Defer all domain skill creation and the unresolved 24-vs-27 catalog decision to the next scoped issue or milestone.
+
+## Source Import
+
+Source library: `D:\1.Skill_dieu_hanh_xa`
+
+Imported scope:
+
+- included: `D:\1.Skill_dieu_hanh_xa\skills\*`
+- excluded: `backup/`, `outputs/`, `vanban-goc/`, and `chuan/` because they are backup/output/source-standard areas rather than active skill directories
+
+Import report: `reports/repository-audit/source-library-inventory.md`
+
+Migration backlog: `reports/repository-audit/skill-migration-backlog.md`

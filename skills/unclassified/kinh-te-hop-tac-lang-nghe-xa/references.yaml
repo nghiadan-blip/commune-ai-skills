@@ -1,0 +1,67 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-doanh-nghi-p-2020-15a13e08c5",
+      "raw_citation": "Luật Doanh nghiệp 2020",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-htx-2023-6da1bb07e5",
+      "raw_citation": "Luật HTX 2023",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-htx-9c57ae529d",
+      "raw_citation": "Luật HTX)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-113-2023-nd-cp-405c52a2e1",
+      "raw_citation": "NĐ 113/2023/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-52-2018-89785dac9a",
+      "raw_citation": "NĐ 52/2018",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-52-2018-nd-cp-6f7dd2de81",
+      "raw_citation": "NĐ 52/2018/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-th-ng-t-02-2020-tt-bnnptnt-4d8411f2bd",
+      "raw_citation": "Thông tư 02/2020/TT-BNNPTNT",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

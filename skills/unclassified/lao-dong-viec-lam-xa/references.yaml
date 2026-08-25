@@ -1,0 +1,94 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-bhxh-96a5967423",
+      "raw_citation": "Luật BHXH",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-bhxh-2014-s-a-d-i-2024-ca404e481a",
+      "raw_citation": "Luật BHXH 2014 (sửa đổi 2024)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-li-n-quan-k-t-qu-tdkt-42e4d7f9b2",
+      "raw_citation": "luật liên quan kết quả TĐKT",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-thanh-ni-n-c61a8c2c43",
+      "raw_citation": "Luật Thanh niên",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-thanh-ni-n-2020-0ddcebd96f",
+      "raw_citation": "Luật Thanh niên 2020",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tdkt-330b591022",
+      "raw_citation": "Luật TĐKT",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tdkt-2003-s-a-d-i-ac86bbf3d9",
+      "raw_citation": "Luật TĐKT 2003 (sửa đổi)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-vi-c-l-m-560173da8b",
+      "raw_citation": "Luật Việc làm",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-vi-c-l-m-2013-s-a-d-i-1cbe5e119b",
+      "raw_citation": "Luật Việc làm 2013 (sửa đổi)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-335-2025-48fd4d44cf",
+      "raw_citation": "NĐ 335/2025",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

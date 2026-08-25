@@ -93,6 +93,8 @@ def inventory(root: Path) -> list[dict]:
                 "path": str(path.relative_to(root)).replace("\\", "/"),
                 "version": manifest.get("version"),
                 "status": manifest.get("status", "missing_manifest" if not manifest_path.exists() else "unknown"),
+                "compliance_state": manifest.get("compliance_state", "compliant" if manifest_path.exists() and references_path.exists() else "needs_migration"),
+                "review_state": manifest.get("review_state", "pending_review"),
                 "risk_level": manifest.get("risk_level"),
                 "dependencies": manifest.get("dependencies", []),
                 "last_verified": manifest.get("last_verified"),
@@ -156,6 +158,24 @@ def validate_dependencies(skills: list[dict]) -> list[dict]:
                         "message": f"Dependency not found: {dep}",
                     }
                 )
+    return findings
+
+
+def validate_duplicate_ids(skills: list[dict]) -> list[dict]:
+    findings = []
+    by_id: dict[str, list[str]] = {}
+    for row in skills:
+        by_id.setdefault(row["id"], []).append(row["path"])
+    for skill_id, paths in sorted(by_id.items()):
+        if len(paths) > 1:
+            findings.append(
+                {
+                    "severity": "MEDIUM",
+                    "type": "duplicate_skill_id",
+                    "skill": skill_id,
+                    "message": "Duplicate skill ID appears at: " + ", ".join(paths),
+                }
+            )
     return findings
 
 
@@ -311,6 +331,7 @@ def validate(root: Path) -> int:
             if not (path / "tests" / test_name).exists():
                 findings.append({"severity": "MEDIUM", "type": "missing_test", "skill": path.name, "message": f"tests/{test_name} is missing"})
     findings.extend(validate_dependencies(skills))
+    findings.extend(validate_duplicate_ids(skills))
     legal = legal_findings(root)["findings"]
     findings.extend({"type": "legal", "message": item["action"], **item} for item in legal)
 

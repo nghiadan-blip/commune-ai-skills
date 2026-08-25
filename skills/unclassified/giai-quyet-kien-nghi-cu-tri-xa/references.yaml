@@ -1,0 +1,67 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-ho-t-d-ng-gi-m-s-t-c-a-qh-v-hdnd-87-2015-qh13-d7216781dd",
+      "raw_citation": "Luật Hoạt động giám sát của QH và HĐND 87/2015/QH13**",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ho-t-d-ng-gi-m-s-t-qh-v-hdnd-6a27d1c98a",
+      "raw_citation": "Luật Hoạt động giám sát QH và HĐND",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ho-t-d-ng-gi-m-s-t-qh-v-hdnd-87-2015-f6893b2af7",
+      "raw_citation": "Luật Hoạt động giám sát QH và HĐND 87/2015**",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-t-ch-c-cqdp-72-2025-3bfff8b254",
+      "raw_citation": "Luật Tổ chức CQĐP 72/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-t-ch-c-cqdp-72-2025-qh15-4ba3c0e795",
+      "raw_citation": "Luật Tổ chức CQĐP 72/2025/QH15**",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nq-15-1d2b567780",
+      "raw_citation": "NQ 15",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-210-qd-ubnd-7f7bfc0bda",
+      "raw_citation": "QĐ 210/QĐ-UBND",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

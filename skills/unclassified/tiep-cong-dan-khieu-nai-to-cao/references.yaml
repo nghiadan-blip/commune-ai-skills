@@ -1,0 +1,319 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-cv-4449-ubnd-td-ebc8b3d4f1",
+      "raw_citation": "CV 4449/UBND-TD",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-cv-9270-725fe474f8",
+      "raw_citation": "CV 9270",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-cb-54d34762ec",
+      "raw_citation": "luật CB",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-c-a-c-n-b-9e4b50142f",
+      "raw_citation": "luật của cán bộ",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-khi-u-n-i-8543f8f2d2",
+      "raw_citation": "Luật Khiếu nại",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-khi-u-n-i-02-2011-qh13-954a1469bb",
+      "raw_citation": "Luật Khiếu nại 02/2011/QH13",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-khi-u-n-i-s-02-2011-qh13-753fd0eabc",
+      "raw_citation": "Luật Khiếu nại số 02/2011/QH13",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-khi-u-n-i-s-02-2011-qh13-ng-y-11-11-2011-d45f1a4368",
+      "raw_citation": "Luật Khiếu nại số 02/2011/QH13 ngày 11/11/2011",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-kn-2011-da2f93429a",
+      "raw_citation": "Luật KN 2011)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-kn-88c7173b78",
+      "raw_citation": "Luật KN)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-quan-tr-ng-bec334aa91",
+      "raw_citation": "LUẬT QUAN TRỌNG",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tc-2018-45ba9b14f7",
+      "raw_citation": "Luật TC 2018",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tcd-32b39741b1",
+      "raw_citation": "Luật TCD",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tcd-2013-lu-t-kn-2011-lu-t-tc-2018-90fab0830b",
+      "raw_citation": "Luật TCD 2013 + Luật KN 2011 + Luật TC 2018",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tcd-2013-f6d82226ab",
+      "raw_citation": "Luật TCD 2013)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tcd-3620dd5879",
+      "raw_citation": "Luật TCD)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ti-p-c-ng-d-n-aadb753f43",
+      "raw_citation": "Luật Tiếp công dân",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ti-p-c-ng-d-n-42-2013-qh13-5df57b03bf",
+      "raw_citation": "Luật Tiếp công dân 42/2013/QH13",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-trong-th-c-hi-n-nhi-m-v-45970837e5",
+      "raw_citation": "luật trong thực hiện nhiệm vụ",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tr-n-fb3053611d",
+      "raw_citation": "luật trên",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tr-n-theo-m-h-nh-2-c-p-efdb00f03c",
+      "raw_citation": "luật trên theo mô hình 2 cấp",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-t-c-o-8daf268bfc",
+      "raw_citation": "Luật Tố cáo",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-t-c-o-25-2018-qh14-7f6df0c670",
+      "raw_citation": "Luật Tố cáo 25/2018/QH14",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-t-c-o-s-25-2018-qh14-45d1be4dc1",
+      "raw_citation": "Luật Tố cáo số 25/2018/QH14",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-2024-9b9e4d6d29",
+      "raw_citation": "Luật Đất đai 2024",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-124-2020-nd-cp-b6afa5b670",
+      "raw_citation": "Nghị định số 124/2020/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nq-15-1d2b567780",
+      "raw_citation": "NQ 15",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-124-2020-nd-cp-56f53872cb",
+      "raw_citation": "NĐ 124/2020/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-141-2025-nd-cp-e42b296d92",
+      "raw_citation": "NĐ 141/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-31-2019-nd-cp-45716e0fcb",
+      "raw_citation": "NĐ 31/2019/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-64-2014-nd-cp-e4c039e27e",
+      "raw_citation": "NĐ 64/2014/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-2344-qd-ubnd-d2e8e5b0d6",
+      "raw_citation": "QĐ 2344/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-tt-04-2021-tt-ttcp-3d434455ff",
+      "raw_citation": "TT 04/2021/TT-TTCP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-tt-05-2021-tt-ttcp-5b265b779e",
+      "raw_citation": "TT 05/2021/TT-TTCP",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-tt-06-2025-tt-ttcp-af0f78329b",
+      "raw_citation": "TT 06/2025/TT-TTCP",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

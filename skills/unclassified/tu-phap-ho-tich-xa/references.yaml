@@ -1,0 +1,175 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-b-o-v-m-i-tr-ng-243f19d6dd",
+      "raw_citation": "Luật Bảo vệ môi trường",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-cc-t-ph-p-h-t-ch-6b1ce77b3e",
+      "raw_citation": "luật CC Tư pháp-Hộ tịch",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ch-ng-th-c-bb6e77daa9",
+      "raw_citation": "Luật Chứng thực",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-h-a-gi-i-c-s-5efc2c268b",
+      "raw_citation": "Luật Hòa giải cơ sở",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-h-a-gi-i-c-s-2013-18dd697d5f",
+      "raw_citation": "Luật Hòa giải cơ sở 2013",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-h-n-nh-n-gia-d-nh-ph-ng-ch-ng-t-o-h-n-20977cb7ee",
+      "raw_citation": "Luật Hôn nhân gia đình — phòng chống tảo hôn",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-h-t-ch-2014-bacd9c9572",
+      "raw_citation": "Luật Hộ tịch 2014",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-li-n-quan-961933c35f",
+      "raw_citation": "luật liên quan",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-l-m-nghi-p-b-o-v-r-ng-6ee244ea9c",
+      "raw_citation": "Luật Lâm nghiệp — bảo vệ rừng",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-n-m-2026-a4c92b7f01",
+      "raw_citation": "luật năm 2026\"",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ph-ng-ch-ng-ma-t-y-730bf753de",
+      "raw_citation": "Luật Phòng chống ma túy",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tr-ng-t-m-c-n-ph-bi-n-theo-h-ng-d-n-s-t-ph-p-a00d7cf067",
+      "raw_citation": "luật trọng tâm cần phổ biến (theo hướng dẫn Sở Tư pháp)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-x-l-vphc-2012-s-a-d-i-41b9286aae",
+      "raw_citation": "Luật Xử lý VPHC 2012 (sửa đổi)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-2024-9b9e4d6d29",
+      "raw_citation": "Luật Đất đai 2024",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-123-2015-nd-cp-4e8d45cfbd",
+      "raw_citation": "NĐ 123/2015/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-15-2014-nd-cp-6873196d39",
+      "raw_citation": "NĐ 15/2014/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-22-2023-78472e0adc",
+      "raw_citation": "NĐ 22/2023",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-23-2015-655346547b",
+      "raw_citation": "NĐ 23/2015",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-23-2015-nd-cp-ce75a1bff7",
+      "raw_citation": "NĐ 23/2015/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

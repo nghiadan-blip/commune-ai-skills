@@ -1,0 +1,78 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-cv-9270-ubnd-td-12f9e9708b",
+      "raw_citation": "CV 9270/UBND-TD",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md",
+        "references/mau-van-ban-gui-tinh.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nq-1678-nq-ubtvqh-c1885be535",
+      "raw_citation": "NQ 1678/NQ-UBTVQH",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-173-2025-f010ce745d",
+      "raw_citation": "NĐ 173/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-30-2020-88acd0108a",
+      "raw_citation": "NĐ 30/2020",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-van-ban-gui-tinh.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-quy-t-d-nh-s-676-qd-ubnd-be40f5c6c4",
+      "raw_citation": "Quyết định số 676/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-van-ban-gui-tinh.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-676-874f37e33d",
+      "raw_citation": "QĐ 676",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md",
+        "references/mau-van-ban-gui-tinh.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-86-5ea6f53abc",
+      "raw_citation": "QĐ 86",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-tt-02-2025-tt-ttcp-69da146d40",
+      "raw_citation": "TT 02/2025/TT-TTCP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

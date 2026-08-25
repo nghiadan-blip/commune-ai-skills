@@ -1,0 +1,248 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-c-8146a14811",
+      "raw_citation": "luật cũ",
+      "occurrences": 1,
+      "source_files": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-khi-u-n-i-8543f8f2d2",
+      "raw_citation": "Luật Khiếu nại",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-qh-di-u-11-nd-145-276c9a9390",
+      "raw_citation": "Luật QH + Điều 11 NĐ 145",
+      "occurrences": 1,
+      "source_files": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-qh-di-m-b-k1-di-u-5-nd-145-4ce7e85f3b",
+      "raw_citation": "Luật QH + Điểm b K1 Điều 5 NĐ 145",
+      "occurrences": 1,
+      "source_files": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-qh-di-m-b-k1-di-u-6-nd-145-027a821092",
+      "raw_citation": "Luật QH + Điểm b K1 Điều 6 NĐ 145",
+      "occurrences": 1,
+      "source_files": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-qh-dt-nt-97dff95db0",
+      "raw_citation": "Luật QH ĐT&NT",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-qh-dt-nt-m-i-b1e38e6040",
+      "raw_citation": "Luật QH ĐT&NT mới",
+      "occurrences": 1,
+      "source_files": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-qh-d-th-v-n-ng-th-n-71a758112a",
+      "raw_citation": "Luật QH Đô thị và Nông thôn**",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-quy-ho-ch-dt-nt-47-2024-qh15-3bda877d8f",
+      "raw_citation": "Luật Quy hoạch ĐT&NT 47/2024/QH15",
+      "occurrences": 1,
+      "source_files": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-quy-ho-ch-d-th-v-n-ng-th-n-c91d5fae28",
+      "raw_citation": "Luật Quy hoạch Đô thị và Nông thôn**",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-x-y-d-ng-1ec98380d4",
+      "raw_citation": "luật về xây dựng",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-x-y-d-ng-s-135-2025-qh15-229633d39f",
+      "raw_citation": "Luật Xây dựng số 135/2025/QH15",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nq-66-8760fbbd41",
+      "raw_citation": "NQ 66",
+      "occurrences": 2,
+      "source_files": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-140-2025-37adf7e46f",
+      "raw_citation": "NĐ 140/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-140-2025-nd-cp-62d14ee1ef",
+      "raw_citation": "NĐ 140/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-144-2025-e005bc24e6",
+      "raw_citation": "NĐ 144/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-144-2025-nd-cp-cb1c05418c",
+      "raw_citation": "NĐ 144/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-145-4679a85927",
+      "raw_citation": "NĐ 145",
+      "occurrences": 4,
+      "source_files": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-145-2025-bdb11a47df",
+      "raw_citation": "NĐ 145/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-145-2025-nd-cp-a2eeac60b1",
+      "raw_citation": "NĐ 145/2025/NĐ-CP",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md",
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-178-2025-nd-cp-78835b40d5",
+      "raw_citation": "NĐ 178/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-quy-t-d-nh-5-b9b6103a78",
+      "raw_citation": "Quyết định 5",
+      "occurrences": 1,
+      "source_files": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-30-2026-qd-ubnd-e393ce8d1e",
+      "raw_citation": "QĐ 30/2026/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-31-2026-qd-ubnd-e78d795d23",
+      "raw_citation": "QĐ 31/2026/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-676-qd-ubnd-657d295c3b",
+      "raw_citation": "QĐ 676/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-th-ng-t-10-2026-tt-bxd-ab6f354677",
+      "raw_citation": "Thông tư 10/2026/TT-BXD",
+      "occurrences": 4,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-tt-16-2025-tt-bxd-fd4a74032b",
+      "raw_citation": "TT 16/2025/TT-BXD",
+      "occurrences": 1,
+      "source_files": [
+        "references/quy-hoach-do-thi-nong-thon-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

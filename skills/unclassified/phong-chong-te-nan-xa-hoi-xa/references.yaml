@@ -1,0 +1,76 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-atvsld-2015-9ffbd68584",
+      "raw_citation": "Luật ATVSLĐ 2015",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-pcblgd-157876ef9f",
+      "raw_citation": "Luật PCBLGĐ",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-pctnn-3b61482c0d",
+      "raw_citation": "Luật PCTNN",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ph-ng-ch-ng-ma-t-y-730bf753de",
+      "raw_citation": "Luật Phòng chống ma túy",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ph-ng-ch-ng-ma-t-y-2021-27ba0b3545",
+      "raw_citation": "Luật Phòng chống ma túy 2021",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ph-ng-ch-ng-mua-b-n-ng-i-2012-bc4f8299de",
+      "raw_citation": "Luật Phòng chống mua bán người 2012",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-116-2021-713f7fe5cd",
+      "raw_citation": "NĐ 116/2021",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-116-2021-nd-cp-b3171a4e3e",
+      "raw_citation": "NĐ 116/2021/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

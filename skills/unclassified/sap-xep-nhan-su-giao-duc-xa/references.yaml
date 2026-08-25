@@ -1,0 +1,292 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-cv-10297-4d81613f05",
+      "raw_citation": "CV 10297",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-cv-10297-ubnd-th-a0285f56f0",
+      "raw_citation": "CV 10297/UBND-TH",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-cv-2840-sgddt-tccb-4fa9b8f0e6",
+      "raw_citation": "CV 2840/SGDĐT-TCCB",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-cv-2986-1bc5fbbbd0",
+      "raw_citation": "CV 2986",
+      "occurrences": 4,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-cv-2986-sgddt-tccb-9c254f5c17",
+      "raw_citation": "CV 2986/SGDĐT-TCCB",
+      "occurrences": 4,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-cv-5555-bgddt-gdpt-160c627398",
+      "raw_citation": "CV 5555/BGDĐT-GDPT",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-cv-6806-snv-cchc-vtlt-a263709ba7",
+      "raw_citation": "CV 6806/SNV-CCHC&VTLT",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-c-ng-v-n-s-10279-ubnd-th-dec646d4c3",
+      "raw_citation": "Công văn số 10279/UBND-TH",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-c-ng-v-n-s-10297-ubnd-th-f0c767e02b",
+      "raw_citation": "Công văn số 10297/UBND-TH",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-chuy-n-ng-nh-b0b626c494",
+      "raw_citation": "luật chuyên ngành",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-nh-gi-o-8f34e111a5",
+      "raw_citation": "Luật Nhà giáo",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-nh-gi-o-d92ba09009",
+      "raw_citation": "Luật Nhà giáo**",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-c-a-ng-nh-gi-o-d-c-8f7c273f87",
+      "raw_citation": "luật và của ngành giáo dục",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-quy-t-37-15a8872cd8",
+      "raw_citation": "Nghị quyết 37",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-299-2026-nd-cp-19c1bd83d6",
+      "raw_citation": "Nghị định 299/2026/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-259-nd-cp-78701548e7",
+      "raw_citation": "Nghị định số 259/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nq-37-25afcf533f",
+      "raw_citation": "NQ 37",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nq-37-2026-nq-cp-0d2eda72b8",
+      "raw_citation": "NQ 37/2026/NQ-CP",
+      "occurrences": 10,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-154-2025-52fe6b0127",
+      "raw_citation": "NĐ 154/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-154-2025-nd-cp-3e95bd8ea6",
+      "raw_citation": "NĐ 154/2025/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-259-2026-5cc0df397b",
+      "raw_citation": "NĐ 259/2026",
+      "occurrences": 4,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-259-2026-nd-cp-b1de5d4653",
+      "raw_citation": "NĐ 259/2026/NĐ-CP",
+      "occurrences": 6,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-299-c7ce4a5904",
+      "raw_citation": "NĐ 299",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-299-2026-06c28c326f",
+      "raw_citation": "NĐ 299/2026",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-299-2026-nd-cp-12c2aa36e6",
+      "raw_citation": "NĐ 299/2026/NĐ-CP",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-335-2025-48fd4d44cf",
+      "raw_citation": "NĐ 335/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-93-2026-8552b4eff2",
+      "raw_citation": "NĐ 93/2026",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-93-2026-nd-cp-99d6fd52e9",
+      "raw_citation": "NĐ 93/2026/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-tt-12-2026-tt-bgddt-27902bb673",
+      "raw_citation": "TT 12/2026/TT-BGDĐT",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-tt-15-2026-tt-bgddt-9f5c2e6563",
+      "raw_citation": "TT 15/2026/TT-BGDĐT",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-tt-51-2026-tt-bgddt-f2badfbf97",
+      "raw_citation": "TT 51/2026/TT-BGDĐT",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-tt-52-2020-tt-bgddt-36ecda1c79",
+      "raw_citation": "TT 52/2020/TT-BGDĐT",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

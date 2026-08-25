@@ -1,0 +1,67 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-b-x-l-h-nh-s-0d77e47a23",
+      "raw_citation": "luật bị xử lý hình sự",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-di-s-n-v-n-h-a-2001-s-a-d-i-ffe4757548",
+      "raw_citation": "Luật Di sản văn hóa 2001 (sửa đổi)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-du-l-ch-2017-1ef5ac8d38",
+      "raw_citation": "Luật Du lịch 2017",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-kh-ng-12e580e6c5",
+      "raw_citation": "luật không",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-th-d-c-th-thao-2018-3774ee5f4a",
+      "raw_citation": "Luật Thể dục thể thao 2018",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-110-2018-nd-cp-f8caa19cba",
+      "raw_citation": "NĐ 110/2018/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-61-2023-nd-cp-5f8aead9cf",
+      "raw_citation": "NĐ 61/2023/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-nh-n-c-l-nh-d-o-c-a-d-ng-391eb071aa",
+      "raw_citation": "luật Nhà nước + lãnh đạo của Đảng",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-dt-22-2023-c7297e0f85",
+      "raw_citation": "Luật ĐT 22/2023",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-dt-22-2023-nd-24-2024-07d9e3244c",
+      "raw_citation": "Luật ĐT 22/2023 + NĐ 24/2024",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-dtc-b0646b3b0b",
+      "raw_citation": "Luật ĐTC",
+      "occurrences": 6,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-dtc-lu-t-90-2025-6def59fbd3",
+      "raw_citation": "Luật ĐTC (Luật 90/2025)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-dtc-lu-t-90-2025-2cd48a8708",
+      "raw_citation": "Luật ĐTC + Luật 90/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-dtc-2024-c56afec279",
+      "raw_citation": "Luật ĐTC 2024",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-dtc-2024-4751f7f16a",
+      "raw_citation": "Luật ĐTC 2024)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-dtc-f34a9b1d26",
+      "raw_citation": "Luật ĐTC)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-u-th-u-22-2023-26a4c8a5e4",
+      "raw_citation": "Luật Đấu thầu 22/2023",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-u-t-c-ng-2024-s-a-d-i-b-i-lu-t-90-2025-qh15-cd2f72816f",
+      "raw_citation": "Luật Đầu tư công 2024 (sửa đổi bởi Luật 90/2025/QH15)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nq-15-2025-nq-hdnd-24dbbbc141",
+      "raw_citation": "NQ 15/2025/NQ-HĐND",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nq-28-2025-nq-hdnd-89ed9d30fa",
+      "raw_citation": "NQ 28/2025/NQ-HĐND",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-127-2025-ff317ccd68",
+      "raw_citation": "NĐ 127/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-127-2025-nd-cp-4a75539743",
+      "raw_citation": "NĐ 127/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-24-2024-7e5d0a2221",
+      "raw_citation": "NĐ 24/2024",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-275-2025-ce39344556",
+      "raw_citation": "NĐ 275/2025",
+      "occurrences": 4,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-275-2025-nd-cp-72459eee69",
+      "raw_citation": "NĐ 275/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-85-f1024254e1",
+      "raw_citation": "NĐ 85",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-85-2025-ba29b521de",
+      "raw_citation": "NĐ 85/2025",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-85-2025-nd-cp-9129516e32",
+      "raw_citation": "NĐ 85/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-tt-133-2025-tt-btc-a8e7e89c7e",
+      "raw_citation": "TT 133/2025/TT-BTC",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-ng-i-cao-tu-i-bc938556e8",
+      "raw_citation": "Luật Người cao tuổi",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ng-i-cao-tu-i-2009-s-a-d-i-2d43e8a793",
+      "raw_citation": "Luật Người cao tuổi 2009** (sửa đổi)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ng-i-khuy-t-t-t-047f7db597",
+      "raw_citation": "Luật Người khuyết tật",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ng-i-khuy-t-t-t-2010-s-a-d-i-bb5ecfc4bd",
+      "raw_citation": "Luật Người khuyết tật 2010** (sửa đổi)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-t-ch-c-cqdp-s-72-2025-qh15-49307cf421",
+      "raw_citation": "Luật Tổ chức CQĐP số 72/2025/QH15",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-76-2024-nd-cp-658764170d",
+      "raw_citation": "Nghị định số 76/2024/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-147-2025-427aafc889",
+      "raw_citation": "NĐ 147/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-147-2025-nd-cp-bc564a375a",
+      "raw_citation": "NĐ 147/2025/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-76-a96e366373",
+      "raw_citation": "NĐ 76",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-76-2024-874db00f25",
+      "raw_citation": "NĐ 76/2024",
+      "occurrences": 4,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-76-2024-nd-cp-23777f4baf",
+      "raw_citation": "NĐ 76/2024/NĐ-CP",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-khuy-n-n-ng-99e8c25880",
+      "raw_citation": "Luật Khuyến nông",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-th-y-312e154245",
+      "raw_citation": "Luật Thú y",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-136-2025-9077ddc332",
+      "raw_citation": "NĐ 136/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-335-2025-48fd4d44cf",
+      "raw_citation": "NĐ 335/2025",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-60-2021-9723239bd3",
+      "raw_citation": "NĐ 60/2021",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-60-2021-nd-cp-6b0c55a619",
+      "raw_citation": "NĐ 60/2021/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

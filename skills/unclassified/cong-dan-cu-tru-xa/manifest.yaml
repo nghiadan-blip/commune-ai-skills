@@ -1,0 +1,16 @@
+{
+  "id": "cong-dan-cu-tru-xa",
+  "name": "cong-dan-cu-tru-xa",
+  "version": "0.0.0",
+  "status": "legacy_imported",
+  "scope": {
+    "level": "commune",
+    "domain": "unknown"
+  },
+  "risk_level": "high",
+  "dependencies": [],
+  "last_verified": "2026-08-25",
+  "compliance_state": "legacy_needs_migration",
+  "review_state": "pending_review",
+  "source_path": "D:\\1.Skill_dieu_hanh_xa\\skills\\cong-dan-cu-tru-xa"
+}

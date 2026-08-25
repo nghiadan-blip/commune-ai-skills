@@ -1,0 +1,232 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-c-n-b-c-ng-ch-c-2008-130c63e055",
+      "raw_citation": "Luật Cán bộ công chức 2008",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-c-th-d-d-c-thay-th-b-i-v-n-b-n-kh-c-nhau-05b8dfbb87",
+      "raw_citation": "luật có thể đã được thay thế bởi văn bản khác nhau",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-giao-th-ng-d-ng-b-8224f1e0c2",
+      "raw_citation": "Luật Giao thông đường bộ",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-hi-n-h-nh-nh-ng-ch-a-r-ai-l-ng-i-c-th-m-quy-n-s-a-ng-i-ph-tr-ch-chuy-n-ng-nh-hay-ch-e98d29fee3",
+      "raw_citation": "luật hiện hành nhưng chưa rõ ai là người có thẩm quyền sửa (người phụ trách chuyên ngành hay Chủ",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-m-i-a6547504ca",
+      "raw_citation": "luật mới",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-m-i-v-o-skill-dang-c-69dbab1801",
+      "raw_citation": "luật mới vào skill đang có",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-m-i-43207c4e4f",
+      "raw_citation": "luật mới)",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-nsnn-2015-fc3a370084",
+      "raw_citation": "Luật NSNN 2015",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-x-y-d-ng-2014-9520dd152a",
+      "raw_citation": "Luật Xây dựng 2014",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-c-d-n-g-p-chung-c-n-t-ch-r-t-ng-lu-t-khi-x-l-th-t-25adfbd211",
+      "raw_citation": "luật được dàn ý gộp chung — cần tách rà từng luật khi xử lý thật",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-06-2021-b28c54e1b3",
+      "raw_citation": "NĐ 06/2021",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-10-2021-12209bc070",
+      "raw_citation": "NĐ 10/2021",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-111-2024-5237f64af0",
+      "raw_citation": "NĐ 111/2024",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-120-2020-2310b4b1c6",
+      "raw_citation": "NĐ 120/2020",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-140-2025-37adf7e46f",
+      "raw_citation": "NĐ 140/2025",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-150-2025-80ddeef0e3",
+      "raw_citation": "NĐ 150/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-175-2024-925e7fcdea",
+      "raw_citation": "NĐ 175/2024",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-24-2024-7e5d0a2221",
+      "raw_citation": "NĐ 24/2024",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-283-2025-21309d832e",
+      "raw_citation": "NĐ 283/2025",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-30-2020-nd-cp-2806371c7d",
+      "raw_citation": "NĐ 30/2020/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-37-2015-71c818721e",
+      "raw_citation": "NĐ 37/2015",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-50-2021-bb35a638e9",
+      "raw_citation": "NĐ 50/2021",
+      "occurrences": 1,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-30-2026-69893864b3",
+      "raw_citation": "QĐ 30/2026",
+      "occurrences": 2,
+      "source_files": [
+        "SO-DANG-KY-SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-676-874f37e33d",
+      "raw_citation": "QĐ 676",
+      "occurrences": 9,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md",
+        "SKILL.md",
+        "SO-DANG-KY-SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-676-qd-ubnd-657d295c3b",
+      "raw_citation": "QĐ 676/QĐ-UBND",
+      "occurrences": 2,
+      "source_files": [
+        "DANH-SACH-CAN-CU-HET-HIEU-LUC.md",
+        "SO-DANG-KY-SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-bmnn-2018-12038b75c8",
+      "raw_citation": "Luật BMNN 2018",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-cb-c-h-nh-vi-tham-nh-ng-c46258296d",
+      "raw_citation": "luật CB có hành vi tham nhũng",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-pctn-2018-0139d0f6ee",
+      "raw_citation": "Luật PCTN 2018",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-pctn-2018-4a1237e117",
+      "raw_citation": "Luật PCTN 2018)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-th-c-h-nh-ti-t-ki-m-897eb6489b",
+      "raw_citation": "Luật Thực hành tiết kiệm",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-t-c-o-8daf268bfc",
+      "raw_citation": "Luật Tố cáo",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-t-c-nh-c-o-d-n-bu-c-th-i-vi-c-t-y-m-c-d-c3fb7ee4c5",
+      "raw_citation": "luật từ cảnh cáo đến buộc thôi việc (tùy mức độ)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-130-2020-46fef118c8",
+      "raw_citation": "NĐ 130/2020",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-130-2020-nd-cp-10fe6cf7ff",
+      "raw_citation": "NĐ 130/2020/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-26-2020-nd-cp-6ecb389265",
+      "raw_citation": "NĐ 26/2020/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-59-2019-229018c071",
+      "raw_citation": "NĐ 59/2019",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-59-2019-nd-cp-c90a1bc702",
+      "raw_citation": "NĐ 59/2019/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

@@ -1,0 +1,745 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-ban-h-nh-v-n-b-n-quy-ph-m-ph-p-lu-t-kh-ng-c-n-thi-t-74334d1145",
+      "raw_citation": "Luật Ban hành văn bản quy phạm pháp luật không cần thiết",
+      "occurrences": 2,
+      "source_files": [
+        "modules/04_RECOVERY_WORKFLOW.md",
+        "modules/07_FINANCIAL_OBLIGATION.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-b-o-v-m-i-tr-ng-9755df5d44",
+      "raw_citation": "luật bảo vệ môi trường",
+      "occurrences": 3,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md",
+        "modules/10_ENFORCEMENT.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-b-o-v-m-i-tr-ng-n-m-2020-v-v-n-b-n-s-a-d-i-bd780e08c1",
+      "raw_citation": "Luật Bảo vệ môi trường năm 2020 và văn bản sửa đổi",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-b-t-bu-c-84d20dd99a",
+      "raw_citation": "luật bắt buộc",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-cho-ph-p-51a459a562",
+      "raw_citation": "luật cho phép",
+      "occurrences": 1,
+      "source_files": [
+        "modules/05_MINE_DATABASE.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-cho-ph-p-kh-ng-c-n-gi-y-ph-p-ae23d891ea",
+      "raw_citation": "luật cho phép không cần giấy phép",
+      "occurrences": 1,
+      "source_files": [
+        "modules/10_ENFORCEMENT.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-c-n-hi-u-l-c-t-i-th-i-di-m-x-l-b9a27a79ed",
+      "raw_citation": "luật còn hiệu lực tại thời điểm xử lý",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-c-li-n-quan-b64f8ab332",
+      "raw_citation": "luật có liên quan",
+      "occurrences": 1,
+      "source_files": [
+        "modules/04_RECOVERY_WORKFLOW.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-c-li-n-quan-b-t-bu-c-ki-m-tra-5baef05fbc",
+      "raw_citation": "luật có liên quan bắt buộc kiểm tra",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-c-n-ki-m-tra-67465a8c82",
+      "raw_citation": "luật cần kiểm tra",
+      "occurrences": 1,
+      "source_files": [
+        "modules/12_AI_WORKFLOW.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-c-n-tra-c-u-238d65ad4a",
+      "raw_citation": "luật cần tra cứu",
+      "occurrences": 1,
+      "source_files": [
+        "modules/10_ENFORCEMENT.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-giao-th-ng-9f2804855f",
+      "raw_citation": "luật giao thông",
+      "occurrences": 1,
+      "source_files": [
+        "modules/10_ENFORCEMENT.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-giao-th-ng-v-b-o-v-k-t-c-u-h-t-ng-be8d58739b",
+      "raw_citation": "luật giao thông và bảo vệ kết cấu hạ tầng",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-giao-th-ng-d-ng-b-382422fce6",
+      "raw_citation": "luật giao thông đường bộ",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-hi-n-h-nh-65891b82bc",
+      "raw_citation": "luật hiện hành",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md",
+        "modules/14_AI_PROMPTS.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-hi-n-h-nh-v-c-c-module-chuy-n-m-n-c-a-project-7a04fd8422",
+      "raw_citation": "luật hiện hành và các module chuyên môn của Project",
+      "occurrences": 1,
+      "source_files": [
+        "modules/14_AI_PROMPTS.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-hi-n-h-nh-d-c-u-ti-n-c60785a226",
+      "raw_citation": "luật hiện hành được ưu tiên",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ho-c-b-di-u-ki-n-c-a-lu-t-0dfbbeedbe",
+      "raw_citation": "luật hoặc bỏ điều kiện của luật",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ho-c-quy-tr-nh-quy-d-nh-6f4e3cd66c",
+      "raw_citation": "luật hoặc quy trình quy định",
+      "occurrences": 1,
+      "source_files": [
+        "modules/05_MINE_DATABASE.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-kho-ng-s-n-4f1fdca8d2",
+      "raw_citation": "Luật khoáng sản",
+      "occurrences": 2,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-kho-ng-s-n-2010-5d239afd06",
+      "raw_citation": "Luật Khoáng sản 2010",
+      "occurrences": 1,
+      "source_files": [
+        "modules/16_LOCAL_CONTEXT.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-kho-ng-s-n-2010-m-kh-ng-c-p-nh-t-quy-d-nh-m-i-8dd258dc23",
+      "raw_citation": "Luật Khoáng sản 2010 mà không cập nhật quy định mới",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-kho-ng-s-n-n-m-2010-l-m-c-n-c-ch-nh-cho-h-s-m-i-ph-t-sinh-sau-ng-y-lu-t-d-a-ch-t-v-kho-9a8e21be51",
+      "raw_citation": "Luật Khoáng sản năm 2010” làm căn cứ chính cho hồ sơ mới phát sinh sau ngày Luật Địa chất và kho",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-kho-ng-s-n-v-lu-t-chuy-n-ng-nh-3e846b669c",
+      "raw_citation": "Luật khoáng sản và luật chuyên ngành",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-kh-c-c-li-n-quan-960c62d911",
+      "raw_citation": "luật khác có liên quan",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-kh-ng-12e580e6c5",
+      "raw_citation": "luật không",
+      "occurrences": 1,
+      "source_files": [
+        "modules/14_AI_PROMPTS.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-kh-ng-giao-b4b6ea0b94",
+      "raw_citation": "luật không giao",
+      "occurrences": 2,
+      "source_files": [
+        "modules/03_MINERAL_MANAGEMENT.md",
+        "modules/09_INSPECTION.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-kh-ng-quy-d-nh-e9600ec223",
+      "raw_citation": "luật không quy định",
+      "occurrences": 2,
+      "source_files": [
+        "modules/04_RECOVERY_WORKFLOW.md",
+        "modules/11_RISK_ENGINE.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-kh-ng-quy-d-nh-th-t-c-gia-h-n-gi-y-x-c-nh-n-theo-c-ch-d-ngh-84151f2ffe",
+      "raw_citation": "luật không quy định thủ tục gia hạn giấy xác nhận theo cách đề nghị",
+      "occurrences": 1,
+      "source_files": [
+        "modules/04_RECOVERY_WORKFLOW.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-li-n-ng-nh-e288afe31c",
+      "raw_citation": "luật liên ngành",
+      "occurrences": 1,
+      "source_files": [
+        "modules/12_AI_WORKFLOW.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-m-t-v-vi-c-kho-ng-s-n-kh-ng-ch-p-d-ng-ph-p-lu-t-kho-ng-s-n-b9223d979b",
+      "raw_citation": "luật Một vụ việc khoáng sản không chỉ áp dụng pháp luật khoáng sản",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-m-i-h-n-db7158e5f6",
+      "raw_citation": "luật mới hơn",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-m-i-h-n-v-b-o-c-o-xin-h-ng-d-n-l-i-n-u-c-n-82b82e6557",
+      "raw_citation": "luật mới hơn và báo cáo xin hướng dẫn lại nếu cần",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-m-i-nh-t-c340ac7103",
+      "raw_citation": "luật mới nhất",
+      "occurrences": 1,
+      "source_files": [
+        "modules/15_DOCUMENT_TEMPLATE.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ph-ng-c9dab83016",
+      "raw_citation": "luật phòng",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-quy-d-nh-0f277285da",
+      "raw_citation": "luật quy định",
+      "occurrences": 4,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md",
+        "modules/04_RECOVERY_WORKFLOW.md",
+        "modules/07_FINANCIAL_OBLIGATION.md",
+        "modules/13_CHECKLIST.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-s-147-2025-qh15-31741973d9",
+      "raw_citation": "Luật số 147/2025/QH15",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-s-147-2025-qh15-ng-y-11-th-ng-12-n-m-2025-581a21c1dc",
+      "raw_citation": "Luật số 147/2025/QH15 ngày 11 tháng 12 năm 2025",
+      "occurrences": 2,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-s-147-2025-qh15-ng-y-11-12-2025-45ed43b930",
+      "raw_citation": "Luật số 147/2025/QH15 ngày 11/12/2025",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-thu-f64682628d",
+      "raw_citation": "luật thuế",
+      "occurrences": 2,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md",
+        "modules/10_ENFORCEMENT.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tr-c-khi-d-xu-t-x-l-ph-i-tra-c-u-ab1c411786",
+      "raw_citation": "luật Trước khi đề xuất xử lý phải tra cứu",
+      "occurrences": 1,
+      "source_files": [
+        "modules/10_ENFORCEMENT.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tr-c-d-y-683ea23762",
+      "raw_citation": "luật trước đây",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-t-ch-c-ch-nh-quy-n-d-a-ph-ng-hi-n-h-nh-32dc3a5066",
+      "raw_citation": "Luật Tổ chức chính quyền địa phương hiện hành",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-kho-ng-s-n-3843e0a502",
+      "raw_citation": "luật về khoáng sản",
+      "occurrences": 2,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md",
+        "modules/15_DOCUMENT_TEMPLATE.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-thu-66baa0b60d",
+      "raw_citation": "luật về thuế",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-ti-p-c-ng-d-n-aa196e9314",
+      "raw_citation": "luật về tiếp công dân",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-d-t-dai-fa4283d3bf",
+      "raw_citation": "luật về đất đai",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-d-a-ch-t-7f26ebb6bc",
+      "raw_citation": "luật về địa chất",
+      "occurrences": 1,
+      "source_files": [
+        "modules/10_ENFORCEMENT.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-i-v-n-b-n-ch-d-o-ab1ebc0373",
+      "raw_citation": "luật với văn bản chỉ đạo",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-x-y-d-ng-6941cf6b9d",
+      "raw_citation": "luật xây dựng",
+      "occurrences": 2,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-x-y-d-ng-v-v-n-b-n-s-a-d-i-3c4f8d8165",
+      "raw_citation": "Luật Xây dựng và văn bản sửa đổi",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-x-l-vi-ph-m-h-nh-ch-nh-0fcd01f6df",
+      "raw_citation": "luật xử lý vi phạm hành chính",
+      "occurrences": 2,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-x-l-vi-ph-m-h-nh-ch-nh-v-v-n-b-n-s-a-d-i-a21aff9e82",
+      "raw_citation": "Luật Xử lý vi phạm hành chính và văn bản sửa đổi",
+      "occurrences": 1,
+      "source_files": [
+        "modules/10_ENFORCEMENT.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-x-ph-t-hi-n-h-nh-4f3e9a588f",
+      "raw_citation": "luật xử phạt hiện hành",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-y-u-c-u-quy-t-to-n-46f1f33d2c",
+      "raw_citation": "luật yêu cầu quyết toán",
+      "occurrences": 1,
+      "source_files": [
+        "modules/07_FINANCIAL_OBLIGATION.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-1c57c97f99",
+      "raw_citation": "luật đất đai",
+      "occurrences": 5,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md",
+        "modules/04_RECOVERY_WORKFLOW.md",
+        "modules/10_ENFORCEMENT.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-n-m-2024-v-v-n-b-n-s-a-d-i-f63ba12b46",
+      "raw_citation": "Luật Đất đai năm 2024 và văn bản sửa đổi",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-a-ch-t-v-kho-ng-s-n-a01d7eb4f8",
+      "raw_citation": "Luật Địa chất và khoáng sản",
+      "occurrences": 4,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md",
+        "modules/07_FINANCIAL_OBLIGATION.md",
+        "modules/10_ENFORCEMENT.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-a-ch-t-v-kho-ng-s-n-ng-y-29-th-ng-11-n-m-2024-95a3ca1f18",
+      "raw_citation": "Luật Địa chất và khoáng sản ngày 29 tháng 11 năm 2024",
+      "occurrences": 2,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-a-ch-t-v-kho-ng-s-n-n-m-2024-dbbfec2d3a",
+      "raw_citation": "Luật Địa chất và khoáng sản năm 2024",
+      "occurrences": 1,
+      "source_files": [
+        "modules/04_RECOVERY_WORKFLOW.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-a-ch-t-v-kho-ng-s-n-s-54-2024-qh15-ng-y-29-11-2024-22db39ef63",
+      "raw_citation": "Luật Địa chất và khoáng sản số 54/2024/QH15 ngày 29/11/2024",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-quy-t-s-10-7fa5ba9670",
+      "raw_citation": "Nghị quyết số 10",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-193-2025-72fcdb92fc",
+      "raw_citation": "Nghị định 193/2025",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-21-2026-a8f11b1762",
+      "raw_citation": "Nghị định 21/2026",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-136-2025-nd-cp-716d8f86f7",
+      "raw_citation": "Nghị định số 136/2025/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-193-2025-nd-cp-d035932921",
+      "raw_citation": "Nghị định số 193/2025/NĐ-CP",
+      "occurrences": 6,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md",
+        "modules/04_RECOVERY_WORKFLOW.md",
+        "modules/07_FINANCIAL_OBLIGATION.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-21-2026-nd-cp-bf0b9cd3b4",
+      "raw_citation": "Nghị định số 21/2026/NĐ-CP",
+      "occurrences": 6,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md",
+        "modules/04_RECOVERY_WORKFLOW.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-193-2025-ef400c1a38",
+      "raw_citation": "NĐ 193/2025",
+      "occurrences": 5,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-21-2026-abfb24dfd7",
+      "raw_citation": "NĐ 21/2026",
+      "occurrences": 2,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-36-2020-nd-cp-fa1f6d488c",
+      "raw_citation": "NĐ 36/2020/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "modules/16_LOCAL_CONTEXT.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-quy-t-d-nh-1685-qd-ubnd-04e6ca29a1",
+      "raw_citation": "Quyết định 1685/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-quy-t-d-nh-s-1685-qd-ubnd-a41b2ae9a8",
+      "raw_citation": "Quyết định số 1685/QĐ-UBND",
+      "occurrences": 4,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-quy-t-d-nh-s-2838-qd-ubnd-365db2ef11",
+      "raw_citation": "Quyết định số 2838/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-quy-t-d-nh-s-3049-qd-ubnd-f9cf82d7be",
+      "raw_citation": "Quyết định số 3049/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-th-ng-t-s-04-2026-tt-bnnmt-588ffa7830",
+      "raw_citation": "Thông tư số 04/2026/TT-BNNMT",
+      "occurrences": 6,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md",
+        "modules/04_RECOVERY_WORKFLOW.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-th-ng-t-s-36-2025-tt-bnnmt-27a10a686f",
+      "raw_citation": "Thông tư số 36/2025/TT-BNNMT",
+      "occurrences": 6,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md",
+        "modules/04_RECOVERY_WORKFLOW.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-th-ng-t-s-37-2025-tt-bnnmt-3d9cbaad61",
+      "raw_citation": "Thông tư số 37/2025/TT-BNNMT",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-th-ng-t-s-38-2025-tt-bnnmt-8955f607b4",
+      "raw_citation": "Thông tư số 38/2025/TT-BNNMT",
+      "occurrences": 3,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md",
+        "modules/04_RECOVERY_WORKFLOW.md",
+        "modules/07_FINANCIAL_OBLIGATION.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-th-ng-t-s-39-2025-tt-bnnmt-b364571423",
+      "raw_citation": "Thông tư số 39/2025/TT-BNNMT",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-th-ng-t-s-40-2025-tt-bnnmt-4f1b690127",
+      "raw_citation": "Thông tư số 40/2025/TT-BNNMT",
+      "occurrences": 1,
+      "source_files": [
+        "modules/02_LEGAL_FRAMEWORK.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

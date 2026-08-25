@@ -1,0 +1,94 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-gi-o-d-c-2019-b25b1eac6e",
+      "raw_citation": "Luật Giáo dục 2019",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-gi-o-d-c-2019-2bbfa2c9d0",
+      "raw_citation": "Luật Giáo dục 2019**",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-gi-o-vi-n-967f4e6e19",
+      "raw_citation": "luật giáo viên",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-142-6474165b74",
+      "raw_citation": "NĐ 142",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-142-2025-436026f884",
+      "raw_citation": "NĐ 142/2025",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-142-2025-nd-cp-d847eff822",
+      "raw_citation": "NĐ 142/2025/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-143-2025-9e5b22a3f6",
+      "raw_citation": "NĐ 143/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-143-2025-nd-cp-bcb445524e",
+      "raw_citation": "NĐ 143/2025/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-315-2025-d4fe5c3dfe",
+      "raw_citation": "NĐ 315/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-1102-qd-byt-547ee6b358",
+      "raw_citation": "QĐ 1102/QĐ-BYT",
+      "occurrences": 4,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

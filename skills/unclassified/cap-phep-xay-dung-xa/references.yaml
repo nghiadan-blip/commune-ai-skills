@@ -1,0 +1,157 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-qh-d-th-v-n-ng-th-n-71a758112a",
+      "raw_citation": "Luật QH Đô thị và Nông thôn**",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-qhdt-nt-78d96733e7",
+      "raw_citation": "Luật QHĐT&NT",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-quy-ho-ch-d-th-v-n-ng-th-n-1a0afc0334",
+      "raw_citation": "Luật Quy hoạch Đô thị và Nông thôn",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-x-y-d-ng-1ec98380d4",
+      "raw_citation": "luật về xây dựng",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-xd-135-2025-67b8aa8701",
+      "raw_citation": "Luật XD 135/2025",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-xd-135-2025-kho-n-2-di-u-43-716b5fb86b",
+      "raw_citation": "Luật XD 135/2025 (khoản 2 Điều 43)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-xd-135-2025-b0af9e1b2b",
+      "raw_citation": "Luật XD 135/2025)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-x-y-d-ng-135-2025-qh15-43ae400ff4",
+      "raw_citation": "Luật Xây dựng 135/2025/QH15**",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-dd-2024-1b8660dfad",
+      "raw_citation": "Luật ĐĐ 2024",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-102-2024-c40da89517",
+      "raw_citation": "NĐ 102/2024",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-102-2024-nd-cp-74536d5d48",
+      "raw_citation": "NĐ 102/2024/NĐ-CP",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-140-2025-37adf7e46f",
+      "raw_citation": "NĐ 140/2025",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-140-2025-nd-cp-62d14ee1ef",
+      "raw_citation": "NĐ 140/2025/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-144-2025-e005bc24e6",
+      "raw_citation": "NĐ 144/2025",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-144-2025-nd-cp-cb1c05418c",
+      "raw_citation": "NĐ 144/2025/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-32-2026-5c434e5b0c",
+      "raw_citation": "QĐ 32/2026",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-82-2025-qd-ubnd-82d5e77d6d",
+      "raw_citation": "QĐ 82/2025/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

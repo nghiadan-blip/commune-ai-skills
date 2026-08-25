@@ -1,0 +1,139 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-ngh-quy-t-s-53-nq-hdnd-8f9c6c96be",
+      "raw_citation": "Nghị quyết số 53/NQ-HĐND",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-quy-t-s-54-nq-hdnd-4f1f09d121",
+      "raw_citation": "Nghị quyết số 54/NQ-HĐND",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-358-2025-nd-cp-a2ab599473",
+      "raw_citation": "Nghị định số 358/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nq-105-3e8e405031",
+      "raw_citation": "NQ 105",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-358-2025-3c5c617afb",
+      "raw_citation": "NĐ 358/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-358-2025-nd-cp-3cfe1d481a",
+      "raw_citation": "NĐ 358/2025/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-quy-t-d-nh-s-1085-qd-ubnd-8278c09cbb",
+      "raw_citation": "Quyết định số 1085/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-quy-t-d-nh-s-14-72a8fcb67a",
+      "raw_citation": "Quyết định số 14",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-quy-t-d-nh-s-1451-qd-ubnd-a1cb1d2a50",
+      "raw_citation": "Quyết định số 1451/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-quy-t-d-nh-s-51-72c57a9348",
+      "raw_citation": "Quyết định số 51",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-1085-2026-e273a2c1f4",
+      "raw_citation": "QĐ 1085/2026",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-1085-qd-ubnd-6a8f0171a3",
+      "raw_citation": "QĐ 1085/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-14-2026-qd-ubnd-33928e7391",
+      "raw_citation": "QĐ 14/2026/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-1451-2026-e41f572975",
+      "raw_citation": "QĐ 1451/2026",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-1451-qd-ubnd-cee9236e9f",
+      "raw_citation": "QĐ 1451/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

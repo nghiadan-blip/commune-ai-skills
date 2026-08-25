@@ -1,0 +1,148 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-cv-10297-ubnd-th-a0285f56f0",
+      "raw_citation": "CV 10297/UBND-TH",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-cv-2986-sgddt-tccb-9c254f5c17",
+      "raw_citation": "CV 2986/SGDĐT-TCCB",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-cv-6806-602dc1ccb3",
+      "raw_citation": "CV 6806",
+      "occurrences": 11,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-cv-6806-snv-cchc-vtlt-a263709ba7",
+      "raw_citation": "CV 6806/SNV-CCHC&VTLT",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-cv-8617-3d5aaec6b4",
+      "raw_citation": "CV 8617",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-cv-8617-bnv-tcbc-fa36e371ba",
+      "raw_citation": "CV 8617/BNV-TCBC",
+      "occurrences": 4,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-l-u-tr-07bf5ffc94",
+      "raw_citation": "Luật Lưu trữ",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-l-u-tr-v-c-c-v-n-b-n-h-ng-d-n-thi-h-nh-bf883454f4",
+      "raw_citation": "Luật Lưu trữ** và các văn bản hướng dẫn thi hành",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-b-o-v-b-m-t-nh-n-c-ea1e894d6d",
+      "raw_citation": "luật về **bảo vệ bí mật nhà nước**",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-b-o-v-bmnn-c8f24c71d7",
+      "raw_citation": "luật về bảo vệ BMNN",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-b-o-v-b-m-t-nh-n-c-kh-ng-p-d-ng-quy-tr-nh-b-n-giao-th-ng-th-ng-e4af4648a1",
+      "raw_citation": "luật về bảo vệ bí mật nhà nước** — **không** áp dụng quy trình bàn giao thông thường",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-l-u-tr-l-p-danh-m-c-h-i-d-ng-x-c-d-nh-gi-tr-quy-t-d-nh-c-a-ng-i-c-th-m-quy-n-55a3378ac1",
+      "raw_citation": "luật về lưu trữ (lập danh mục → Hội đồng xác định giá trị → quyết định của người có thẩm quyền →",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-l-u-tr-v-h-ng-d-n-nghi-p-v-hi-n-h-nh-17f7941345",
+      "raw_citation": "luật về lưu trữ và hướng dẫn nghiệp vụ hiện hành",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-335-2025-48fd4d44cf",
+      "raw_citation": "NĐ 335/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-th-ng-t-06-2025-tt-bnv-8995091ca5",
+      "raw_citation": "Thông tư 06/2025/TT-BNV",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-tt-06-2025-tt-bnv-b1b30eaeb9",
+      "raw_citation": "TT 06/2025/TT-BNV",
+      "occurrences": 4,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

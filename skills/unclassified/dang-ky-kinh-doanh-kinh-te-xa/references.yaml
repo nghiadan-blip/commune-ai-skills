@@ -1,0 +1,49 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-h-p-t-c-x-2023-6ce4f81f7f",
+      "raw_citation": "Luật Hợp tác xã 2023",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-141-2026-5737678bbf",
+      "raw_citation": "NĐ 141/2026",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-141-2026-nd-cp-8bb12e0729",
+      "raw_citation": "NĐ 141/2026/NĐ-CP",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-17-2026-nq-cp-f350bd890a",
+      "raw_citation": "NĐ 17/2026/NQ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-433-qd-ttg-1140ff3981",
+      "raw_citation": "QĐ 433/QĐ-TTg",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

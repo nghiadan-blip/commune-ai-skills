@@ -1,0 +1,103 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-c-ng-an-nh-n-d-n-ae0b13ba96",
+      "raw_citation": "Luật Công an nhân dân",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-nvqs-c578e1a95d",
+      "raw_citation": "Luật NVQS",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-pccc-e4d38f4397",
+      "raw_citation": "Luật PCCC",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-qu-c-ph-ng-d62505f36b",
+      "raw_citation": "Luật Quốc phòng",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-100-2019-e91b6db377",
+      "raw_citation": "NĐ 100/2019",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-117-2020-cf10b459d5",
+      "raw_citation": "NĐ 117/2020",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-144-2021-4e297914c9",
+      "raw_citation": "NĐ 144/2021",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-150-2025-nd-cp-f954731013",
+      "raw_citation": "NĐ 150/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-16-2022-16fb9a7ae1",
+      "raw_citation": "NĐ 16/2022",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-45-2022-0ea355179e",
+      "raw_citation": "NĐ 45/2022",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-91-2019-ddc773e3ae",
+      "raw_citation": "NĐ 91/2019",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}

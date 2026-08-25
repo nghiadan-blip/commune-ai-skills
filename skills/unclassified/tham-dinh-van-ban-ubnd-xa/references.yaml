@@ -1,0 +1,753 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-cv-4168-4d600c2d5d",
+      "raw_citation": "CV 4168",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-cv-4168-bnv-cqdp-34d90be300",
+      "raw_citation": "CV 4168/BNV-CQĐP",
+      "occurrences": 5,
+      "source_files": [
+        "SKILL.md",
+        "references/mau-van-ban-bnv-cap-xa.md",
+        "references/quy-che-lam-viec-ubnd-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-c-ng-v-n-4168-bnv-cqdp-6b9c9f8f88",
+      "raw_citation": "Công văn 4168/BNV-CQĐP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-cbcc-93a999b51a",
+      "raw_citation": "Luật CBCC",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-c-n-b-1f163d8fbc",
+      "raw_citation": "Luật Cán bộ",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-g-c-cao-nh-t-3efb1e797b",
+      "raw_citation": "Luật gốc (cao nhất",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-khi-u-n-i-8543f8f2d2",
+      "raw_citation": "Luật Khiếu nại",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-khi-u-n-i-2011-6c8f3e9ec0",
+      "raw_citation": "Luật Khiếu nại 2011\"",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-khi-u-n-i-ng-y-11-11-2011-4f89cff629",
+      "raw_citation": "Luật Khiếu nại ngày 11/11/2011",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-khi-u-n-i-ng-y-11-11-2011-eeb7564722",
+      "raw_citation": "Luật Khiếu nại ngày 11/11/2011\"",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-k-m-s-k-hi-u-c-n-s-a-89fd378268",
+      "raw_citation": "Luật kèm số ký hiệu — CẦN SỬA",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-k-m-s-k-hi-u-c-quan-ban-h-nh-c537a745c9",
+      "raw_citation": "Luật kèm số/ký hiệu/cơ quan ban hành",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ng-n-s-ch-nh-n-c-3cc69d013b",
+      "raw_citation": "Luật Ngân sách nhà nước",
+      "occurrences": 2,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ng-n-s-ch-nh-n-c-ng-y-25-6-2015-066eb4c7eb",
+      "raw_citation": "Luật Ngân sách nhà nước ngày 25/6/2015",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ng-n-s-ch-nh-n-c-ng-y-ng-y-ban-h-nh-lu-t-89-2025-a75f0e9143",
+      "raw_citation": "Luật Ngân sách nhà nước ngày [ngày ban hành Luật 89/2025]",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-nsnn-83-2015-06b384298d",
+      "raw_citation": "Luật NSNN 83/2015",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-nsnn-89-2025-t-01-01-2026-ho-c-83-2015-n-m-2025-318245d57c",
+      "raw_citation": "Luật NSNN 89/2025 (từ 01/01/2026) hoặc 83/2015 (năm 2025)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-nsnn-89-2025-qh15-t-01-01-2026-7f9f9c8fbb",
+      "raw_citation": "Luật NSNN 89/2025/QH15 (từ 01/01/2026)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-s-31-2024-qh15-v-d-t-dai-09aca921a1",
+      "raw_citation": "Luật số 31/2024/QH15 về Đất đai\"",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-s-72-2025-qh15-ng-y-16-6-2025-5094999509",
+      "raw_citation": "Luật số 72/2025/QH15 ngày 16/6/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-s-72-2025-qh15-ng-y-16-6-2025-3af99c3912",
+      "raw_citation": "Luật số 72/2025/QH15 ngày 16/6/2025\"",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tccqdp-a467c59d68",
+      "raw_citation": "Luật TCCQĐP",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md",
+        "references/quy-che-lam-viec-ubnd-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tccqdp-2015-tr-c-s-a-d-i-97cbedb945",
+      "raw_citation": "Luật TCCQĐP 2015 (trước sửa đổi)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-tccqdp-ng-y-16-6-2025-4e0e063eb4",
+      "raw_citation": "Luật TCCQĐP ngày 16/6/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-ti-p-c-ng-d-n-ng-y-25-11-2013-e10105c1e1",
+      "raw_citation": "Luật Tiếp công dân ngày 25/11/2013",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-t-c-o-8daf268bfc",
+      "raw_citation": "Luật Tố cáo",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-t-c-o-ng-y-12-6-2018-24fe003b0b",
+      "raw_citation": "Luật Tố cáo ngày 12/6/2018",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-t-ch-c-ch-nh-quy-n-d-a-ph-ng-ng-y-16-6-2025-705ae0f3e0",
+      "raw_citation": "Luật Tổ chức chính quyền địa phương ngày 16/6/2025",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md",
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-t-ch-c-ch-nh-quy-n-d-a-ph-ng-ng-y-16-6-2025-821d9f5dbf",
+      "raw_citation": "Luật Tổ chức chính quyền địa phương ngày 16/6/2025\"",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md",
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-t-ch-c-ch-nh-quy-n-d-a-ph-ng-s-72-2025-qh15-ng-y-16-6-2025-8a52aa4551",
+      "raw_citation": "Luật Tổ chức chính quyền địa phương số 72/2025/QH15 ngày 16/6/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-vi-n-ch-c-d496e9f8ee",
+      "raw_citation": "Luật Viên chức",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-ph-p-l-nh-kh-ng-ghi-s-e0296d2f65",
+      "raw_citation": "Luật và Pháp lệnh **không ghi số",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-v-ph-p-l-nh-kh-ng-ghi-s-ba03f628cf",
+      "raw_citation": "Luật và Pháp lệnh không ghi số",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-xd-135-2025-67b8aa8701",
+      "raw_citation": "Luật XD 135/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-x-y-d-ng-da7d32fec3",
+      "raw_citation": "Luật Xây dựng",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-x-y-d-ng-135-2025-qh15-8e57109718",
+      "raw_citation": "Luật Xây dựng 135/2025/QH15",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-x-y-d-ng-50-2014-0c768368c1",
+      "raw_citation": "Luật Xây dựng 50/2014",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-x-y-d-ng-ng-y-ng-y-ban-h-nh-lu-t-135-2025-qh15-b3c6ca6672",
+      "raw_citation": "Luật Xây dựng ngày [ngày ban hành Luật 135/2025/QH15]",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-dtc-58-2024-d2dcd711d9",
+      "raw_citation": "Luật ĐTC 58/2024",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-dtc-58-2024-qh15-73f82ddd67",
+      "raw_citation": "Luật ĐTC 58/2024/QH15",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-d687204b90",
+      "raw_citation": "Luật Đất đai",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-2013-bdbaa5d01b",
+      "raw_citation": "Luật Đất đai 2013",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-2024-31-2024-qh15-80d569afe1",
+      "raw_citation": "Luật Đất đai 2024 (31/2024/QH15)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-2024-nd-102-2024-nd-cp-3447b2281e",
+      "raw_citation": "Luật Đất đai 2024 + NĐ 102/2024/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-ng-y-18-01-2024-f0a2f4ac76",
+      "raw_citation": "Luật Đất đai ngày 18/01/2024",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-ng-y-18-01-2024-497af86694",
+      "raw_citation": "Luật Đất đai ngày 18/01/2024\"",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-7d9d059501",
+      "raw_citation": "Luật Đất đai\"",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-u-t-c-ng-86b2457457",
+      "raw_citation": "Luật Đầu tư công",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-u-t-c-ng-2019-2f1863f11e",
+      "raw_citation": "Luật Đầu tư công 2019",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-lu-t-d-u-t-c-ng-ng-y-29-11-2024-b13cf2abe4",
+      "raw_citation": "Luật Đầu tư công ngày 29/11/2024",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-quy-t-s-1678-nq-ubtvqh-4f2627df56",
+      "raw_citation": "Nghị quyết số 1678/NQ-UBTVQH",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-quy-t-s-24-4294d10fe1",
+      "raw_citation": "Nghị quyết số 24",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-102-2024-576acc01e1",
+      "raw_citation": "Nghị định 102/2024",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md",
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-30-2020-db76731fb5",
+      "raw_citation": "Nghị định 30/2020",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-30-2020-nd-cp-df5e01fe86",
+      "raw_citation": "Nghị định 30/2020/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-07-2021-nd-cp-c5f20d6729",
+      "raw_citation": "Nghị định số 07/2021/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-102-2024-nd-cp-fbd500f267",
+      "raw_citation": "Nghị định số 102/2024/NĐ-CP",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md",
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-103-2024-nd-cp-cf8a3a0d43",
+      "raw_citation": "Nghị định số 103/2024/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-124-2020-nd-cp-b6afa5b670",
+      "raw_citation": "Nghị định số 124/2020/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-125-2025-nd-cp-1e6c8d17a3",
+      "raw_citation": "Nghị định số 125/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-141-2025-nd-cp-5bd36e85ee",
+      "raw_citation": "Nghị định số 141/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-163-2016-nd-cp-33fe4993e5",
+      "raw_citation": "Nghị định số 163/2016/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-175-2024-nd-cp-9e8496f4f2",
+      "raw_citation": "Nghị định số 175/2024/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-30-2020-nd-cp-cbfd0152c6",
+      "raw_citation": "Nghị định số 30/2020/NĐ-CP",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md",
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-31-2019-nd-cp-04eddb7a19",
+      "raw_citation": "Nghị định số 31/2019/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-351-2025-nd-cp-ef616dbbb6",
+      "raw_citation": "Nghị định số 351/2025/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-85-2025-nd-cp-f7bb6946e3",
+      "raw_citation": "Nghị định số 85/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-s-92-2009-nd-cp-62c77d6a91",
+      "raw_citation": "Nghị định số 92/2009/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-07-2021-619b5ea151",
+      "raw_citation": "NĐ 07/2021",
+      "occurrences": 7,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-102-2024-nd-cp-74536d5d48",
+      "raw_citation": "NĐ 102/2024/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-163-2016-472b5c068b",
+      "raw_citation": "NĐ 163/2016",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-163-2016-nd-cp-30d46dbbea",
+      "raw_citation": "NĐ 163/2016/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-30-2020-88acd0108a",
+      "raw_citation": "NĐ 30/2020",
+      "occurrences": 5,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-30-2020-nd-cp-2806371c7d",
+      "raw_citation": "NĐ 30/2020/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-351-2025-e9b93e4906",
+      "raw_citation": "NĐ 351/2025",
+      "occurrences": 7,
+      "source_files": [
+        "SKILL.md",
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-351-2025-nd-cp-bc86116bf7",
+      "raw_citation": "NĐ 351/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-nd-85-2025-ba29b521de",
+      "raw_citation": "NĐ 85/2025",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-quy-t-d-nh-s-1563-qd-ubnd-4317d70c38",
+      "raw_citation": "Quyết định số 1563/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-quy-t-d-nh-s-210-qd-ubnd-7fdb93fc4b",
+      "raw_citation": "Quyết định số 210/QĐ-UBND",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md",
+        "references/quy-che-lam-viec-ubnd-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-quy-t-d-nh-s-24-0908a92a1d",
+      "raw_citation": "Quyết định số 24",
+      "occurrences": 2,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-qd-210-qd-ubnd-7f7bfc0bda",
+      "raw_citation": "QĐ 210/QĐ-UBND",
+      "occurrences": 8,
+      "source_files": [
+        "SKILL.md",
+        "references/quy-che-lam-viec-ubnd-xa.md"
+      ],
+      "verification_status": "pending_verification"
+    },
+    {
+      "registry_id": "pending-th-ng-t-s-10-2024-tt-btnmt-7bd1e5867c",
+      "raw_citation": "Thông tư số 10/2024/TT-BTNMT",
+      "occurrences": 1,
+      "source_files": [
+        "references/can-cu-phap-ly-theo-linh-vuc.md"
+      ],
+      "verification_status": "pending_verification"
+    }
+  ]
+}
