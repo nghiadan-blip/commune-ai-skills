@@ -1,0 +1,698 @@
+{
+  "generated_at": "2026-08-25T12:42:49",
+  "canonical_documents": [
+    {
+      "canonical_id": "canon-circular-36-2025-tt-bnnmt-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "36/2025/TT-BNNMT",
+      "document_type": "circular",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2025-10-31",
+      "status": "effective",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=180550&Keyword=",
+        "source_title": "Thông tư 36/2025/TT-BNNMT về mẫu văn bản trong lĩnh vực địa chất và khoáng sản",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-10-31",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify this circular as effective; form-level citations remain for later skill migration."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=180550&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": []
+    },
+    {
+      "canonical_id": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "101/2024/NĐ-CP",
+      "document_type": "decree",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2024-08-01",
+      "status": "partially_effective",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=169361&Keyword=",
+        "source_title": "Nghị định 101/2024/NĐ-CP về điều tra cơ bản đất đai, đăng ký, cấp giấy chứng nhận và hệ thống thông tin đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry shows partial-effect status; clause-level verification is required for affected land-registration citations."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=169361&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=169361&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
+    },
+    {
+      "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "102/2024/NĐ-CP",
+      "document_type": "decree",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2024-08-01",
+      "status": "partially_effective",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+        "source_title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official whole-text registry indicates partial-effect status; cited articles must be checked before production use."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
+    },
+    {
+      "canonical_id": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "151/2025/NĐ-CP",
+      "document_type": "decree",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2025-07-01",
+      "status": "partially_effective",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+        "source_title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies this decree and partial-effect status; authority-chain citations require article-level review."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
+    },
+    {
+      "canonical_id": "canon-decree-193-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "193/2025/NĐ-CP",
+      "document_type": "decree",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2025-07-02",
+      "status": "partially_effective",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=178259&Keyword=",
+        "source_title": "Nghị định 193/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-02",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry shows partial-effect status; mining authority citations need clause-level review."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=178259&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=178259&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
+    },
+    {
+      "canonical_id": "canon-decree-21-2026-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "21/2026/NĐ-CP",
+      "document_type": "decree",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2026-02-01",
+      "status": "effective",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=181161&Keyword=",
+        "source_title": "Nghị định 21/2026/NĐ-CP sửa đổi, bổ sung Nghị định 193/2025/NĐ-CP",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2026-02-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify this amending decree as effective; dependent base decree remains partial."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=181161&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": []
+    },
+    {
+      "canonical_id": "canon-decree-226-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "226/2025/NĐ-CP",
+      "document_type": "decree",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2025-08-15",
+      "status": "effective",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=179347&Keyword=",
+        "source_title": "Nghị định 226/2025/NĐ-CP sửa đổi, bổ sung một số nghị định quy định chi tiết thi hành Luật Đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-08-15",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes show current effect; use only as evidence for the cited decree identity and general status."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=179347&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": []
+    },
+    {
+      "canonical_id": "canon-decree-30-2020-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "30/2020/NĐ-CP",
+      "document_type": "decree",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2020-03-05",
+      "status": "effective",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botuphap/Pages/vbpq-toanvan.aspx?ItemID=141142",
+        "source_title": "Nghị định 30/2020/NĐ-CP về công tác văn thư",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2020-03-05",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies Nghị định 30/2020/NĐ-CP and effective status for records-management citations."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/botuphap/Pages/vbpq-toanvan.aspx?ItemID=141142",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": []
+    },
+    {
+      "canonical_id": "canon-decree-33-2023-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "33/2023/NĐ-CP",
+      "document_type": "decree",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2023-08-01",
+      "status": "partially_effective",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bonoivu/Pages/vbpq-thuoctinh.aspx?ItemID=160852&Keyword=",
+        "source_title": "Nghị định 33/2023/NĐ-CP về cán bộ, công chức cấp xã và người hoạt động không chuyên trách",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2023-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry shows partial-effect status; personnel workflow citations need provision-level checking."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/bonoivu/Pages/vbpq-thuoctinh.aspx?ItemID=160852&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/bonoivu/Pages/vbpq-thuoctinh.aspx?ItemID=160852&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
+    },
+    {
+      "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "02/2011/QH",
+      "document_type": "law",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2012-07-01",
+      "status": "effective",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bocongthuong/Pages/vbpq-thuoctinh.aspx?ItemID=27325",
+        "source_title": "Luật Khiếu nại số 02/2011/QH13",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2012-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/bocongthuong/Pages/vbpq-thuoctinh.aspx?ItemID=27325",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": []
+    },
+    {
+      "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "25/2018/QH",
+      "document_type": "law",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2019-01-01",
+      "status": "effective",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/trungtamuong/Pages/vbpq-thuoctinh.aspx?ItemID=130511",
+        "source_title": "Luật Tố cáo số 25/2018/QH14",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2019-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry source used for general legal status; provision-level changes remain out of scope for this batch."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/trungtamuong/Pages/vbpq-thuoctinh.aspx?ItemID=130511",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": []
+    },
+    {
+      "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "31/2024/QH",
+      "document_type": "law",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2024-08-01",
+      "status": "effective",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/bokhoahoccongnghe/Pages/vbpq-thuoctinh.aspx?ItemID=177815&Keyword=",
+        "source_title": "Luật Đất đai số 31/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/bokhoahoccongnghe/Pages/vbpq-thuoctinh.aspx?ItemID=177815&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": []
+    },
+    {
+      "canonical_id": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "39/2019/QH",
+      "document_type": "law",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2020-01-01",
+      "status": "superseded",
+      "verification": {
+        "status": "superseded",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=137415&Keyword=",
+        "source_title": "Luật Đầu tư công số 39/2019/QH14",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2020-01-01",
+        "effective_to": "2025-01-01",
+        "superseded_by": [
+          "Luật Đầu tư công số 58/2024/QH15"
+        ],
+        "supersedes": [],
+        "notes": "Official registry relation indicates replacement by the 2024 Public Investment Law."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=137415&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [
+        "Luật Đầu tư công số 58/2024/QH15"
+      ],
+      "supersedes": [],
+      "provisions": []
+    },
+    {
+      "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "54/2024/QH",
+      "document_type": "law",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2025-07-01",
+      "status": "effective",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=174320&Keyword=",
+        "source_title": "Luật Địa chất và khoáng sản số 54/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2024 Geology and Minerals Law as effective."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=174320&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": []
+    },
+    {
+      "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "58/2024/QH",
+      "document_type": "law",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2025-01-01",
+      "status": "partially_effective",
+      "verification": {
+        "status": "partially_effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+        "source_title": "Luật Đầu tư công số 58/2024/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry identifies the current public-investment law; partial-effect status requires article-level review."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
+    },
+    {
+      "canonical_id": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "83/2015/QH",
+      "document_type": "law",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2017-01-01",
+      "status": "superseded",
+      "verification": {
+        "status": "superseded",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=95950&Keyword=",
+        "source_title": "Luật Ngân sách nhà nước số 83/2015/QH13",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2017-01-01",
+        "effective_to": "2026-01-01",
+        "superseded_by": [
+          "Luật Ngân sách nhà nước số 89/2025/QH15"
+        ],
+        "supersedes": [],
+        "notes": "Official registry relation identifies the 2015 State Budget Law as replaced by the 2025 State Budget Law."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=95950&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [
+        "Luật Ngân sách nhà nước số 89/2025/QH15"
+      ],
+      "supersedes": [],
+      "provisions": []
+    },
+    {
+      "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_number": "89/2025/QH",
+      "document_type": "law",
+      "issuing_authority": "CSDL quốc gia về văn bản pháp luật",
+      "issued_date": null,
+      "effective_date": "2026-01-01",
+      "status": "effective",
+      "verification": {
+        "status": "effective",
+        "verified_at": "2026-08-25",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=179427&Keyword=",
+        "source_title": "Luật Ngân sách nhà nước số 89/2025/QH15",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-25",
+        "evidence_type": "official_registry",
+        "effective_from": "2026-01-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Official registry attributes identify the 2025 State Budget Law as effective from 2026-01-01."
+      },
+      "sources": [
+        {
+          "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=179427&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-25",
+          "purpose": "legal status verification and canonical merge"
+        }
+      ],
+      "superseded_by": [],
+      "supersedes": [],
+      "provisions": []
+    }
+  ]
+}

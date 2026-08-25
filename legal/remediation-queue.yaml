@@ -18,7 +18,10 @@
           "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "cap-phep-xay-dung-xa",
@@ -37,7 +40,10 @@
           "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "dat-dai-xa",
@@ -56,7 +62,10 @@
           "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "cap-giay-chung-nhan-qsd-dat",
@@ -75,7 +84,10 @@
           "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "dat-dai-xa",
@@ -94,7 +106,10 @@
           "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "phan-cap-tham-quyen-xa",
@@ -113,7 +128,10 @@
           "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "cap-phep-xay-dung-xa",
@@ -132,7 +150,10 @@
           "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "dat-dai-xa",
@@ -151,7 +172,10 @@
           "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "tham-dinh-van-ban-ubnd-xa",
@@ -170,7 +194,10 @@
           "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "cap-giay-chung-nhan-qsd-dat",
@@ -189,7 +216,10 @@
           "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "quan-ly-khoang-san-nghia-lam",
@@ -208,7 +238,10 @@
           "title": "Nghị định 193/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-193-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "quan-ly-khoang-san-nghia-lam",
@@ -227,7 +260,10 @@
           "title": "Nghị định 193/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-193-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "phan-cap-tham-quyen-xa",
@@ -246,7 +282,10 @@
           "title": "Luật Đầu tư công số 58/2024/QH15"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "tai-chinh-ngan-sach-xa",
@@ -265,7 +304,10 @@
           "title": "Luật Đầu tư công số 58/2024/QH15"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "tham-dinh-van-ban-ubnd-xa",
@@ -284,7 +326,10 @@
           "title": "Luật Đầu tư công số 58/2024/QH15"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "cap-giay-chung-nhan-qsd-dat",
@@ -303,7 +348,10 @@
           "title": "Nghị định 101/2024/NĐ-CP về điều tra cơ bản đất đai, đăng ký, cấp giấy chứng nhận và hệ thống thông tin đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "dat-dai-xa",
@@ -322,7 +370,10 @@
           "title": "Nghị định 101/2024/NĐ-CP về điều tra cơ bản đất đai, đăng ký, cấp giấy chứng nhận và hệ thống thông tin đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "quan-ly-can-bo-cong-chuc-xa",
@@ -341,7 +392,10 @@
           "title": "Nghị định 33/2023/NĐ-CP về cán bộ, công chức cấp xã và người hoạt động không chuyên trách"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-33-2023-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "cap-giay-chung-nhan-qsd-dat",
@@ -360,7 +414,10 @@
           "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "tham-dinh-van-ban-ubnd-xa",
@@ -379,7 +436,10 @@
           "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "dat-dai-xa",
@@ -398,7 +458,10 @@
           "title": "Nghị định 101/2024/NĐ-CP về điều tra cơ bản đất đai, đăng ký, cấp giấy chứng nhận và hệ thống thông tin đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "tham-dinh-van-ban-ubnd-xa",
@@ -417,7 +480,10 @@
           "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "cap-giay-chung-nhan-qsd-dat",
@@ -436,7 +502,10 @@
           "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "dat-dai-xa",
@@ -455,7 +524,10 @@
           "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "tai-chinh-ngan-sach-xa",
@@ -474,7 +546,10 @@
           "title": "Luật Đầu tư công số 58/2024/QH15"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "dau-tu-cong-xa",
@@ -493,7 +568,10 @@
           "title": "Luật Đầu tư công số 58/2024/QH15"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "tai-chinh-ngan-sach-xa",
@@ -512,7 +590,10 @@
           "title": "Luật Đầu tư công số 39/2019/QH14"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P0"
     },
     {
       "skill_id": "tai-chinh-ngan-sach-xa",
@@ -531,7 +612,10 @@
           "title": "Luật Đầu tư công số 58/2024/QH15"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "tham-dinh-van-ban-ubnd-xa",
@@ -550,7 +634,10 @@
           "title": "Luật Đầu tư công số 58/2024/QH15"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "tai-chinh-ngan-sach-xa",
@@ -569,7 +656,10 @@
           "title": "Luật Ngân sách nhà nước số 83/2015/QH13"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P0"
     },
     {
       "skill_id": "dat-dai-xa",
@@ -588,7 +678,10 @@
           "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "cap-giay-chung-nhan-qsd-dat",
@@ -607,7 +700,10 @@
           "title": "Nghị định 151/2025/NĐ-CP về phân định thẩm quyền của chính quyền địa phương hai cấp trong lĩnh vực đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "quan-ly-khoang-san-nghia-lam",
@@ -626,7 +722,10 @@
           "title": "Nghị định 193/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-193-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     },
     {
       "skill_id": "cap-giay-chung-nhan-qsd-dat",
@@ -645,7 +744,10 @@
           "title": "Nghị định 101/2024/NĐ-CP về điều tra cơ bản đất đai, đăng ký, cấp giấy chứng nhận và hệ thống thông tin đất đai"
         }
       ],
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "canonical_document": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "migration_priority": "P1"
     }
   ]
 }

@@ -1,0 +1,1748 @@
+{
+  "generated_at": "2026-08-25T12:42:49",
+  "items": [
+    {
+      "raw_citation": "NĐ 102",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 24,
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "102/2024/NĐ-CP",
+          "status": "candidate_unverified_for_this_raw_citation"
+        },
+        {
+          "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "31/2024/QH",
+          "status": "candidate_unverified_for_this_raw_citation"
+        }
+      ],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 210/QĐ-UBND",
+      "affected_skills": [
+        "dieu-hanh-dang-uy-xa",
+        "dieu-hanh-ubnd-xa",
+        "giai-quyet-kien-nghi-cu-tri-xa",
+        "tham-dinh-van-ban-ubnd-xa"
+      ],
+      "occurrence_count": 14,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 676",
+      "affected_skills": [
+        "cap-giay-chung-nhan-qsd-dat",
+        "dat-dai-xa",
+        "phan-cap-tham-quyen-xa",
+        "quan-he-cap-tren-ubnd-xa"
+      ],
+      "occurrence_count": 13,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 27/2026",
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 12,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 30/2026",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 12,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "CV 6806",
+      "affected_skills": [
+        "ban-giao-ho-so-sap-xep-giao-duc-xa"
+      ],
+      "occurrence_count": 11,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "Luật ĐĐ)",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 11,
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "102/2024/NĐ-CP",
+          "status": "candidate_unverified_for_this_raw_citation"
+        },
+        {
+          "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "31/2024/QH",
+          "status": "candidate_unverified_for_this_raw_citation"
+        }
+      ],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 28/2026",
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 11,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 676/QĐ-UBND",
+      "affected_skills": [
+        "cap-giay-chung-nhan-qsd-dat",
+        "dat-dai-xa",
+        "phan-cap-tham-quyen-xa",
+        "quy-hoach-xay-dung-xa"
+      ],
+      "occurrence_count": 11,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "Luật ĐĐ",
+      "affected_skills": [
+        "cap-giay-chung-nhan-qsd-dat",
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 10,
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "102/2024/NĐ-CP",
+          "status": "candidate_unverified_for_this_raw_citation"
+        },
+        {
+          "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "31/2024/QH",
+          "status": "candidate_unverified_for_this_raw_citation"
+        }
+      ],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 81/2025",
+      "affected_skills": [
+        "thi-dua-khen-thuong-xa"
+      ],
+      "occurrence_count": 10,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 86",
+      "affected_skills": [
+        "dieu-hanh-dang-uy-xa",
+        "phan-cap-tham-quyen-xa",
+        "quan-he-cap-tren-ubnd-xa",
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 10,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 41/2026",
+      "affected_skills": [
+        "tai-chinh-ngan-sach-xa"
+      ],
+      "occurrence_count": 9,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 86/2025",
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 8,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 87/2025",
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 8,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "Luật ĐTC",
+      "affected_skills": [
+        "dau-tu-cong-xa"
+      ],
+      "occurrence_count": 6,
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "58/2024/QH",
+          "status": "candidate_unverified_for_this_raw_citation"
+        },
+        {
+          "canonical_id": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "39/2019/QH",
+          "status": "candidate_unverified_for_this_raw_citation"
+        }
+      ],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NĐ 101",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 6,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 226",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 6,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 88",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 6,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 151",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 5,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 31/2026",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 5,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 32/2026",
+      "affected_skills": [
+        "cap-phep-xay-dung-xa",
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 5,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "CV 2986",
+      "affected_skills": [
+        "sap-xep-nhan-su-giao-duc-xa"
+      ],
+      "occurrence_count": 4,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "luật CC",
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 4,
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-decree-33-2023-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "33/2023/NĐ-CP",
+          "status": "candidate_unverified_for_this_raw_citation"
+        }
+      ],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NĐ 145",
+      "affected_skills": [
+        "quy-hoach-xay-dung-xa"
+      ],
+      "occurrence_count": 4,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NĐ 71",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 4,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 30",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 4,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "CV 4168",
+      "affected_skills": [
+        "tham-dinh-van-ban-ubnd-xa"
+      ],
+      "occurrence_count": 3,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "luật CB",
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa",
+        "tiep-cong-dan-khieu-nai-to-cao"
+      ],
+      "occurrence_count": 3,
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-decree-33-2023-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "33/2023/NĐ-CP",
+          "status": "candidate_unverified_for_this_raw_citation"
+        }
+      ],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "Luật NSNN",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa",
+        "tai-chinh-ngan-sach-xa"
+      ],
+      "occurrence_count": 3,
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "89/2025/QH",
+          "status": "candidate_unverified_for_this_raw_citation"
+        },
+        {
+          "canonical_id": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "83/2015/QH",
+          "status": "candidate_unverified_for_this_raw_citation"
+        }
+      ],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 120",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 3,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NQ 15",
+      "affected_skills": [
+        "giai-quyet-kien-nghi-cu-tri-xa",
+        "tiep-cong-dan-khieu-nai-to-cao"
+      ],
+      "occurrence_count": 3,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NQ 15/2025",
+      "affected_skills": [
+        "tai-chinh-ngan-sach-xa"
+      ],
+      "occurrence_count": 3,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 3380",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 3,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 72/2025",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 3,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 87",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa",
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 3,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "CV 2402/2026",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "CV 9270",
+      "affected_skills": [
+        "dieu-hanh-ubnd-xa",
+        "tiep-cong-dan-khieu-nai-to-cao"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NĐ 142",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa",
+        "quan-ly-giao-duc-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 147",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa",
+        "quan-ly-y-te-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 150",
+      "affected_skills": [
+        "bo-may-phong-chuyen-mon-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NĐ 370",
+      "affected_skills": [
+        "bo-may-phong-chuyen-mon-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NĐ 85",
+      "affected_skills": [
+        "dau-tu-cong-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NQ 12",
+      "affected_skills": [
+        "dieu-hanh-ubnd-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NQ 29",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NQ 29/2026",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NQ 37",
+      "affected_skills": [
+        "sap-xep-nhan-su-giao-duc-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NQ 66",
+      "affected_skills": [
+        "quy-hoach-xay-dung-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 2304",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 27",
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 366",
+      "affected_skills": [
+        "danh-gia-cong-chuc-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "Quyết định số 210/QĐ-UBND",
+      "affected_skills": [
+        "tham-dinh-van-ban-ubnd-xa"
+      ],
+      "occurrence_count": 2,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "CV 10297",
+      "affected_skills": [
+        "sap-xep-nhan-su-giao-duc-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "102/2024/NĐ-CP",
+          "status": "candidate_unverified_for_this_raw_citation"
+        },
+        {
+          "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "31/2024/QH",
+          "status": "candidate_unverified_for_this_raw_citation"
+        }
+      ],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "CV 2402",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "CV 3987",
+      "affected_skills": [
+        "thi-dua-khen-thuong-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "CV 8617",
+      "affected_skills": [
+        "ban-giao-ho-so-sap-xep-giao-duc-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "Luật CBCC",
+      "affected_skills": [
+        "tham-dinh-van-ban-ubnd-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-decree-33-2023-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "33/2023/NĐ-CP",
+          "status": "candidate_unverified_for_this_raw_citation"
+        }
+      ],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "Luật ĐTC)",
+      "affected_skills": [
+        "dau-tu-cong-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "58/2024/QH",
+          "status": "candidate_unverified_for_this_raw_citation"
+        },
+        {
+          "canonical_id": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "39/2019/QH",
+          "status": "candidate_unverified_for_this_raw_citation"
+        }
+      ],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "Luật NSNN)",
+      "affected_skills": [
+        "tai-chinh-ngan-sach-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [
+        {
+          "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "89/2025/QH",
+          "status": "candidate_unverified_for_this_raw_citation"
+        },
+        {
+          "canonical_id": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+          "document_number": "83/2015/QH",
+          "status": "candidate_unverified_for_this_raw_citation"
+        }
+      ],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "luật và trước UBND tỉnh về kết quả thực hiện",
+      "affected_skills": [
+        "dieu-hanh-ubnd-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NĐ 104",
+      "affected_skills": [
+        "tai-chinh-ngan-sach-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 122",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 124",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 125",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 128",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 131",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 137",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 140",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 141",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NĐ 166",
+      "affected_skills": [
+        "tu-van-phap-luat"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NĐ 299",
+      "affected_skills": [
+        "sap-xep-nhan-su-giao-duc-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NĐ 76",
+      "affected_skills": [
+        "bao-tro-xa-hoi-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NQ 105",
+      "affected_skills": [
+        "mtqg-dieu-phoi-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NQ 12/2025",
+      "affected_skills": [
+        "dieu-hanh-ubnd-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "NQ 254",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "NQ 53",
+      "affected_skills": [
+        "mtqg-dtts-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 1085/2026",
+      "affected_skills": [
+        "mtqg-dieu-phoi-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 1451/2026",
+      "affected_skills": [
+        "mtqg-dieu-phoi-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 1719",
+      "affected_skills": [
+        "mtqg-dtts-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 19/2026",
+      "affected_skills": [
+        "mtqg-ntm-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 1942",
+      "affected_skills": [
+        "cap-giay-chung-nhan-qsd-dat"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 2027",
+      "affected_skills": [
+        "danh-gia-cong-chuc-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 24/2021",
+      "affected_skills": [
+        "ho-ngheo-can-ngheo-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 28",
+      "affected_skills": [
+        "quan-ly-can-bo-cong-chuc-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 294",
+      "affected_skills": [
+        "dieu-hanh-dang-uy-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 298",
+      "affected_skills": [
+        "dieu-hanh-dang-uy-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 299",
+      "affected_skills": [
+        "dieu-hanh-dang-uy-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 302",
+      "affected_skills": [
+        "dieu-hanh-dang-uy-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 32",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 3758",
+      "affected_skills": [
+        "dieu-hanh-dang-uy-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 51/2025",
+      "affected_skills": [
+        "mtqg-ntm-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 64",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 64/2025",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 641/QĐ-UBND",
+      "affected_skills": [
+        "bo-may-phong-chuyen-mon-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 65/2025",
+      "affected_skills": [
+        "cap-giay-chung-nhan-qsd-dat"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "QĐ 763/QĐ-UBND",
+      "affected_skills": [
+        "phan-cap-tham-quyen-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 82/2025",
+      "affected_skills": [
+        "dat-dai-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "high"
+    },
+    {
+      "raw_citation": "QĐ 920",
+      "affected_skills": [
+        "mtqg-dtts-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "Quyết định 210/QĐ-UBND",
+      "affected_skills": [
+        "dieu-hanh-ubnd-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "Quyết định số 64/QĐ-UBND",
+      "affected_skills": [
+        "cap-giay-chung-nhan-qsd-dat"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    },
+    {
+      "raw_citation": "Quyết định số 676/QĐ-UBND",
+      "affected_skills": [
+        "quan-he-cap-tren-ubnd-xa"
+      ],
+      "occurrence_count": 1,
+      "candidate_documents": [],
+      "resolution_status": "requires_context",
+      "required_context": [
+        "document year",
+        "issuing authority",
+        "article or clause if cited",
+        "official source URL"
+      ],
+      "risk": "medium"
+    }
+  ]
+}

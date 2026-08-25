@@ -78,6 +78,24 @@ def load_registry(root: Path) -> dict[str, dict]:
     return docs
 
 
+def load_remediation_queue(root: Path) -> set[tuple[str, str]]:
+    data = load_data(root / "legal" / "remediation-queue.yaml")
+    items = data.get("items", [])
+    return {
+        (item.get("skill_id"), item.get("registry_id") or item.get("canonical_document"))
+        for item in items
+        if item.get("status") == "awaiting_skill_migration"
+    }
+
+
+def load_citation_mappings(root: Path) -> list[dict]:
+    return load_data(root / "legal" / "citation-mappings.yaml").get("mappings", [])
+
+
+def load_ambiguous_citations(root: Path) -> list[dict]:
+    return load_data(root / "legal" / "ambiguous-citations.yaml").get("items", [])
+
+
 def inventory(root: Path) -> list[dict]:
     rows = []
     for path in skill_dirs(root):
@@ -183,6 +201,22 @@ def validate_duplicate_ids(skills: list[dict]) -> list[dict]:
 def validate_legal_registry(root: Path) -> list[dict]:
     findings = []
     registry = load_registry(root)
+    canonical_docs = load_data(root / "legal" / "canonical-documents.yaml").get("canonical_documents", [])
+    by_key: dict[tuple[str, str], list[str]] = {}
+    for doc in canonical_docs:
+        key = (str(doc.get("document_number") or "").lower(), str(doc.get("issuing_authority") or "").lower())
+        if key[0] and key[1]:
+            by_key.setdefault(key, []).append(doc.get("canonical_id"))
+    for key, ids in sorted(by_key.items()):
+        if len(set(ids)) > 1:
+            findings.append(
+                {
+                    "severity": "HIGH",
+                    "type": "duplicate_canonical_legal_document",
+                    "legal_document": ", ".join(sorted(set(ids))),
+                    "message": "Multiple canonical documents share document number and issuing authority.",
+                }
+            )
     required = {
         "status",
         "verified_at",
@@ -273,6 +307,7 @@ def extract_inline_reference_ids(skill_md: Path) -> list[str]:
 def legal_findings(root: Path, review_days: int = 180) -> dict:
     findings = []
     registry = load_registry(root)
+    remediated = load_remediation_queue(root)
     skills = inventory(root)
     today = dt.date.today()
     references_scanned = 0
@@ -315,7 +350,7 @@ def legal_findings(root: Path, review_days: int = 180) -> dict:
                 status_counts[status] = 0
             status_counts[status] += 1
             if status == "expired":
-                severity = "CRITICAL" if row.get("risk_level") == "high" else "HIGH"
+                severity = "HIGH" if (row["id"], ref_id) in remediated else "CRITICAL" if row.get("risk_level") == "high" else "HIGH"
                 affected_skills.add(row["id"])
                 findings.append(
                     {
@@ -324,12 +359,12 @@ def legal_findings(root: Path, review_days: int = 180) -> dict:
                         "legal_document": ref_id,
                         "status": status,
                         "replacement": "NONE",
-                        "action": "Legal review required before relying on this citation.",
+                        "action": "Legal review required before relying on this citation." if severity == "CRITICAL" else "Migration blocker tracked in remediation queue.",
                     }
                 )
             elif status == "superseded":
                 replacement = ", ".join(doc.get("superseded_by", [])) or "PENDING_VERIFICATION"
-                severity = "CRITICAL" if row.get("risk_level") == "high" else "HIGH"
+                severity = "HIGH" if (row["id"], ref_id) in remediated else "CRITICAL" if row.get("risk_level") == "high" else "HIGH"
                 affected_skills.add(row["id"])
                 findings.append(
                     {
@@ -338,7 +373,7 @@ def legal_findings(root: Path, review_days: int = 180) -> dict:
                         "legal_document": ref_id,
                         "status": status,
                         "replacement": replacement,
-                        "action": "Review verified replacement chain; do not auto-edit citations.",
+                        "action": "Review verified replacement chain; do not auto-edit citations." if severity == "CRITICAL" else "Verified replacement tracked in remediation queue; migrate citation before production use.",
                     }
                 )
             elif status == "partially_effective":
@@ -407,6 +442,51 @@ def legal_findings(root: Path, review_days: int = 180) -> dict:
                         "action": "Use YYYY-MM-DD for manifest last_verified.",
                     }
                 )
+
+    for mapping in load_citation_mappings(root):
+        ambiguity_status = mapping.get("ambiguity_status")
+        if ambiguity_status in {"ambiguous", "unresolved"}:
+            for skill_id in mapping.get("affected_skills", []):
+                affected_skills.add(skill_id)
+                findings.append(
+                    {
+                        "severity": "MEDIUM",
+                        "skill": skill_id,
+                        "legal_document": mapping.get("canonical_id") or mapping.get("old_registry_id") or "UNKNOWN",
+                        "status": "ambiguous_citation",
+                        "replacement": "NONE",
+                        "action": "Resolve ambiguous raw citation before legal verification.",
+                    }
+                )
+        for provision in mapping.get("provisions", []):
+            if provision.get("status") in {"amended", "superseded", "unknown"}:
+                for skill_id in mapping.get("affected_skills", []):
+                    severity = "HIGH" if provision.get("status") in {"amended", "superseded"} else "MEDIUM"
+                    affected_skills.add(skill_id)
+                    findings.append(
+                        {
+                            "severity": severity,
+                            "skill": skill_id,
+                            "legal_document": mapping.get("canonical_id") or mapping.get("old_registry_id") or "UNKNOWN",
+                            "status": f"provision_{provision.get('status')}",
+                            "replacement": ", ".join(provision.get("amended_by", [])) or "NONE",
+                            "action": "Review article/clause-level legal effect before production use.",
+                        }
+                    )
+
+    for item in load_ambiguous_citations(root):
+        for skill_id in item.get("affected_skills", []):
+            affected_skills.add(skill_id)
+            findings.append(
+                {
+                    "severity": "MEDIUM",
+                    "skill": skill_id,
+                    "legal_document": item.get("raw_citation", "UNKNOWN"),
+                    "status": "ambiguous_citation",
+                    "replacement": "CANDIDATE_ONLY",
+                    "action": "Resolve ambiguous citation with official source and local context.",
+                }
+            )
     return {
         "findings": findings,
         "references_scanned": references_scanned,

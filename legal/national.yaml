@@ -1656,7 +1656,10 @@
         "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-khi-u-n-i-02-2011-qh13-954a1469bb",
@@ -1682,7 +1685,10 @@
         "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-khi-u-n-i-2011-nd-155-2026-nd-cp-6356615e77",
@@ -1724,7 +1730,10 @@
         "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-khi-u-n-i-ng-y-11-11-2011-4f89cff629",
@@ -1750,7 +1759,10 @@
         "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-khi-u-n-i-ng-y-11-11-2011-eeb7564722",
@@ -1776,7 +1788,10 @@
         "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-khi-u-n-i-s-02-2011-qh13-753fd0eabc",
@@ -1802,7 +1817,10 @@
         "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-khi-u-n-i-s-02-2011-qh13-ng-y-11-11-2011-d45f1a4368",
@@ -1828,7 +1846,10 @@
         "notes": "Official registry attributes identify the Complaints Law as current; article-level review is still required when citations name specific provisions."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-02-2011-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-kho-ng-s-n-2010-5d239afd06",
@@ -2098,7 +2119,10 @@
       "supersedes": [],
       "superseded_by": [
         "Luật Ngân sách nhà nước số 89/2025/QH15"
-      ]
+      ],
+      "canonical_id": "canon-law-83-2015-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "superseded",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-nsnn-89-2025-b9c475394c",
@@ -2124,7 +2148,10 @@
         "notes": "Official registry attributes identify the 2025 State Budget Law as effective from 2026-01-01."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-nsnn-89-2025-t-01-01-2026-ho-c-83-2015-n-m-2025-318245d57c",
@@ -2150,7 +2177,10 @@
         "notes": "Official registry attributes identify the 2025 State Budget Law as effective from 2026-01-01."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-nsnn-89-2025-qh15-083d11f176",
@@ -2176,7 +2206,10 @@
         "notes": "Official registry attributes identify the 2025 State Budget Law as effective from 2026-01-01."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-nsnn-89-2025-qh15-t-01-01-2026-7f9f9c8fbb",
@@ -2202,7 +2235,10 @@
         "notes": "Official registry attributes identify the 2025 State Budget Law as effective from 2026-01-01."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-89-2025-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-nsnn-dac238e569",
@@ -3460,7 +3496,10 @@
         "notes": "Official registry source used for general legal status; provision-level changes remain out of scope for this batch."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-t-c-o-2018-nd-156-2026-nd-cp-1d0dae3576",
@@ -3502,7 +3541,10 @@
         "notes": "Official registry source used for general legal status; provision-level changes remain out of scope for this batch."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-t-c-o-ng-y-12-6-2018-24fe003b0b",
@@ -3528,7 +3570,10 @@
         "notes": "Official registry source used for general legal status; provision-level changes remain out of scope for this batch."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-t-c-o-s-25-2018-qh14-45d1be4dc1",
@@ -3554,7 +3599,10 @@
         "notes": "Official registry source used for general legal status; provision-level changes remain out of scope for this batch."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-25-2018-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-t-ch-c-cqdp-72-2025-3bfff8b254",
@@ -4364,7 +4412,10 @@
         "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-s-72-2025-qh15-ng-y-16-6-2025-5094999509",
@@ -4662,7 +4713,25 @@
         "notes": "Official registry identifies the current public-investment law; partial-effect status requires article-level review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-lu-t-dtc-v-nd-29-2021-034c9c3301",
@@ -5072,7 +5141,10 @@
         "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-d-t-dai-2024-31-2024-qh15-80d569afe1",
@@ -5098,7 +5170,10 @@
         "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-d-t-dai-2024-nd-102-2024-nd-cp-3447b2281e",
@@ -5124,7 +5199,10 @@
         "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-d-t-dai-2024-c-hi-u-l-c-01-08-2024-c428c992c4",
@@ -5166,7 +5244,10 @@
         "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-d-t-dai-2024-v-h-s-g-c-a00e7267db",
@@ -5192,7 +5273,10 @@
         "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-d-t-dai-2024-aafa1ce001",
@@ -5314,7 +5398,10 @@
         "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-d-t-dai-v-c-c-lu-t-c-li-n-quan-fdadaeb9e3",
@@ -5372,7 +5459,25 @@
         "notes": "Official registry identifies this decree and partial-effect status; authority-chain citations require article-level review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-lu-t-d-t-dai-kh-ng-x-c-d-nh-l-h-nh-vi-s-d-ng-d-t-sai-m-c-d-ch-542a781085",
@@ -5542,7 +5647,25 @@
         "notes": "Official registry identifies the current public-investment law; partial-effect status requires article-level review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-lu-t-d-u-t-c-ng-2019-2f1863f11e",
@@ -5584,7 +5707,25 @@
         "notes": "Official registry identifies the current public-investment law; partial-effect status requires article-level review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-lu-t-d-u-t-c-ng-2024-s-a-d-i-b-i-lu-t-90-2025-qh15-cd2f72816f",
@@ -5610,7 +5751,25 @@
         "notes": "Official registry identifies the current public-investment law; partial-effect status requires article-level review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-lu-t-d-u-t-c-ng-2024-th-m-quy-n-kh-c-e4fb50de96",
@@ -5656,7 +5815,10 @@
       "supersedes": [],
       "superseded_by": [
         "Luật Đầu tư công số 58/2024/QH15"
-      ]
+      ],
+      "canonical_id": "canon-law-39-2019-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "superseded",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-d-u-t-c-ng-58-2024-qh15-ceae353c9d",
@@ -5682,7 +5844,25 @@
         "notes": "Official registry identifies the current public-investment law; partial-effect status requires article-level review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-58-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=174324&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-lu-t-d-u-t-c-ng-ng-y-29-11-2024-b13cf2abe4",
@@ -5724,7 +5904,10 @@
         "notes": "Official registry attributes identify the 2024 Geology and Minerals Law as effective."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-d-a-ch-t-v-kho-ng-s-n-ng-y-29-th-ng-11-n-m-2024-95a3ca1f18",
@@ -5750,7 +5933,10 @@
         "notes": "Official registry attributes identify the 2024 Geology and Minerals Law as effective."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-d-a-ch-t-v-kho-ng-s-n-n-m-2024-dbbfec2d3a",
@@ -5776,7 +5962,10 @@
         "notes": "Official registry attributes identify the 2024 Geology and Minerals Law as effective."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-d-a-ch-t-v-kho-ng-s-n-s-54-2024-qh15-ng-y-29-11-2024-22db39ef63",
@@ -5802,7 +5991,10 @@
         "notes": "Official registry attributes identify the 2024 Geology and Minerals Law as effective."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-54-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-ngh-quy-t-29-7cbe083d3b",
@@ -6548,7 +6740,25 @@
         "notes": "Official whole-text registry indicates partial-effect status; cited articles must be checked before production use."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-ngh-d-nh-102-2024-nd-cp-74d43d0549",
@@ -6750,7 +6960,25 @@
         "notes": "Official registry identifies this decree and partial-effect status; authority-chain citations require article-level review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-ngh-d-nh-151-2025-nd-cp-496a4a8fa6",
@@ -6776,7 +7004,25 @@
         "notes": "Official registry identifies this decree and partial-effect status; authority-chain citations require article-level review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-ngh-d-nh-155-2026-nd-cp-45e9d1a243",
@@ -6882,7 +7128,25 @@
         "notes": "Official registry shows partial-effect status; mining authority citations need clause-level review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-193-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=178259&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-ngh-d-nh-206-2026-nd-cp-d9b702413d",
@@ -6940,7 +7204,10 @@
         "notes": "Official registry attributes identify this amending decree as effective; dependent base decree remains partial."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-21-2026-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-ngh-d-nh-214-2025-nd-cp-56df730b11",
@@ -6998,7 +7265,10 @@
         "notes": "Official registry attributes show current effect; use only as evidence for the cited decree identity and general status."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-226-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-ngh-d-nh-254-2026-nd-cp-e611fc10ba",
@@ -7072,7 +7342,10 @@
         "notes": "Official registry identifies Nghị định 30/2020/NĐ-CP and effective status for records-management citations."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-30-2020-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-ngh-d-nh-30-2020-nd-cp-df5e01fe86",
@@ -7098,7 +7371,10 @@
         "notes": "Official registry identifies Nghị định 30/2020/NĐ-CP and effective status for records-management citations."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-30-2020-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-ngh-d-nh-31-2021-nd-cp-02811ef80e",
@@ -7364,7 +7640,25 @@
         "notes": "Official registry shows partial-effect status; clause-level verification is required for affected land-registration citations."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=169361&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-ngh-d-nh-s-102-2024-nd-cp-fbd500f267",
@@ -7390,7 +7684,25 @@
         "notes": "Official whole-text registry indicates partial-effect status; cited articles must be checked before production use."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-ngh-d-nh-s-103-2024-nd-cp-cf8a3a0d43",
@@ -7528,7 +7840,25 @@
         "notes": "Official registry identifies this decree and partial-effect status; authority-chain citations require article-level review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-ngh-d-nh-s-163-2016-nd-cp-33fe4993e5",
@@ -7586,7 +7916,25 @@
         "notes": "Official registry shows partial-effect status; mining authority citations need clause-level review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-193-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=178259&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-ngh-d-nh-s-21-2026-nd-cp-bf0b9cd3b4",
@@ -7612,7 +7960,10 @@
         "notes": "Official registry attributes identify this amending decree as effective; dependent base decree remains partial."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-21-2026-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-ngh-d-nh-s-226-2025-nd-cp-e0b802b7c8",
@@ -7638,7 +7989,10 @@
         "notes": "Official registry attributes show current effect; use only as evidence for the cited decree identity and general status."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-226-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-ngh-d-nh-s-259-nd-cp-78701548e7",
@@ -7696,7 +8050,10 @@
         "notes": "Official registry identifies Nghị định 30/2020/NĐ-CP and effective status for records-management citations."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-30-2020-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-ngh-d-nh-s-31-2019-nd-cp-04eddb7a19",
@@ -7994,7 +8351,25 @@
         "notes": "Official registry shows partial-effect status; clause-level verification is required for affected land-registration citations."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=169361&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-nd-101-2024-nd-cp-d15c8a9329",
@@ -8020,7 +8395,25 @@
         "notes": "Official registry shows partial-effect status; clause-level verification is required for affected land-registration citations."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=169361&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-nd-102-32bc022a20",
@@ -8062,7 +8455,25 @@
         "notes": "Official whole-text registry indicates partial-effect status; cited articles must be checked before production use."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-nd-102-2024-nd-cp-74536d5d48",
@@ -8088,7 +8499,25 @@
         "notes": "Official whole-text registry indicates partial-effect status; cited articles must be checked before production use."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/bothongtin/Pages/vbpq-toanvan.aspx?ItemID=169363&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-nd-102-2025-nd-cp-a9865fb49a",
@@ -9266,7 +9695,25 @@
         "notes": "Official registry identifies this decree and partial-effect status; authority-chain citations require article-level review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-nd-151-2025-nd-cp-077c0a2e5a",
@@ -9292,7 +9739,25 @@
         "notes": "Official registry identifies this decree and partial-effect status; authority-chain citations require article-level review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=177739&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-nd-152-2025-8faefb673d",
@@ -9686,7 +10151,25 @@
         "notes": "Official registry shows partial-effect status; mining authority citations need clause-level review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-193-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botainguyen/Pages/vbpq-thuoctinh.aspx?ItemID=178259&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-nd-21-2026-abfb24dfd7",
@@ -9712,7 +10195,10 @@
         "notes": "Official registry attributes identify this amending decree as effective; dependent base decree remains partial."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-21-2026-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-nd-214-2025-nd-cp-a35670e7ba",
@@ -9786,7 +10272,10 @@
         "notes": "Official registry attributes show current effect; use only as evidence for the cited decree identity and general status."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-226-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-nd-226-2025-nd-cp-0bf7c6706d",
@@ -9812,7 +10301,10 @@
         "notes": "Official registry attributes show current effect; use only as evidence for the cited decree identity and general status."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-226-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-nd-23-2015-655346547b",
@@ -10094,7 +10586,10 @@
         "notes": "Official registry identifies Nghị định 30/2020/NĐ-CP and effective status for records-management citations."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-30-2020-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-nd-30-2020-nd-cp-2806371c7d",
@@ -10120,7 +10615,10 @@
         "notes": "Official registry identifies Nghị định 30/2020/NĐ-CP and effective status for records-management citations."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-30-2020-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-nd-30-2025-41fc4316f8",
@@ -10226,7 +10724,25 @@
         "notes": "Official registry shows partial-effect status; personnel workflow citations need provision-level checking."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-33-2023-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "unknown",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/bonoivu/Pages/vbpq-thuoctinh.aspx?ItemID=160852&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-25",
+              "purpose": "legal status verification and canonical merge"
+            }
+          ],
+          "notes": "Document is partially effective; exact provision must be checked during skill migration."
+        }
+      ]
     },
     {
       "id": "pending-nd-335-2025-48fd4d44cf",
@@ -13404,7 +13920,10 @@
         "notes": "Official registry attributes identify this circular as effective; form-level citations remain for later skill migration."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-circular-36-2025-tt-bnnmt-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-th-ng-t-s-37-2025-tt-bnnmt-3d9cbaad61",
@@ -15574,7 +16093,10 @@
         "notes": "Official registry attributes identify the 2024 Land Law as in force. Article or clause-level citations still require later skill migration review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective",
+      "provisions": []
     },
     {
       "id": "pending-lu-t-d-u-th-u-1af3960669",

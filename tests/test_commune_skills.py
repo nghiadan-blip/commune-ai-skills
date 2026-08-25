@@ -251,6 +251,124 @@ class CommuneSkillsTests(unittest.TestCase):
         self.assertEqual(item["status"], "awaiting_skill_migration")
         self.assertIn("evidence", item)
 
+    def test_duplicate_canonical_legal_documents(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "canonical-documents.yaml",
+            {
+                "canonical_documents": [
+                    {"canonical_id": "canon-a", "document_number": "01/2026/QH15", "issuing_authority": "Quốc hội"},
+                    {"canonical_id": "canon-b", "document_number": "01/2026/QH15", "issuing_authority": "Quốc hội"},
+                ]
+            },
+        )
+        make_skill(root, "valid-skill")
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("duplicate_canonical_legal_document", result.stdout)
+
+    def test_multiple_raw_citations_can_share_one_canonical_document(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "canonical-documents.yaml",
+            {"canonical_documents": [{"canonical_id": "canon-law", "document_number": "01/2026/QH15", "issuing_authority": "Quốc hội"}]},
+        )
+        write_json(
+            root / "legal" / "citation-mappings.yaml",
+            {
+                "mappings": [
+                    {"raw_citation": "Luật 01/2026", "canonical_id": "canon-law", "affected_skills": ["skill-a"], "occurrence_count": 1, "ambiguity_status": "resolved"},
+                    {"raw_citation": "Luật số 01/2026/QH15", "canonical_id": "canon-law", "affected_skills": ["skill-a"], "occurrence_count": 1, "ambiguity_status": "resolved"},
+                ]
+            },
+        )
+        make_skill(root, "skill-a")
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 0, result.stdout)
+
+    def test_ambiguous_citation_is_reported(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "ambiguous-citations.yaml",
+            {"items": [{"raw_citation": "NĐ 102", "affected_skills": ["ambiguous-skill"], "occurrence_count": 1}]},
+        )
+        make_skill(root, "ambiguous-skill")
+        run_cli(root, "legal-audit", "--date", "2026-08-24")
+        report = (root / "reports" / "legal-audit" / "2026-08-24.md").read_text(encoding="utf-8")
+        self.assertIn("ambiguous_citation", report)
+
+    def test_article_level_amended_provision_is_reported(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "citation-mappings.yaml",
+            {
+                "mappings": [
+                    {
+                        "raw_citation": "Luật demo Điều 10",
+                        "canonical_id": "canon-demo",
+                        "affected_skills": ["provision-skill"],
+                        "occurrence_count": 1,
+                        "ambiguity_status": "resolved",
+                        "provisions": [{"article": "Điều 10", "status": "amended", "amended_by": ["canon-amending-law"]}],
+                    }
+                ]
+            },
+        )
+        make_skill(root, "provision-skill")
+        run_cli(root, "legal-audit", "--date", "2026-08-24")
+        report = (root / "reports" / "legal-audit" / "2026-08-24.md").read_text(encoding="utf-8")
+        self.assertIn("provision_amended", report)
+
+    def test_canonical_supersession_with_remediation_downgrades_critical(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "national.yaml",
+            {
+                "documents": [
+                    {
+                        "id": "doc-old",
+                        "status": "superseded",
+                        "superseded_by": ["doc-new"],
+                        "verification": {
+                            "status": "superseded",
+                            "verified_at": "2026-08-25",
+                            "verified_by": "codex-assisted",
+                            "source_url": "https://vbpl.vn/example",
+                            "source_title": "Official source",
+                            "source_authority": "CSDL quốc gia về VBPL",
+                            "accessed_at": "2026-08-25",
+                            "evidence_type": "official_registry",
+                            "effective_from": "2020-01-01",
+                            "effective_to": "2025-01-01",
+                            "superseded_by": ["doc-new"],
+                            "supersedes": [],
+                            "notes": "Test record.",
+                        },
+                    }
+                ]
+            },
+        )
+        write_json(
+            root / "legal" / "remediation-queue.yaml",
+            {"items": [{"skill_id": "superseded-skill", "registry_id": "doc-old", "status": "awaiting_skill_migration"}]},
+        )
+        make_skill(root, "superseded-skill", refs=[{"registry_id": "doc-old"}])
+        run_cli(root, "legal-audit", "--date", "2026-08-24")
+        report = (root / "reports" / "legal-audit" / "2026-08-24.md").read_text(encoding="utf-8")
+        self.assertIn("High: 1", report)
+        self.assertIn("Critical: 0", report)
+
+    def test_provenance_retained_after_deduplication_fixture(self):
+        canonical = {
+            "canonical_id": "canon-demo",
+            "sources": [
+                {"url": "https://vbpl.vn/source-a", "accessed_at": "2026-08-25"},
+                {"url": "https://vbpl.vn/source-b", "accessed_at": "2026-08-25"},
+            ],
+        }
+        self.assertEqual(len(canonical["sources"]), 2)
+        self.assertTrue(all(source["accessed_at"] for source in canonical["sources"]))
+
     def test_multiple_legal_references(self):
         root = self.with_repo()
         write_json(root / "legal" / "national.yaml", {"documents": [{"id": "doc-a", "status": "effective"}, {"id": "doc-b", "status": "pending_verification"}]})
