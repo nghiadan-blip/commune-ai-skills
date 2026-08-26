@@ -1,0 +1,27 @@
+{
+  "id": "dieu-hanh-ubnd-xa",
+  "name": "dieu-hanh-ubnd-xa",
+  "version": "0.8.0",
+  "status": "migrated",
+  "scope": {
+    "level": "commune",
+    "domain": "administration"
+  },
+  "risk_level": "high",
+  "dependencies": [],
+  "last_verified": "2026-08-26",
+  "compliance_state": "legacy_needs_migration",
+  "review_state": "pending_review",
+  "source_path": "D:\\1.Skill_dieu_hanh_xa\\skills\\dieu-hanh-ubnd-xa",
+  "domain": "administration",
+  "runtime_status": "guarded",
+  "migration_status": "migrated_batch-02b",
+  "legal_verification_status": "guarded_pending_legal_review",
+  "localization_required": true,
+  "last_reviewed": "2026-08-26",
+  "legacy_source": "reports/migration/legacy-source/batch-02b/dieu-hanh-ubnd-xa",
+  "canonical_path": "skills/administration/dieu-hanh-ubnd-xa",
+  "authority_guard_required": true,
+  "legal_guard_required": true,
+  "migration_notes": "Batch 02B high-risk: do not hard-code Chairperson/UBND authority where legal basis remains unresolved."
+}

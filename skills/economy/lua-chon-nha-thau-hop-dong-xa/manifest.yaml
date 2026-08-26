@@ -1,0 +1,27 @@
+{
+  "id": "lua-chon-nha-thau-hop-dong-xa",
+  "name": "lua-chon-nha-thau-hop-dong-xa",
+  "version": "0.8.0",
+  "status": "migrated",
+  "scope": {
+    "level": "commune",
+    "domain": "economy"
+  },
+  "risk_level": "high",
+  "dependencies": [],
+  "last_verified": "2026-08-26",
+  "compliance_state": "legacy_needs_migration",
+  "review_state": "pending_review",
+  "source_path": "D:\\1.Skill_dieu_hanh_xa\\skills\\lua-chon-nha-thau-hop-dong-xa",
+  "domain": "economy",
+  "runtime_status": "guarded",
+  "migration_status": "migrated_batch-02b",
+  "legal_verification_status": "guarded_pending_legal_review",
+  "localization_required": true,
+  "last_reviewed": "2026-08-26",
+  "legacy_source": "reports/migration/legacy-source/batch-02b/lua-chon-nha-thau-hop-dong-xa",
+  "canonical_path": "skills/economy/lua-chon-nha-thau-hop-dong-xa",
+  "authority_guard_required": true,
+  "legal_guard_required": true,
+  "migration_notes": "Batch 02B high-risk: do not assume commune authority over all procurement approval or contractor selection."
+}

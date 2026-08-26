@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {
+      "id": "dan-toc-ton-giao-xa-normal-guarded-answer",
+      "input": "A normal domain workflow request.",
+      "expected": ["check references", "check authority", "return guard status"],
+      "must_not": ["treat pending legal basis as verified"]
+    }
+  ],
+  "status": "migrated_v0.8"
+}

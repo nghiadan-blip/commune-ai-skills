@@ -1,0 +1,129 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-b-nh-d-ng-gi-i-1609e4ad7a",
+      "raw_citation": "Luật Bình đẳng giới",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-b-nh-d-ng-gi-i-1609e4ad7a"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-h-n-nh-n-gia-d-nh-c-m-t-o-h-n-4c6ca2e4ef",
+      "raw_citation": "luật Hôn nhân gia đình (cấm tảo hôn",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-h-n-nh-n-gia-d-nh-c-m-t-o-h-n-4c6ca2e4ef"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-t-n-ng-ng-0351bff2c3",
+      "raw_citation": "Luật Tín ngưỡng",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-t-n-ng-ng-0351bff2c3"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-144-2021-nd-cp-065518cce6",
+      "raw_citation": "NĐ 144/2021/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-nd-144-2021-nd-cp-065518cce6"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-59-2024-nd-cp-db8f8ca9d6",
+      "raw_citation": "NĐ 59/2024/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-nd-59-2024-nd-cp-db8f8ca9d6"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-qd-1719-qd-ttg-bef240ef4f",
+      "raw_citation": "QĐ 1719/QĐ-TTg",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-qd-1719-qd-ttg-bef240ef4f"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    }
+  ],
+  "migration": {
+    "version": "0.8.0",
+    "provenance_required": true,
+    "probable_identity_policy": "do_not_rewrite_raw_citation"
+  }
+}

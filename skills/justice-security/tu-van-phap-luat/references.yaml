@@ -1,0 +1,3061 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-an-ninh-m-ng-2018-s-a-b-i-116-2025-85e7e9329c",
+      "raw_citation": "Luật An ninh mạng 2018** (sửa bởi 116/2025)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-lu-t-an-ninh-m-ng-2018-s-a-b-i-116-2025-85e7e9329c"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-ban-h-nh-vbqppl-2025-c-hi-u-l-c-01-07-2025-1ac59f85ee",
+      "raw_citation": "Luật Ban hành VBQPPL 2025 (có hiệu lực 01/07/2025)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/legal-system.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/legal-system.md"
+        ],
+        "registry_id": "pending-lu-t-ban-h-nh-vbqppl-2025-c-hi-u-l-c-01-07-2025-1ac59f85ee"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-ban-h-nh-vbqppl-2025-f7074d6044",
+      "raw_citation": "Luật Ban hành VBQPPL 2025)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-ban-h-nh-vbqppl-2025-f7074d6044"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-bhxh-2024-41-2024-qh15-hl-01-07-2025-br-ngh-d-nh-75-2024-nd-cp-di-u-ch-nh-l-ng-680e2c06ba",
+      "raw_citation": "Luật BHXH 2024** (41/2024/QH15 - HL 01/07/2025)<br>- *Nghị định 75/2024/NĐ-CP:* Điều chỉnh lương",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-lu-t-bhxh-2024-41-2024-qh15-hl-01-07-2025-br-ngh-d-nh-75-2024-nd-cp-di-u-ch-nh-l-ng-680e2c06ba"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-bvmt-2020-c-n-c-c-p-gi-y-ph-p-m-i-tr-ng-7f0e7ec4f8",
+      "raw_citation": "Luật BVMT 2020:* Căn cứ cấp Giấy phép môi trường",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-lu-t-bvmt-2020-c-n-c-c-p-gi-y-ph-p-m-i-tr-ng-7f0e7ec4f8"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-b-o-v-m-i-tr-ng-2020-79f85ea273",
+      "raw_citation": "Luật Bảo vệ môi trường 2020)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-lu-t-b-o-v-m-i-tr-ng-2020-79f85ea273"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-chuy-n-ng-nh-n-o-kh-c-kh-ng-vd-tranh-ch-p-lao-d-ng-c-li-n-d-i-bhxh-4d946c3209",
+      "raw_citation": "luật chuyên ngành nào khác không?\" (VD: Tranh chấp lao động có liên đới BHXH?)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-chuy-n-ng-nh-n-o-kh-c-kh-ng-vd-tranh-ch-p-lao-d-ng-c-li-n-d-i-bhxh-4d946c3209"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-chuy-n-d-i-s-2025-148-2025-qh15-6da2726ed6",
+      "raw_citation": "Luật Chuyển đổi số 2025** (148/2025/QH15)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-lu-t-chuy-n-d-i-s-2025-148-2025-qh15-6da2726ed6"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-ch-quy-d-nh-khung-0162c52daf",
+      "raw_citation": "Luật chỉ quy định khung",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-ch-quy-d-nh-khung-0162c52daf"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-c-ng-ch-ng-2014-s-a-b-i-137-2025-9b75af0d00",
+      "raw_citation": "Luật Công chứng 2014** (sửa bởi 137/2025)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-lu-t-c-ng-ch-ng-2014-s-a-b-i-137-2025-9b75af0d00"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-c-ng-ngh-h-t-ng-m-i-3b89e6356c",
+      "raw_citation": "Luật Công nghệ & Hạ tầng Mới",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-lu-t-c-ng-ngh-h-t-ng-m-i-3b89e6356c"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-c-ng-l-c-4eec4395f5",
+      "raw_citation": "luật cùng lúc\"",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-c-ng-l-c-4eec4395f5"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-c-ng-l-c-e802431d84",
+      "raw_citation": "luật cùng lúc)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-c-ng-l-c-e802431d84"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-c-sai-66cb2ba86b",
+      "raw_citation": "luật cũ = sai",
+      "occurrences": 1,
+      "source_files": [
+        "resources/citation-format.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/citation-format.md"
+        ],
+        "registry_id": "pending-lu-t-c-sai-66cb2ba86b"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-doanh-nghi-p-2020-nd-168-2025-5641e043cf",
+      "raw_citation": "Luật Doanh nghiệp 2020 & NĐ 168/2025)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-lu-t-doanh-nghi-p-2020-nd-168-2025-5641e043cf"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-doanh-nghi-p-2020-s-a-b-i-76-2025-br-ngh-d-nh-168-2025-nd-cp-h-s-974f1897f1",
+      "raw_citation": "Luật Doanh nghiệp 2020** (sửa bởi 76/2025)<br>- *Nghị định 168/2025/NĐ-CP:* Hồ sơ",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-lu-t-doanh-nghi-p-2020-s-a-b-i-76-2025-br-ngh-d-nh-168-2025-nd-cp-h-s-974f1897f1"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-doanh-nghi-p-2020-thanh-l-t-i-s-n-5647ae2c49",
+      "raw_citation": "Luật Doanh nghiệp 2020:* Thanh lý tài sản",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-lu-t-doanh-nghi-p-2020-thanh-l-t-i-s-n-5647ae2c49"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-doanh-nghi-p-hi-n-h-nh-497643d0f8",
+      "raw_citation": "Luật Doanh nghiệp hiện hành",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-lu-t-doanh-nghi-p-hi-n-h-nh-497643d0f8"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-n-s-2015-ngh-d-nh-21-2021-nd-cp-9b6a4102c1",
+      "raw_citation": "luật Dân sự 2015** & *Nghị định 21/2021/NĐ-CP*",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-lu-t-d-n-s-2015-ngh-d-nh-21-2021-nd-cp-9b6a4102c1"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-n-s-2015-ch-ng-xx-n-l-cb8d3afb05",
+      "raw_citation": "luật Dân sự 2015** (Chương XX) + Án lệ",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-lu-t-d-n-s-2015-ch-ng-xx-n-l-cb8d3afb05"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-n-s-2015-nguy-n-t-c-t-do-giao-k-t-3f452e0237",
+      "raw_citation": "luật Dân sự 2015** (Nguyên tắc tự do giao kết)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-lu-t-d-n-s-2015-nguy-n-t-c-t-do-giao-k-t-3f452e0237"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-li-u-2024-60-2024-qh15-hl-01-07-2025-4d902c7e12",
+      "raw_citation": "Luật Dữ liệu 2024** (60/2024/QH15 - HL 01/07/2025)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-lu-t-d-li-u-2024-60-2024-qh15-hl-01-07-2025-4d902c7e12"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-g-c-786de20a38",
+      "raw_citation": "Luật gốc",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-g-c-786de20a38"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-g-c-nd-tt-333a3310cb",
+      "raw_citation": "Luật gốc + NĐ/TT)",
+      "occurrences": 11,
+      "source_files": [
+        "resources/domains/01-dan-su.md",
+        "resources/domains/02-hinh-su-hanh-chinh.md",
+        "resources/domains/03-doanh-nghiep-lao-dong.md",
+        "resources/domains/04-dat-dai-xay-dung.md",
+        "resources/domains/05-thue-tai-chinh.md",
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md",
+          "resources/domains/02-hinh-su-hanh-chinh.md",
+          "resources/domains/03-doanh-nghiep-lao-dong.md",
+          "resources/domains/04-dat-dai-xay-dung.md",
+          "resources/domains/05-thue-tai-chinh.md",
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-lu-t-g-c-nd-tt-333a3310cb"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-hngd-2014-b-lu-t-ttds-2015-9d7e58b166",
+      "raw_citation": "Luật HNGĐ 2014 & Bộ luật TTDS 2015)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-lu-t-hngd-2014-b-lu-t-ttds-2015-9d7e58b166"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-ho-n-to-n-kh-c-7b059b2836",
+      "raw_citation": "Luật hoàn toàn khác",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-ho-n-to-n-kh-c-7b059b2836"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-h-t-ch-2014-br-ngh-d-nh-123-2015-nd-cp-th-t-c-d-ng-k-k-t-h-n-0c08a112fc",
+      "raw_citation": "Luật Hộ tịch 2014**<br>- *Nghị định 123/2015/NĐ-CP:* Thủ tục đăng ký kết hôn",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-lu-t-h-t-ch-2014-br-ngh-d-nh-123-2015-nd-cp-th-t-c-d-ng-k-k-t-h-n-0c08a112fc"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-khi-u-n-i-2011-nd-155-2026-nd-cp-6356615e77",
+      "raw_citation": "Luật Khiếu nại 2011 & NĐ 155/2026/NĐ-CP)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-khi-u-n-i-2011-nd-155-2026-nd-cp-6356615e77"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-kh-ng-k-m-s-hi-u-c67427f9f1",
+      "raw_citation": "luật không kèm số hiệu",
+      "occurrences": 1,
+      "source_files": [
+        "resources/search-sources.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/search-sources.md"
+        ],
+        "registry_id": "pending-lu-t-kh-ng-k-m-s-hi-u-c67427f9f1"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-kinh-doanh-bds-2023-lu-t-nh-2023-br-ngh-d-nh-96-2024-nd-cp-chi-ti-t-lu-t-k-e91881ec3b",
+      "raw_citation": "Luật Kinh doanh BĐS 2023** & **Luật Nhà ở 2023**<br>- *Nghị định 96/2024/NĐ-CP:* Chi tiết Luật K",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-lu-t-kinh-doanh-bds-2023-lu-t-nh-2023-br-ngh-d-nh-96-2024-nd-cp-chi-ti-t-lu-t-k-e91881ec3b"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-lao-d-ng-2019-br-ngh-d-nh-145-2020-nd-cp-h-nh-th-c-hdld-622e99f9cf",
+      "raw_citation": "luật Lao động 2019**<br>- *Nghị định 145/2020/NĐ-CP:* Hình thức HĐLĐ",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-lu-t-lao-d-ng-2019-br-ngh-d-nh-145-2020-nd-cp-h-nh-th-c-hdld-622e99f9cf"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-lao-d-ng-2019-br-ngh-d-nh-145-2020-nd-cp-quy-d-nh-v-th-i-gian-th-vi-c-1b4895af4c",
+      "raw_citation": "luật Lao động 2019**<br>- *Nghị định 145/2020/NĐ-CP:* Quy định về thời gian thử việc",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-lu-t-lao-d-ng-2019-br-ngh-d-nh-145-2020-nd-cp-quy-d-nh-v-th-i-gian-th-vi-c-1b4895af4c"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-lao-d-ng-2019-br-di-u-70-nd-145-2020-nd-cp-1-x-c-minh-2-th-ng-b-o-3-ti-n-h-nh-efd8c986ff",
+      "raw_citation": "luật Lao động 2019**<br>- *Điều 70 NĐ 145/2020/NĐ-CP:* (1) Xác minh (2) Thông báo (3) Tiến hành",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-lu-t-lao-d-ng-2019-br-di-u-70-nd-145-2020-nd-cp-1-x-c-minh-2-th-ng-b-o-3-ti-n-h-nh-efd8c986ff"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-nh-21d9beb0e6",
+      "raw_citation": "Luật Nhà ở",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-lu-t-nh-21d9beb0e6"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-nh-2023-br-ngh-d-nh-98-2024-nd-cp-s-a-b-i-54-2026-c-i-t-o-a478ef3ac1",
+      "raw_citation": "Luật Nhà ở 2023**<br>- *Nghị định 98/2024/NĐ-CP* (sửa bởi 54/2026): Cải tạo",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-lu-t-nh-2023-br-ngh-d-nh-98-2024-nd-cp-s-a-b-i-54-2026-c-i-t-o-a478ef3ac1"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-n-o-b-s-a-151c5f5eeb",
+      "raw_citation": "Luật nào bị sửa",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-n-o-b-s-a-151c5f5eeb"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-n-y-c-hi-u-l-c-5f2fe71e7b",
+      "raw_citation": "Luật này có hiệu lực",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-n-y-c-hi-u-l-c-5f2fe71e7b"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-n-y-c-hi-u-l-c-th-c-hi-n-theo-h-p-d-ng-d-k-1812d8a7bc",
+      "raw_citation": "Luật này có hiệu lực → thực hiện theo hợp đồng đã ký\"",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-n-y-c-hi-u-l-c-th-c-hi-n-theo-h-p-d-ng-d-k-1812d8a7bc"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-n-y-c-hi-u-l-c-ti-p-t-c-th-c-hi-n-theo-quy-d-nh-t-i-th-i-di-m-ph-duy-t-c72d3405ec",
+      "raw_citation": "Luật này có hiệu lực → tiếp tục thực hiện theo quy định tại thời điểm phê duyệt\"",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-n-y-c-hi-u-l-c-ti-p-t-c-th-c-hi-n-theo-quy-d-nh-t-i-th-i-di-m-ph-duy-t-c72d3405ec"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-n-y-c-nd-tt-n-o-h-ng-d-n-chi-ti-t-kh-ng-a35e65efe3",
+      "raw_citation": "Luật này có NĐ/TT nào hướng dẫn chi tiết không?\"",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-n-y-c-nd-tt-n-o-h-ng-d-n-chi-ti-t-kh-ng-a35e65efe3"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-ph-c-h-i-e2fae53fee",
+      "raw_citation": "Luật Phục hồi",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-lu-t-ph-c-h-i-e2fae53fee"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-quy-ho-ch-dt-nt-ab247dd87f",
+      "raw_citation": "Luật Quy hoạch ĐT&NT",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-lu-t-quy-ho-ch-dt-nt-ab247dd87f"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-quy-d-nh-th-n-o-5200c63972",
+      "raw_citation": "luật quy định thế nào'",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-quy-d-nh-th-n-o-5200c63972"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-qu-n-l-thu-lu-t-thanh-tra-9589fa925a",
+      "raw_citation": "Luật Quản lý Thuế & Luật Thanh tra",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-qu-n-l-thu-lu-t-thanh-tra-9589fa925a"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-qu-n-l-thu-2019-thay-b-i-lu-t-108-2025-hl-01-07-2026-br-ngh-d-nh-126-2020-nd-cp-42d2c58cdf",
+      "raw_citation": "Luật Quản lý Thuế 2019** (thay bởi Luật 108/2025 HL 01/07/2026)<br>- *Nghị định 126/2020/NĐ-CP*",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-qu-n-l-thu-2019-thay-b-i-lu-t-108-2025-hl-01-07-2026-br-ngh-d-nh-126-2020-nd-cp-42d2c58cdf"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-qu-n-l-thu-2019-br-ngh-d-nh-254-2026-nd-cp-d-ng-k-d4ee3d8988",
+      "raw_citation": "Luật Quản lý Thuế 2019**<br>- *Nghị định 254/2026/NĐ-CP:* Đăng ký",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-qu-n-l-thu-2019-br-ngh-d-nh-254-2026-nd-cp-d-ng-k-d4ee3d8988"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-shtt-nd-65-2023-nd-cp-23a6f75de0",
+      "raw_citation": "Luật SHTT & NĐ 65/2023/NĐ-CP)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-lu-t-shtt-nd-65-2023-nd-cp-23a6f75de0"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-s-ho-c-c-quan-c-th-m-quy-n-27f709cdf2",
+      "raw_citation": "luật sư hoặc cơ quan có thẩm quyền",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-s-ho-c-c-quan-c-th-m-quy-n-27f709cdf2"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-s-chuy-n-gia-d64f9c8d45",
+      "raw_citation": "luật sư/chuyên gia",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-s-chuy-n-gia-d64f9c8d45"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-s-xx-yyyy-qhzz-ng-y-8a5fb1d7fa",
+      "raw_citation": "Luật số xx/yyyy/QHzz ngày",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-s-xx-yyyy-qhzz-ng-y-8a5fb1d7fa"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-s-a-nhi-u-lu-t-vd-lu-t-90-2025-qh15-s-a-8-lu-t-0d84808548",
+      "raw_citation": "Luật sửa nhiều luật (VD: Luật 90/2025/QH15 sửa 8 luật)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-s-a-nhi-u-lu-t-vd-lu-t-90-2025-qh15-s-a-8-lu-t-0d84808548"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-thi-h-nh-n-d-n-s-ced01bcd84",
+      "raw_citation": "Luật Thi hành án dân sự)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-lu-t-thi-h-nh-n-d-n-s-ced01bcd84"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-thi-h-nh-n-h-nh-s-2019-7cc69fc6b8",
+      "raw_citation": "Luật Thi hành án Hình sự 2019**",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-thi-h-nh-n-h-nh-s-2019-7cc69fc6b8"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-thu-gtgt-2024-nd-181-2025-nd-cp-32f9320337",
+      "raw_citation": "Luật Thuế GTGT 2024 & NĐ 181/2025/NĐ-CP)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-thu-gtgt-2024-nd-181-2025-nd-cp-32f9320337"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-thu-xnk-2016-br-ngh-d-nh-134-2016-nd-cp-chi-ti-t-lu-t-thu-xnk-886a5c1706",
+      "raw_citation": "Luật Thuế XNK 2016**<br>- *Nghị định 134/2016/NĐ-CP:* Chi tiết Luật Thuế XNK",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-thu-xnk-2016-br-ngh-d-nh-134-2016-nd-cp-chi-ti-t-lu-t-thu-xnk-886a5c1706"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-th-ng-i-s-d-ng-lao-d-ng-906fbb9aa8",
+      "raw_citation": "luật thì người sử dụng lao động [",
+      "occurrences": 1,
+      "source_files": [
+        "resources/citation-format.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/citation-format.md"
+        ],
+        "registry_id": "pending-lu-t-th-ng-i-s-d-ng-lao-d-ng-906fbb9aa8"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-tr-tu-nh-n-t-o-2025-134-2025-qh15-d1d715dffc",
+      "raw_citation": "Luật Trí tuệ nhân tạo 2025** (134/2025/QH15)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-lu-t-tr-tu-nh-n-t-o-2025-134-2025-qh15-d1d715dffc"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-ttds-2015-3cea0d6ff4",
+      "raw_citation": "luật TTDS 2015)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-lu-t-ttds-2015-3cea0d6ff4"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-ttds-2015-tr-nh-t-th-l-c413a1d4df",
+      "raw_citation": "luật TTDS 2015:* Trình tự thụ lý",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-lu-t-ttds-2015-tr-nh-t-th-l-c413a1d4df"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-ttds-2015-tr-nh-t-tranh-t-ng-0bc8f1ff90",
+      "raw_citation": "luật TTDS 2015:* Trình tự tranh tụng",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-lu-t-ttds-2015-tr-nh-t-tranh-t-ng-0bc8f1ff90"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-tths-2015-s-a-b-i-99-2025-a3bd97e7bc",
+      "raw_citation": "luật TTHS 2015 - sửa bởi 99/2025)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-tths-2015-s-a-b-i-99-2025-a3bd97e7bc"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-tths-2015-b-n-k-t-lu-n-di-u-tra-ca-b-n-c-o-tr-ng-vks-23da67b1ef",
+      "raw_citation": "luật TTHS 2015:* Bản kết luận điều tra (CA) → Bản Cáo trạng (VKS)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-tths-2015-b-n-k-t-lu-n-di-u-tra-ca-b-n-c-o-tr-ng-vks-23da67b1ef"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-tths-2015-b-t-503512688c",
+      "raw_citation": "luật TTHS 2015:* Bắt",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-tths-2015-b-t-503512688c"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-tths-2015-l-y-l-i-khai-82e8e3df99",
+      "raw_citation": "luật TTHS 2015:* Lấy lời khai",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-tths-2015-l-y-l-i-khai-82e8e3df99"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-tths-2015-s-th-m-63f0ed5981",
+      "raw_citation": "luật TTHS 2015:* Sơ thẩm",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-tths-2015-s-th-m-63f0ed5981"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-tths-2015-th-m-quy-n-f120df1f0a",
+      "raw_citation": "luật TTHS 2015:* Thẩm quyền",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-tths-2015-th-m-quy-n-f120df1f0a"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-t-c-o-2018-nd-156-2026-nd-cp-1d0dae3576",
+      "raw_citation": "Luật Tố cáo 2018 & NĐ 156/2026/NĐ-CP)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-t-c-o-2018-nd-156-2026-nd-cp-1d0dae3576"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-vi-t-nam-2285903e34",
+      "raw_citation": "Luật Việt Nam",
+      "occurrences": 1,
+      "source_files": [
+        "resources/legal-system.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/legal-system.md"
+        ],
+        "registry_id": "pending-lu-t-vi-t-nam-2285903e34"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-vi-t-nam-fb5a215fc8",
+      "raw_citation": "Luật Việt Nam**",
+      "occurrences": 1,
+      "source_files": [
+        "resources/search-sources.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/search-sources.md"
+        ],
+        "registry_id": "pending-lu-t-vi-t-nam-fb5a215fc8"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-vn-tham-chi-u-nhanh-fe4736fff9",
+      "raw_citation": "luật VN (Tham chiếu nhanh)",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-vn-tham-chi-u-nhanh-fe4736fff9"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-vn-b-n-ghi-r-i-r-c-af6761720c",
+      "raw_citation": "luật VN = bản ghi rời rạc",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-vn-b-n-ghi-r-i-r-c-af6761720c"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-xlvphc-2012-br-ngh-d-nh-118-2021-nd-cp-th-i-h-n-l-p-24123ca9c5",
+      "raw_citation": "Luật XLVPHC 2012**<br>- *Nghị định 118/2021/NĐ-CP:* Thời hạn lập",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-xlvphc-2012-br-ngh-d-nh-118-2021-nd-cp-th-i-h-n-l-p-24123ca9c5"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-xlvphc-lu-t-d-t-dai-2024-br-ngh-d-nh-123-2024-nd-cp-s-a-b-i-281-2026-x-ph-617a4d4800",
+      "raw_citation": "Luật XLVPHC** & **Luật Đất đai 2024**<br>- *Nghị định 123/2024/NĐ-CP* (sửa bởi 281/2026): Xử phạ",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-lu-t-xlvphc-lu-t-d-t-dai-2024-br-ngh-d-nh-123-2024-nd-cp-s-a-b-i-281-2026-x-ph-617a4d4800"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-x-y-d-ng-2025-hl-01-07-2026-8639d577ce",
+      "raw_citation": "Luật Xây dựng 2025 - HL 01/07/2026)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-lu-t-x-y-d-ng-2025-hl-01-07-2026-8639d577ce"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-di-n-l-c-2024-61-2024-qh15-hl-01-02-2025-br-ngh-d-nh-56-2025-nd-cp-quy-ho-ch-a83c855725",
+      "raw_citation": "Luật Điện lực 2024** (61/2024/QH15 - HL 01/02/2025)<br>- *Nghị định 56/2025/NĐ-CP:* Quy hoạch",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-lu-t-di-n-l-c-2024-61-2024-qh15-hl-01-02-2025-br-ngh-d-nh-56-2025-nd-cp-quy-ho-ch-a83c855725"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-d687204b90",
+      "raw_citation": "Luật Đất đai",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-lu-t-d-t-dai-d687204b90"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-chuy-n-ng-nh-blds-chung-v-quy-n-s-d-ng-d-t-b443e3e1a6",
+      "raw_citation": "Luật Đất đai (chuyên ngành) > BLDS (chung) về quyền sử dụng đất",
+      "occurrences": 1,
+      "source_files": [
+        "resources/legal-system.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/legal-system.md"
+        ],
+        "registry_id": "pending-lu-t-d-t-dai-chuy-n-ng-nh-blds-chung-v-quy-n-s-d-ng-d-t-b443e3e1a6"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-2013-vb-c-3e14d29232",
+      "raw_citation": "Luật Đất đai 2013 (VB cũ)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-d-t-dai-2013-vb-c-3e14d29232"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-2024-31-2024-qh15-80d569afe1",
+      "raw_citation": "Luật Đất đai 2024 (31/2024/QH15)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": "canon-law-31-2024-qh-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "identity_status": "confirmed",
+      "document_status": "effective",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-d-t-dai-2024-31-2024-qh15-80d569afe1"
+      },
+      "migration_guard": "verified_reference_guarded_by_registry"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-2024-c-hi-u-l-c-01-08-2024-c428c992c4",
+      "raw_citation": "Luật Đất đai 2024 có hiệu lực 01/08/2024",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-d-t-dai-2024-c-hi-u-l-c-01-08-2024-c428c992c4"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-2024-aafa1ce001",
+      "raw_citation": "Luật Đất đai 2024)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-lu-t-d-t-dai-2024-aafa1ce001"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-t-dai-2024-lu-t-quy-ho-ch-dt-nt-2024-br-ngh-d-nh-102-2024-nd-cp-chi-ti-t-th-46d34b3d0f",
+      "raw_citation": "Luật Đất đai 2024** & **Luật Quy hoạch ĐT&NT 2024**<br>- *Nghị định 102/2024/NĐ-CP:* Chi tiết th",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-lu-t-d-t-dai-2024-lu-t-quy-ho-ch-dt-nt-2024-br-ngh-d-nh-102-2024-nd-cp-chi-ti-t-th-46d34b3d0f"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-u-th-u-2023-103746d649",
+      "raw_citation": "Luật Đấu thầu 2023)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-d-u-th-u-2023-103746d649"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-u-th-u-2023-c-c-ph-ng-ph-p-d-nh-gi-gi-th-p-nh-t-db37cac01e",
+      "raw_citation": "Luật Đấu thầu 2023:* Các phương pháp đánh giá (Giá thấp nhất",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-lu-t-d-u-th-u-2023-c-c-ph-ng-ph-p-d-nh-gi-gi-th-p-nh-t-db37cac01e"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-u-t-143-2025-br-ngh-d-nh-31-2021-nd-cp-tr-nh-t-xin-ch-p-thu-n-ch-tr-ng-56084eebbe",
+      "raw_citation": "Luật Đầu tư 143/2025**<br>- *Nghị định 31/2021/NĐ-CP:* Trình tự xin Chấp thuận chủ trương",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-lu-t-d-u-t-143-2025-br-ngh-d-nh-31-2021-nd-cp-tr-nh-t-xin-ch-p-thu-n-ch-tr-ng-56084eebbe"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-u-t-61-2020-qh14-g-c-3393c1fb71",
+      "raw_citation": "Luật Đầu tư 61/2020/QH14 (gốc)",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-lu-t-d-u-t-61-2020-qh14-g-c-3393c1fb71"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-quy-t-02-b7dc90aec2",
+      "raw_citation": "Nghị quyết 02",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-ngh-quy-t-02-b7dc90aec2"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-quy-t-04-710cd8902f",
+      "raw_citation": "Nghị quyết 04",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-ngh-quy-t-04-710cd8902f"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-quy-t-326-3d4971c16f",
+      "raw_citation": "Nghị quyết 326",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-ngh-quy-t-326-3d4971c16f"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-06-2021-nd-cp-8d12580f33",
+      "raw_citation": "Nghị định 06/2021/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-06-2021-nd-cp-8d12580f33"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-08-2015-5cd4df8c6f",
+      "raw_citation": "Nghị định 08/2015",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-08-2015-5cd4df8c6f"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-08-2022-nd-cp-0cef2f3198",
+      "raw_citation": "Nghị định 08/2022/NĐ-CP",
+      "occurrences": 3,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-08-2022-nd-cp-0cef2f3198"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-101-2024-nd-cp-57f275386a",
+      "raw_citation": "Nghị định 101/2024/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-101-2024-nd-cp-57f275386a"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-102-2024-nd-cp-74d43d0549",
+      "raw_citation": "Nghị định 102/2024/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-102-2024-nd-cp-74d43d0549"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-103-2024-nd-cp-23b5234fb0",
+      "raw_citation": "Nghị định 103/2024/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-103-2024-nd-cp-23b5234fb0"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-118-2021-nd-cp-2e8a039b84",
+      "raw_citation": "Nghị định 118/2021/NĐ-CP",
+      "occurrences": 3,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-118-2021-nd-cp-2e8a039b84"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-123-2015-nd-cp-068bd4d682",
+      "raw_citation": "Nghị định 123/2015/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-123-2015-nd-cp-068bd4d682"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-123-2020-19785fde0f",
+      "raw_citation": "Nghị định 123/2020",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-123-2020-19785fde0f"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-123-2024-nd-cp-a56eaef9de",
+      "raw_citation": "Nghị định 123/2024/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-123-2024-nd-cp-a56eaef9de"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-126-2014-nd-cp-f0d85ccfd6",
+      "raw_citation": "Nghị định 126/2014/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-126-2014-nd-cp-f0d85ccfd6"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-126-2020-nd-cp-f86d0b5e17",
+      "raw_citation": "Nghị định 126/2020/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-126-2020-nd-cp-f86d0b5e17"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-13-2023-nd-cp-5e407a6afa",
+      "raw_citation": "Nghị định 13/2023/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-13-2023-nd-cp-5e407a6afa"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-134-2016-nd-cp-c274df638d",
+      "raw_citation": "Nghị định 134/2016/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-134-2016-nd-cp-c274df638d"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-145-2020-nd-cp-3f9ce5ac3f",
+      "raw_citation": "Nghị định 145/2020/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-145-2020-nd-cp-3f9ce5ac3f"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-155-2026-nd-cp-45e9d1a243",
+      "raw_citation": "Nghị định 155/2026/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-155-2026-nd-cp-45e9d1a243"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-156-2026-nd-cp-cbbbd471f8",
+      "raw_citation": "Nghị định 156/2026/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-156-2026-nd-cp-cbbbd471f8"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-16-2022-nd-cp-5d91bfce48",
+      "raw_citation": "Nghị định 16/2022/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-16-2022-nd-cp-5d91bfce48"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-168-2025-nd-cp-1b397b8254",
+      "raw_citation": "Nghị định 168/2025/NĐ-CP",
+      "occurrences": 3,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-168-2025-nd-cp-1b397b8254"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-178-2025-nd-cp-bd94aea078",
+      "raw_citation": "Nghị định 178/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-178-2025-nd-cp-bd94aea078"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-206-2026-nd-cp-d9b702413d",
+      "raw_citation": "Nghị định 206/2026/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-206-2026-nd-cp-d9b702413d"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-21-2021-nd-cp-110022fac2",
+      "raw_citation": "Nghị định 21/2021/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-21-2021-nd-cp-110022fac2"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-214-2025-nd-cp-56df730b11",
+      "raw_citation": "Nghị định 214/2025/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-214-2025-nd-cp-56df730b11"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-217-2026-nd-cp-7b6e7250c0",
+      "raw_citation": "Nghị định 217/2026/NĐ-CP",
+      "occurrences": 4,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-217-2026-nd-cp-7b6e7250c0"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-254-2026-nd-cp-e611fc10ba",
+      "raw_citation": "Nghị định 254/2026/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-254-2026-nd-cp-e611fc10ba"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-296-2025-nd-cp-c9257d7c7d",
+      "raw_citation": "Nghị định 296/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-296-2025-nd-cp-c9257d7c7d"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-31-2021-nd-cp-02811ef80e",
+      "raw_citation": "Nghị định 31/2021/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-31-2021-nd-cp-02811ef80e"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-45-2022-nd-cp-73c413ab4e",
+      "raw_citation": "Nghị định 45/2022/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-45-2022-nd-cp-73c413ab4e"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-56-2025-nd-cp-0443ec03c2",
+      "raw_citation": "Nghị định 56/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-56-2025-nd-cp-0443ec03c2"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-57-2025-nd-cp-053de828a0",
+      "raw_citation": "Nghị định 57/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-57-2025-nd-cp-053de828a0"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-61-2025-nd-cp-fbae3a6725",
+      "raw_citation": "Nghị định 61/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-61-2025-nd-cp-fbae3a6725"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-65-2023-nd-cp-eda8c2cabf",
+      "raw_citation": "Nghị định 65/2023/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-65-2023-nd-cp-eda8c2cabf"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-75-2024-nd-cp-8f819735b4",
+      "raw_citation": "Nghị định 75/2024/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-75-2024-nd-cp-8f819735b4"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-88-2024-nd-cp-1ed4ab47ab",
+      "raw_citation": "Nghị định 88/2024/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-88-2024-nd-cp-1ed4ab47ab"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-95-2024-nd-cp-7a56ddd6bd",
+      "raw_citation": "Nghị định 95/2024/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-95-2024-nd-cp-7a56ddd6bd"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-96-2024-nd-cp-9854d1a484",
+      "raw_citation": "Nghị định 96/2024/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-96-2024-nd-cp-9854d1a484"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-98-2024-nd-cp-bb396811da",
+      "raw_citation": "Nghị định 98/2024/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-98-2024-nd-cp-bb396811da"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-99-2013-nd-cp-add798a330",
+      "raw_citation": "Nghị định 99/2013/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-99-2013-nd-cp-add798a330"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-99-2022-nd-cp-9f83c296a3",
+      "raw_citation": "Nghị định 99/2022/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/01-dan-su.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/01-dan-su.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-99-2022-nd-cp-9f83c296a3"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-101-2024-963310a284",
+      "raw_citation": "NĐ 101/2024",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "identity_status": "confirmed",
+      "document_status": "partially_effective",
+      "provision_status": "unknown",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-nd-101-2024-963310a284"
+      },
+      "migration_guard": "document_partially_effective_requires_guard; provision_unknown_requires_review"
+    },
+    {
+      "registry_id": "pending-nd-102-2024-nd-cp-74536d5d48",
+      "raw_citation": "NĐ 102/2024/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "identity_status": "confirmed",
+      "document_status": "partially_effective",
+      "provision_status": "unknown",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-nd-102-2024-nd-cp-74536d5d48"
+      },
+      "migration_guard": "document_partially_effective_requires_guard; provision_unknown_requires_review"
+    },
+    {
+      "registry_id": "pending-nd-145-2020-nd-cp-c4dacfa29b",
+      "raw_citation": "NĐ 145/2020/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "resources/citation-format.md",
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/citation-format.md",
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-nd-145-2020-nd-cp-c4dacfa29b"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-15-2021-57f37ce230",
+      "raw_citation": "NĐ 15/2021",
+      "occurrences": 1,
+      "source_files": [
+        "resources/legal-system.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/legal-system.md"
+        ],
+        "registry_id": "pending-nd-15-2021-57f37ce230"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-155-2026-nd-cp-340c3dad85",
+      "raw_citation": "NĐ 155/2026/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-nd-155-2026-nd-cp-340c3dad85"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-156-2026-nd-cp-008306ffba",
+      "raw_citation": "NĐ 156/2026/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-nd-156-2026-nd-cp-008306ffba"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-166-157905b12d",
+      "raw_citation": "NĐ 166",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/02-hinh-su-hanh-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "ambiguous",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/02-hinh-su-hanh-chinh.md"
+        ],
+        "registry_id": "pending-nd-166-157905b12d"
+      },
+      "migration_guard": "ambiguous_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-167-2025-nd-cp-260b70c229",
+      "raw_citation": "NĐ 167/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-nd-167-2025-nd-cp-260b70c229"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-168-2025-b1ec95a1ac",
+      "raw_citation": "NĐ 168/2025",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-nd-168-2025-b1ec95a1ac"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-175-2024-925e7fcdea",
+      "raw_citation": "NĐ 175/2024",
+      "occurrences": 1,
+      "source_files": [
+        "resources/legal-system.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/legal-system.md"
+        ],
+        "registry_id": "pending-nd-175-2024-925e7fcdea"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-181-2025-4a9e3b0e0d",
+      "raw_citation": "NĐ 181/2025",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-nd-181-2025-4a9e3b0e0d"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-181-2025-nd-cp-95012fcb8d",
+      "raw_citation": "NĐ 181/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-nd-181-2025-nd-cp-95012fcb8d"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-253-2026-2dbbeacf6e",
+      "raw_citation": "NĐ 253/2026",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-nd-253-2026-2dbbeacf6e"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-320-2025-66c811b61c",
+      "raw_citation": "NĐ 320/2025",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-nd-320-2025-66c811b61c"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-373-2025-0af38d8372",
+      "raw_citation": "NĐ 373/2025",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-nd-373-2025-0af38d8372"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-49-2026-bd37c240cf",
+      "raw_citation": "NĐ 49/2026",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-nd-49-2026-bd37c240cf"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-65-2023-nd-cp-722420cddc",
+      "raw_citation": "NĐ 65/2023/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/06-chuyen-nganh-khac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/06-chuyen-nganh-khac.md"
+        ],
+        "registry_id": "pending-nd-65-2023-nd-cp-722420cddc"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-71-2024-5fb4711931",
+      "raw_citation": "NĐ 71/2024",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-nd-71-2024-5fb4711931"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-88-2024-54180f9d27",
+      "raw_citation": "NĐ 88/2024",
+      "occurrences": 1,
+      "source_files": [
+        "resources/cross-reference-guide.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/cross-reference-guide.md"
+        ],
+        "registry_id": "pending-nd-88-2024-54180f9d27"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-th-ng-t-06-2024-tt-bkhdt-0a3e777e4f",
+      "raw_citation": "Thông tư 06/2024/TT-BKHĐT",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/05-thue-tai-chinh.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/05-thue-tai-chinh.md"
+        ],
+        "registry_id": "pending-th-ng-t-06-2024-tt-bkhdt-0a3e777e4f"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-th-ng-t-10-2024-tt-btnmt-1c389aaf87",
+      "raw_citation": "Thông tư 10/2024/TT-BTNMT",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-th-ng-t-10-2024-tt-btnmt-1c389aaf87"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-th-ng-t-105-2020-tt-btc-f3010e2cca",
+      "raw_citation": "Thông tư 105/2020/TT-BTC",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/03-doanh-nghiep-lao-dong.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/03-doanh-nghiep-lao-dong.md"
+        ],
+        "registry_id": "pending-th-ng-t-105-2020-tt-btc-f3010e2cca"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-th-ng-t-36-2026-tt-bxd-2f7bcf769f",
+      "raw_citation": "Thông tư 36/2026/TT-BXD",
+      "occurrences": 1,
+      "source_files": [
+        "resources/domains/04-dat-dai-xay-dung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/domains/04-dat-dai-xay-dung.md"
+        ],
+        "registry_id": "pending-th-ng-t-36-2026-tt-bxd-2f7bcf769f"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-tt-10-2021-tt-bxd-6341f51c16",
+      "raw_citation": "TT 10/2021/TT-BXD",
+      "occurrences": 1,
+      "source_files": [
+        "resources/citation-format.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "resources/citation-format.md"
+        ],
+        "registry_id": "pending-tt-10-2021-tt-bxd-6341f51c16"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    }
+  ],
+  "migration": {
+    "version": "0.8.0",
+    "provenance_required": true,
+    "probable_identity_policy": "do_not_rewrite_raw_citation"
+  }
+}

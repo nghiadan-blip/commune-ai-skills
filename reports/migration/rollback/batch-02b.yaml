@@ -1,0 +1,112 @@
+{
+  "batch_id": "batch-02b",
+  "created_at": "2026-08-26T13:26:53+07:00",
+  "items": [
+    {
+      "skill_id": "dieu-hanh-ubnd-xa",
+      "source_path": "skills/unclassified/dieu-hanh-ubnd-xa",
+      "target_path": "skills/administration/dieu-hanh-ubnd-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-02b/dieu-hanh-ubnd-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "1be8dc8977a6765a1286abda5804fb19bf3dfd9aadcf7ca2ff7d595f6b468dfb",
+        "manifest.yaml": "b540714165f6c1d16ffc26a25fe45d6ad3cf3d354d61b1d4ff08a50fbd639db9",
+        "references/mau-bien-ban-phien-hop.md": "c175737c817fe0a549e8c1527b71102ca12a7db41d126f277c4eebe4ee4430bf",
+        "references/mau-bieu-va-quy-trinh-bo-sung.md": "3fd77ab6c8cddd17daa9437589aa78a021b25af879bb9a24a532d7238e177f33",
+        "references/mau-chuong-trinh-cong-tac.md": "8ddefd25c465cba61a73a2d2eb6998d8001c4e0eefc0c94e0c062b1040f8b423",
+        "references/mau-thong-bao-ket-luan.md": "c9455c2d4705d6df34b4d6777ac02b0a4d97ef81ddcb3664e9bc45a53f875c96",
+        "references.yaml": "3d97aef0ff2971ac6af974a12ea28f1fed0945dca661d12e81c2b8b8d21819f3",
+        "SKILL.md": "626e165c076e51af7e493f7d1ef658f3e89564deff228623fbd0156adb7ee17f",
+        "tests/authority.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/edge-cases.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/normal.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a"
+      }
+    },
+    {
+      "skill_id": "quan-he-cap-tren-ubnd-xa",
+      "source_path": "skills/unclassified/quan-he-cap-tren-ubnd-xa",
+      "target_path": "skills/administration/quan-he-cap-tren-ubnd-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-02b/quan-he-cap-tren-ubnd-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "1be8dc8977a6765a1286abda5804fb19bf3dfd9aadcf7ca2ff7d595f6b468dfb",
+        "manifest.yaml": "42ca3c8e711542cfc69832a2c5587faccca46d72b4fbd5b819d37099120f389e",
+        "references/mau-van-ban-gui-tinh.md": "40c4de2b9d6cc69b95ed55550275142aafc09e1cefa8acda49cbee2258b97b6c",
+        "references.yaml": "1eb7bef9acc18a1472d2103073c7b56abbf459175fc6e6a4d87ef0e82f5fb2c5",
+        "SKILL.md": "331c055a809e6b4bc3c16fcc0ced0337a658c869943b00049ec63dbae23aa6cd",
+        "tests/authority.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/edge-cases.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/normal.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a"
+      }
+    },
+    {
+      "skill_id": "lua-chon-nha-thau-hop-dong-xa",
+      "source_path": "skills/unclassified/lua-chon-nha-thau-hop-dong-xa",
+      "target_path": "skills/economy/lua-chon-nha-thau-hop-dong-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-02b/lua-chon-nha-thau-hop-dong-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "1be8dc8977a6765a1286abda5804fb19bf3dfd9aadcf7ca2ff7d595f6b468dfb",
+        "manifest.yaml": "7768f9efe90ca611d99e3f30901b853e45e77b437d152b02c665e437557a899c",
+        "references.yaml": "6c5a24dd370167cae54c7a8c2429eb06613a2725d88479db71f8832365fe8d54",
+        "SKILL.md": "3b12bd9f1fd86ce59270c707bd7505dbfb400bc2d8bff157825281c11ea8c2fe",
+        "tests/authority.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/edge-cases.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/normal.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a"
+      }
+    },
+    {
+      "skill_id": "tu-van-phap-luat",
+      "source_path": "skills/unclassified/tu-van-phap-luat",
+      "target_path": "skills/justice-security/tu-van-phap-luat",
+      "legacy_path": "reports/migration/legacy-source/batch-02b/tu-van-phap-luat",
+      "legacy_checksums": {
+        "CHANGELOG.md": "1be8dc8977a6765a1286abda5804fb19bf3dfd9aadcf7ca2ff7d595f6b468dfb",
+        "manifest.yaml": "3a6275eb60428d88a3a9506b7a6d7cdfcbfaa1e7d52030c89ee4aa3c2bc87544",
+        "references.yaml": "905a2bb9ef40cdaf647a9670087ba6ad6872f3ab69c160b87ae7d87af48754c1",
+        "resources/citation-format.md": "2d6e3eab591172b00895dee8971c68a9a62273bef071e0533e728fb72e88c838",
+        "resources/cross-reference-guide.md": "d6b84795898ddffe90fa565e3e9ab04d0e7ed3f8e8d7e6274b67bf5cb2956104",
+        "resources/domains/01-dan-su.md": "e3c1f7878ddb87481f75dc9559f26e7e1235aeb2f52998594326ffa0c3e47d5c",
+        "resources/domains/02-hinh-su-hanh-chinh.md": "0e993a102ac70549164e81e5d5264abad42743194b04222ae1f243226fb5cbc8",
+        "resources/domains/03-doanh-nghiep-lao-dong.md": "530ec978a3dbfefaa51ba97e172405f040670cc5da30e8a25283fa3b5a354c00",
+        "resources/domains/04-dat-dai-xay-dung.md": "efb8ad1c3ad954aa1ce882a6201e9a4ee215a047e6c7e4660ef1343f84851960",
+        "resources/domains/05-thue-tai-chinh.md": "6cc35ee9271be116d6f875dbd2a0f99ab986b91ebce8edbfeff4c1563ba0ee19",
+        "resources/domains/06-chuyen-nganh-khac.md": "f8e7ce50c17efe2ac3851366761e90088c2f3b8b5b7dce193a2097142a1fc7ca",
+        "resources/legal-system.md": "e9641d16b7ccde5aaa0dd43c56db2146850f99507faacf733b4b968f8426e5b5",
+        "resources/search-sources.md": "556254301820b3da2dd0abc181a450540e340dc5ad0d06d8b5110e637c3828a7",
+        "SKILL.md": "ef26ac55b5cac1e9349815e95db04061f45b6e542a19f1b82125e64e577c7033",
+        "tests/authority.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/edge-cases.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/normal.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a"
+      }
+    },
+    {
+      "skill_id": "phong-chong-te-nan-xa-hoi-xa",
+      "source_path": "skills/unclassified/phong-chong-te-nan-xa-hoi-xa",
+      "target_path": "skills/justice-security/phong-chong-te-nan-xa-hoi-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-02b/phong-chong-te-nan-xa-hoi-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "1be8dc8977a6765a1286abda5804fb19bf3dfd9aadcf7ca2ff7d595f6b468dfb",
+        "manifest.yaml": "447aa5c94ebeaee193fd4a210623cab511f8d9788a451985cecd5028e382ffeb",
+        "references.yaml": "f593f51f4abd4a7f6b91b5e878a4ba3f5f53ffd783f0dcc09d2894be2cebdaa4",
+        "SKILL.md": "c91f613d31c4fc4bdc8d8d76c5c23a3f0145ec09b38761439c3f6fb60362a80d",
+        "tests/authority.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/edge-cases.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/normal.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a"
+      }
+    },
+    {
+      "skill_id": "dan-toc-ton-giao-xa",
+      "source_path": "skills/unclassified/dan-toc-ton-giao-xa",
+      "target_path": "skills/social/dan-toc-ton-giao-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-02b/dan-toc-ton-giao-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "1be8dc8977a6765a1286abda5804fb19bf3dfd9aadcf7ca2ff7d595f6b468dfb",
+        "manifest.yaml": "2b71d72dca8e1a6729355d93215680be72a42bbee3861d220b28bb707f4e3174",
+        "references.yaml": "687f1f5b8b8dfe667ee34b93babd263572e3a71e262b21c01581357c6c79dcfa",
+        "SKILL.md": "09a47ee2d6f3ca6a6432a96f15bf8659a4445327cf5d5bdeffc1b9ab73895745",
+        "tests/authority.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/edge-cases.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/normal.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a"
+      }
+    }
+  ],
+  "note": "Rollback affects migration files and registry only; legal evidence files are not removed."
+}

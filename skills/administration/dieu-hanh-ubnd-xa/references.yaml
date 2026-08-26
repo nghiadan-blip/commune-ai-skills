@@ -1,0 +1,597 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-cv-4168-bnv-cqdp-34d90be300",
+      "raw_citation": "CV 4168/BNV-CQĐP",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-cv-4168-bnv-cqdp-34d90be300"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-cv-9270-725fe474f8",
+      "raw_citation": "CV 9270",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "ambiguous",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-cv-9270-725fe474f8"
+      },
+      "migration_guard": "ambiguous_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-h-nh-ch-nh-85275359cd",
+      "raw_citation": "LUẬT HÀNH CHÍNH",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-lu-t-h-nh-ch-nh-85275359cd"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-h-nh-ch-nh-7238ea5f61",
+      "raw_citation": "luật hành chính",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-h-nh-ch-nh-7238ea5f61"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-quy-d-nh-kh-ng-d-c-y-quy-n-a9f77ba17f",
+      "raw_citation": "luật quy định không được ủy quyền)",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-lu-t-quy-d-nh-kh-ng-d-c-y-quy-n-a9f77ba17f"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-tccqdp-s-72-2025-qh15-06214e226f",
+      "raw_citation": "Luật TCCQĐP số 72/2025/QH15",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-tccqdp-s-72-2025-qh15-06214e226f"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-v-tr-c-ubnd-t-nh-v-k-t-qu-th-c-hi-n-fb58321499",
+      "raw_citation": "luật và trước UBND tỉnh về kết quả thực hiện",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "ambiguous",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-lu-t-v-tr-c-ubnd-t-nh-v-k-t-qu-th-c-hi-n-fb58321499"
+      },
+      "migration_guard": "ambiguous_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-v-n-th-4b7afc69de",
+      "raw_citation": "luật văn thư",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bien-ban-phien-hop.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bien-ban-phien-hop.md"
+        ],
+        "registry_id": "pending-lu-t-v-n-th-4b7afc69de"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-v-l-nh-v-c-d-c-ph-n-c-ng-8a934bbecb",
+      "raw_citation": "luật về lĩnh vực được phân công",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-lu-t-v-l-nh-v-c-d-c-ph-n-c-ng-8a934bbecb"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-lu-t-d-u-t-c-ng-2024-th-m-quy-n-kh-c-e4fb50de96",
+      "raw_citation": "Luật Đầu tư công 2024 (thẩm quyền khác)",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-lu-t-d-u-t-c-ng-2024-th-m-quy-n-kh-c-e4fb50de96"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-d-nh-30-2020-nd-cp-df5e01fe86",
+      "raw_citation": "Nghị định 30/2020/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-thong-bao-ket-luan.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": "canon-decree-30-2020-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "identity_status": "confirmed",
+      "document_status": "effective",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-thong-bao-ket-luan.md"
+        ],
+        "registry_id": "pending-ngh-d-nh-30-2020-nd-cp-df5e01fe86"
+      },
+      "migration_guard": "verified_reference_guarded_by_registry"
+    },
+    {
+      "registry_id": "pending-nq-12-7a5775d166",
+      "raw_citation": "NQ 12",
+      "occurrences": 2,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "ambiguous",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-nq-12-7a5775d166"
+      },
+      "migration_guard": "ambiguous_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nq-12-2025-6b05f5768c",
+      "raw_citation": "NQ 12/2025",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "ambiguous",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-nq-12-2025-6b05f5768c"
+      },
+      "migration_guard": "ambiguous_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nq-12-2025-nq-hdnd-87eedb20bf",
+      "raw_citation": "NQ 12/2025/NQ-HĐND",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-nq-12-2025-nq-hdnd-87eedb20bf"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-120-2025-ae0f6ec5d6",
+      "raw_citation": "NĐ 120/2025",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-nd-120-2025-ae0f6ec5d6"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-129-2025-040441a0ef",
+      "raw_citation": "NĐ 129/2025",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-nd-129-2025-040441a0ef"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-140-2025-37adf7e46f",
+      "raw_citation": "NĐ 140/2025",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-nd-140-2025-37adf7e46f"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-141-2025-40163c94e8",
+      "raw_citation": "NĐ 141/2025",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-nd-141-2025-40163c94e8"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-142-2025-436026f884",
+      "raw_citation": "NĐ 142/2025",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-nd-142-2025-436026f884"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-147-2025-427aafc889",
+      "raw_citation": "NĐ 147/2025",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-nd-147-2025-427aafc889"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-150-2025-80ddeef0e3",
+      "raw_citation": "NĐ 150/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-nd-150-2025-80ddeef0e3"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-150-2025-nd-cp-f954731013",
+      "raw_citation": "NĐ 150/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-nd-150-2025-nd-cp-f954731013"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-30-2020-88acd0108a",
+      "raw_citation": "NĐ 30/2020",
+      "occurrences": 2,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md",
+        "references/mau-thong-bao-ket-luan.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": "canon-decree-30-2020-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "identity_status": "confirmed",
+      "document_status": "effective",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md",
+          "references/mau-thong-bao-ket-luan.md"
+        ],
+        "registry_id": "pending-nd-30-2020-88acd0108a"
+      },
+      "migration_guard": "verified_reference_guarded_by_registry"
+    },
+    {
+      "registry_id": "pending-nd-30-2020-nd-cp-2806371c7d",
+      "raw_citation": "NĐ 30/2020/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md",
+        "references/mau-thong-bao-ket-luan.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": "canon-decree-30-2020-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "identity_status": "confirmed",
+      "document_status": "effective",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md",
+          "references/mau-thong-bao-ket-luan.md"
+        ],
+        "registry_id": "pending-nd-30-2020-nd-cp-2806371c7d"
+      },
+      "migration_guard": "verified_reference_guarded_by_registry"
+    },
+    {
+      "registry_id": "pending-nd-315-2025-d4fe5c3dfe",
+      "raw_citation": "NĐ 315/2025",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-nd-315-2025-d4fe5c3dfe"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-315-2025-nd-cp-63eb4ab38a",
+      "raw_citation": "NĐ 315/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-nd-315-2025-nd-cp-63eb4ab38a"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-quy-t-d-nh-210-qd-ubnd-57c677d3d3",
+      "raw_citation": "Quyết định 210/QĐ-UBND",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "ambiguous",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-quy-t-d-nh-210-qd-ubnd-57c677d3d3"
+      },
+      "migration_guard": "ambiguous_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-qd-210-qd-ubnd-7f7bfc0bda",
+      "raw_citation": "QĐ 210/QĐ-UBND",
+      "occurrences": 3,
+      "source_files": [
+        "references/mau-bien-ban-phien-hop.md",
+        "references/mau-bieu-va-quy-trinh-bo-sung.md",
+        "references/mau-chuong-trinh-cong-tac.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "ambiguous",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bien-ban-phien-hop.md",
+          "references/mau-bieu-va-quy-trinh-bo-sung.md",
+          "references/mau-chuong-trinh-cong-tac.md"
+        ],
+        "registry_id": "pending-qd-210-qd-ubnd-7f7bfc0bda"
+      },
+      "migration_guard": "ambiguous_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-tt-09-2025-tt-bnv-73d7457fea",
+      "raw_citation": "TT 09/2025/TT-BNV",
+      "occurrences": 1,
+      "source_files": [
+        "references/mau-bieu-va-quy-trinh-bo-sung.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "references/mau-bieu-va-quy-trinh-bo-sung.md"
+        ],
+        "registry_id": "pending-tt-09-2025-tt-bnv-73d7457fea"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    }
+  ],
+  "migration": {
+    "version": "0.8.0",
+    "provenance_required": true,
+    "probable_identity_policy": "do_not_rewrite_raw_citation"
+  }
+}
