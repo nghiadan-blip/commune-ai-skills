@@ -1,0 +1,10 @@
+{
+  "id": "nghia-lam",
+  "name": "Xã Nghĩa Lâm",
+  "province": "Nghệ An",
+  "status": "migration_profile_placeholder",
+  "notes": [
+    "Created to hold locality-specific data classified during P0 migration.",
+    "No mechanical replacement from skill content was performed in this batch."
+  ]
+}

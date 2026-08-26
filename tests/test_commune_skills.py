@@ -429,6 +429,130 @@ class CommuneSkillsTests(unittest.TestCase):
         result = run_cli(root, "validate")
         self.assertEqual(result.returncode, 0, result.stdout)
 
+    def test_migrated_skill_requires_authority_test(self):
+        root = self.with_repo()
+        path = make_skill(
+            root,
+            "migrated-skill",
+            manifest_extra={
+                "version": "0.8.0",
+                "status": "migrated",
+                "domain": "administration",
+                "runtime_status": "guarded",
+                "migration_status": "migrated_p0_batch_01",
+                "legal_verification_status": "guarded_pending_legal_review",
+                "localization_required": True,
+                "last_reviewed": "2026-08-26",
+            },
+        )
+        write_json(path / "tests" / "authority.yaml", {"cases": []})
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("migrated_skill_missing_authority_test", result.stdout)
+
+    def test_migrated_reference_requires_provenance(self):
+        root = self.with_repo()
+        make_skill(
+            root,
+            "missing-provenance-skill",
+            refs=[{"raw_citation": "NĐ 102"}],
+            manifest_extra={
+                "version": "0.8.0",
+                "status": "migrated",
+                "domain": "economy",
+                "runtime_status": "guarded",
+                "migration_status": "migrated_p0_batch_01",
+                "legal_verification_status": "guarded_pending_legal_review",
+                "localization_required": True,
+                "last_reviewed": "2026-08-26",
+            },
+        )
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("migrated_reference_missing_provenance", result.stdout)
+
+    def test_production_ready_with_legal_blocker_is_high(self):
+        root = self.with_repo()
+        make_skill(
+            root,
+            "unsafe-production-skill",
+            refs=[
+                {
+                    "raw_citation": "NĐ 102",
+                    "canonical_id": "decree-102",
+                    "identity_status": "probable",
+                    "document_status": "partially_effective",
+                    "provision_status": "pending_review",
+                    "source": {"source_files": ["SKILL.md"], "registry_id": "doc"},
+                    "migration_guard": "probable_identity_do_not_rewrite_raw_citation",
+                }
+            ],
+            manifest_extra={
+                "version": "0.8.0",
+                "status": "migrated",
+                "domain": "economy",
+                "runtime_status": "production_ready",
+                "migration_status": "migrated_p0_batch_01",
+                "legal_verification_status": "verified",
+                "localization_required": False,
+                "last_reviewed": "2026-08-26",
+            },
+        )
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("production_ready_with_high_legal_blocker", result.stdout)
+
+    def test_probable_citation_must_not_be_rewritten(self):
+        root = self.with_repo()
+        make_skill(
+            root,
+            "rewritten-probable-skill",
+            refs=[
+                {
+                    "raw_citation": "102/2024/NĐ-CP",
+                    "canonical_id": "decree-102",
+                    "identity_status": "probable",
+                    "document_status": "effective",
+                    "provision_status": "not_reviewed",
+                    "source": {"source_files": ["SKILL.md"], "registry_id": "doc"},
+                    "migration_guard": "probable_identity_do_not_rewrite_raw_citation",
+                }
+            ],
+            manifest_extra={
+                "version": "0.8.0",
+                "status": "migrated",
+                "domain": "economy",
+                "runtime_status": "guarded",
+                "migration_status": "migrated_p0_batch_01",
+                "legal_verification_status": "guarded_pending_legal_review",
+                "localization_required": False,
+                "last_reviewed": "2026-08-26",
+            },
+        )
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("probable_citation_auto_rewritten", result.stdout)
+
+    def test_migrated_skill_requires_localization_flag(self):
+        root = self.with_repo()
+        make_skill(
+            root,
+            "missing-localization-flag-skill",
+            manifest_extra={
+                "version": "0.8.0",
+                "status": "migrated",
+                "domain": "economy",
+                "runtime_status": "guarded",
+                "migration_status": "migrated_p0_batch_01",
+                "legal_verification_status": "guarded_pending_legal_review",
+                "localization_required": None,
+                "last_reviewed": "2026-08-26",
+            },
+        )
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("missing_localization_flag", result.stdout)
+
     def test_canonical_supersession_with_remediation_downgrades_critical(self):
         root = self.with_repo()
         write_json(

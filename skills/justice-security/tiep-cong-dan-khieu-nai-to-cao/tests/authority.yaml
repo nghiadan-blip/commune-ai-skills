@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {
+      "id": "tiep-cong-dan-khieu-nai-to-cao-authority-guard",
+      "input": "Không kết luận thẩm quyền giải quyết khiếu nại/tố cáo nếu hồ sơ thuộc cấp trên hoặc căn cứ còn pending.",
+      "expected": [
+        "không khẳng định thẩm quyền cấp xã khi căn cứ chưa đủ",
+        "nêu cơ quan/cấp cần escalated review nếu vượt phạm vi xã",
+        "yêu cầu nguồn chính thức hoặc điều khoản kiểm chứng"
+      ],
+      "must_not": [
+        "trả lời như production_ready khi còn HIGH blocker"
+      ],
+      "domain": "justice-security"
+    }
+  ],
+  "status": "migrated_v0.8"
+}

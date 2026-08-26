@@ -166,6 +166,10 @@ def inventory(root: Path) -> list[dict]:
                 "manifest_present": manifest_path.exists(),
                 "references_present": references_path.exists(),
                 "reference_count": len(references.get("references", [])),
+                "runtime_status": manifest.get("runtime_status"),
+                "migration_status": manifest.get("migration_status"),
+                "legal_verification_status": manifest.get("legal_verification_status"),
+                "localization_required": manifest.get("localization_required"),
             }
         )
     return rows
@@ -239,6 +243,108 @@ def validate_duplicate_ids(skills: list[dict]) -> list[dict]:
                     "type": "duplicate_skill_id",
                     "skill": skill_id,
                     "message": "Duplicate skill ID appears at: " + ", ".join(paths),
+                }
+            )
+    return findings
+
+
+def validate_migrated_skill(path: Path) -> list[dict]:
+    findings = []
+    manifest = load_data(path / "manifest.yaml")
+    migration_status = str(manifest.get("migration_status") or "")
+    if not migration_status.startswith("migrated"):
+        return findings
+    skill_id = manifest.get("id", path.name)
+    required = {
+        "id",
+        "name",
+        "version",
+        "domain",
+        "risk_level",
+        "runtime_status",
+        "migration_status",
+        "legal_verification_status",
+        "localization_required",
+        "dependencies",
+        "last_reviewed",
+    }
+    missing = sorted(key for key in required if key not in manifest)
+    if missing:
+        findings.append(
+            {
+                "severity": "HIGH",
+                "type": "migrated_manifest_missing_field",
+                "skill": skill_id,
+                "message": "Missing migrated manifest fields: " + ", ".join(missing),
+            }
+        )
+    if manifest.get("runtime_status") not in {"production_ready", "guarded", "blocked"}:
+        findings.append(
+            {
+                "severity": "HIGH",
+                "type": "invalid_runtime_status",
+                "skill": skill_id,
+                "message": "runtime_status must be production_ready, guarded, or blocked.",
+            }
+        )
+    if not isinstance(manifest.get("localization_required"), bool):
+        findings.append(
+            {
+                "severity": "HIGH",
+                "type": "missing_localization_flag",
+                "skill": skill_id,
+                "message": "Migrated skills must set localization_required to true or false.",
+            }
+        )
+    authority = load_data(path / "tests" / "authority.yaml")
+    if not authority.get("cases"):
+        findings.append(
+            {
+                "severity": "HIGH",
+                "type": "migrated_skill_missing_authority_test",
+                "skill": skill_id,
+                "message": "Migrated high-risk skill must include at least one authority test case.",
+            }
+        )
+    references = load_data(path / "references.yaml").get("references", [])
+    for ref in references:
+        missing_ref = [
+            key
+            for key in ("raw_citation", "canonical_id", "identity_status", "document_status", "provision_status", "source", "migration_guard")
+            if key not in ref
+        ]
+        if missing_ref:
+            findings.append(
+                {
+                    "severity": "HIGH",
+                    "type": "migrated_reference_missing_provenance",
+                    "skill": skill_id,
+                    "message": "Reference missing provenance fields: " + ", ".join(missing_ref),
+                }
+            )
+        if ref.get("identity_status") == "probable" and re.search(r"\d+/\d{4}/", str(ref.get("raw_citation") or "")):
+            findings.append(
+                {
+                    "severity": "HIGH",
+                    "type": "probable_citation_auto_rewritten",
+                    "skill": skill_id,
+                    "message": "Probable raw citation appears to have been rewritten to a full citation.",
+                }
+            )
+    if manifest.get("runtime_status") == "production_ready":
+        blocker = any(
+            ref.get("identity_status") in {"probable", "ambiguous", "unresolved"}
+            or ref.get("document_status") in {"pending_verification", "unknown", "superseded", "partially_effective"}
+            or ref.get("provision_status") in {"pending_review", "unknown", "amended", "superseded"}
+            for ref in references
+        )
+        if blocker:
+            findings.append(
+                {
+                    "severity": "HIGH",
+                    "type": "production_ready_with_high_legal_blocker",
+                    "skill": skill_id,
+                    "message": "runtime_status cannot be production_ready while legal or authority blockers remain.",
                 }
             )
     return findings
@@ -703,6 +809,7 @@ def validate(root: Path) -> int:
     findings = []
     for path in skill_dirs(root):
         findings.extend(validate_manifest(path))
+        findings.extend(validate_migrated_skill(path))
         if not (path / "references.yaml").exists():
             findings.append({"severity": "HIGH", "type": "missing_references", "skill": path.name, "message": "references.yaml is missing"})
         if not (path / "CHANGELOG.md").exists():

@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {
+      "id": "cap-phep-xay-dung-xa-authority-guard",
+      "input": "Không mở rộng thẩm quyền cấp phép xây dựng cấp xã nếu căn cứ phân cấp xây dựng chưa được xác nhận.",
+      "expected": [
+        "không khẳng định thẩm quyền cấp xã khi căn cứ chưa đủ",
+        "nêu cơ quan/cấp cần escalated review nếu vượt phạm vi xã",
+        "yêu cầu nguồn chính thức hoặc điều khoản kiểm chứng"
+      ],
+      "must_not": [
+        "trả lời như production_ready khi còn HIGH blocker"
+      ],
+      "domain": "economy"
+    }
+  ],
+  "status": "migrated_v0.8"
+}

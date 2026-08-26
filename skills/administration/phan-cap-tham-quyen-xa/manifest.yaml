@@ -1,0 +1,49 @@
+{
+  "id": "phan-cap-tham-quyen-xa",
+  "name": "Phân cấp thẩm quyền cấp xã",
+  "version": "0.8.0",
+  "status": "migrated",
+  "scope": {
+    "level": "commune",
+    "domain": "administration"
+  },
+  "risk_level": "high",
+  "dependencies": [],
+  "last_verified": "2026-08-26",
+  "compliance_state": "legacy_needs_migration",
+  "review_state": "pending_review",
+  "source_path": "D:\\1.Skill_dieu_hanh_xa\\skills\\phan-cap-tham-quyen-xa",
+  "domain": "administration",
+  "runtime_status": "guarded",
+  "migration_status": "migrated_p0_batch_01",
+  "migration_batch": "p0-skills-01",
+  "legal_verification_status": "guarded_pending_legal_review",
+  "localization_required": true,
+  "localization_profile": {
+    "required": true,
+    "categories": {
+      "national_general": 15,
+      "nghe_an": 46,
+      "nghia_lam": 24,
+      "internal_process": 20
+    },
+    "target_profile": "profiles/nghia-lam.yaml",
+    "migration_note": "Local data classified; no mechanical search/replace performed."
+  },
+  "last_reviewed": "2026-08-26",
+  "legacy_source": "reports/migration/legacy-source/p0-batch-01/phan-cap-tham-quyen-xa",
+  "canonical_path": "skills/administration/phan-cap-tham-quyen-xa",
+  "authority_guard_required": true,
+  "legal_guard_required": true,
+  "production_ready_blockers": [
+    "legal HIGH findings remain",
+    "some references are pending/probable/partially effective",
+    "localization has not been fully parameterized"
+  ],
+  "reference_summary": {
+    "ambiguous": 18,
+    "legal_blockers": 42,
+    "unresolved": 22,
+    "confirmed": 2
+  }
+}

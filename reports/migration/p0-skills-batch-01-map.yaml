@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-08-26T12:40:59+07:00",
+  "items": [
+    {
+      "skill_id": "phan-cap-tham-quyen-xa",
+      "legacy_source": "reports/migration/legacy-source/p0-batch-01/phan-cap-tham-quyen-xa",
+      "canonical_skill": "skills/administration/phan-cap-tham-quyen-xa",
+      "runtime_status": "guarded"
+    },
+    {
+      "skill_id": "dat-dai-xa",
+      "legacy_source": "reports/migration/legacy-source/p0-batch-01/dat-dai-xa",
+      "canonical_skill": "skills/economy/dat-dai-xa",
+      "runtime_status": "guarded"
+    },
+    {
+      "skill_id": "cap-giay-chung-nhan-qsd-dat",
+      "legacy_source": "reports/migration/legacy-source/p0-batch-01/cap-giay-chung-nhan-qsd-dat",
+      "canonical_skill": "skills/economy/cap-giay-chung-nhan-qsd-dat",
+      "runtime_status": "guarded"
+    },
+    {
+      "skill_id": "cap-phep-xay-dung-xa",
+      "legacy_source": "reports/migration/legacy-source/p0-batch-01/cap-phep-xay-dung-xa",
+      "canonical_skill": "skills/economy/cap-phep-xay-dung-xa",
+      "runtime_status": "guarded"
+    },
+    {
+      "skill_id": "tiep-cong-dan-khieu-nai-to-cao",
+      "legacy_source": "reports/migration/legacy-source/p0-batch-01/tiep-cong-dan-khieu-nai-to-cao",
+      "canonical_skill": "skills/justice-security/tiep-cong-dan-khieu-nai-to-cao",
+      "runtime_status": "guarded"
+    },
+    {
+      "skill_id": "tai-chinh-ngan-sach-xa",
+      "legacy_source": "reports/migration/legacy-source/p0-batch-01/tai-chinh-ngan-sach-xa",
+      "canonical_skill": "skills/economy/tai-chinh-ngan-sach-xa",
+      "runtime_status": "guarded"
+    },
+    {
+      "skill_id": "dau-tu-cong-xa",
+      "legacy_source": "reports/migration/legacy-source/p0-batch-01/dau-tu-cong-xa",
+      "canonical_skill": "skills/economy/dau-tu-cong-xa",
+      "runtime_status": "guarded"
+    },
+    {
+      "skill_id": "tham-dinh-van-ban-ubnd-xa",
+      "legacy_source": "reports/migration/legacy-source/p0-batch-01/tham-dinh-van-ban-ubnd-xa",
+      "canonical_skill": "skills/administration/tham-dinh-van-ban-ubnd-xa",
+      "runtime_status": "guarded"
+    },
+    {
+      "skill_id": "quan-ly-can-bo-cong-chuc-xa",
+      "legacy_source": "reports/migration/legacy-source/p0-batch-01/quan-ly-can-bo-cong-chuc-xa",
+      "canonical_skill": "skills/administration/quan-ly-can-bo-cong-chuc-xa",
+      "runtime_status": "guarded"
+    },
+    {
+      "skill_id": "quan-ly-khoang-san-nghia-lam",
+      "legacy_source": "reports/migration/legacy-source/p0-batch-01/quan-ly-khoang-san-nghia-lam",
+      "canonical_skill": "skills/economy/quan-ly-khoang-san-nghia-lam",
+      "runtime_status": "guarded"
+    }
+  ]
+}

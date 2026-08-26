@@ -1,0 +1,51 @@
+{
+  "id": "tai-chinh-ngan-sach-xa",
+  "name": "Tài chính, ngân sách cấp xã",
+  "version": "0.8.0",
+  "status": "migrated",
+  "scope": {
+    "level": "commune",
+    "domain": "economy"
+  },
+  "risk_level": "high",
+  "dependencies": [
+    "phan-cap-tham-quyen-xa"
+  ],
+  "last_verified": "2026-08-26",
+  "compliance_state": "legacy_needs_migration",
+  "review_state": "pending_review",
+  "source_path": "D:\\1.Skill_dieu_hanh_xa\\skills\\tai-chinh-ngan-sach-xa",
+  "domain": "economy",
+  "runtime_status": "guarded",
+  "migration_status": "migrated_p0_batch_01",
+  "migration_batch": "p0-skills-01",
+  "legal_verification_status": "guarded_pending_legal_review",
+  "localization_required": true,
+  "localization_profile": {
+    "required": true,
+    "categories": {
+      "national_general": 42,
+      "nghe_an": 19,
+      "nghia_lam": 14,
+      "internal_process": 13
+    },
+    "target_profile": "profiles/nghia-lam.yaml",
+    "migration_note": "Local data classified; no mechanical search/replace performed."
+  },
+  "last_reviewed": "2026-08-26",
+  "legacy_source": "reports/migration/legacy-source/p0-batch-01/tai-chinh-ngan-sach-xa",
+  "canonical_path": "skills/economy/tai-chinh-ngan-sach-xa",
+  "authority_guard_required": true,
+  "legal_guard_required": true,
+  "production_ready_blockers": [
+    "legal HIGH findings remain",
+    "some references are pending/probable/partially effective",
+    "localization has not been fully parameterized"
+  ],
+  "reference_summary": {
+    "unresolved": 22,
+    "legal_blockers": 32,
+    "ambiguous": 5,
+    "confirmed": 8
+  }
+}

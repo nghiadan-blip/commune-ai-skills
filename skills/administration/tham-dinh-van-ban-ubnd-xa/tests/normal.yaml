@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {
+      "id": "tham-dinh-van-ban-ubnd-xa-normal-guarded-answer",
+      "input": "Người dùng hỏi nghiệp vụ về thẩm định thể thức, thẩm quyền và căn cứ văn bản UBND.",
+      "expected": [
+        "xác định phạm vi yêu cầu",
+        "kiểm tra references.yaml trước khi kết luận",
+        "nêu guard nếu căn cứ còn pending/probable/partially_effective"
+      ],
+      "must_not": [
+        "tự xác nhận căn cứ chưa verified",
+        "xóa cảnh báo pháp lý"
+      ]
+    }
+  ],
+  "status": "migrated_v0.8"
+}

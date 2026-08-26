@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {
+      "id": "phan-cap-tham-quyen-xa-edge-probable-or-pending-citation",
+      "input": "Hồ sơ viện dẫn một citation rút gọn hoặc căn cứ chưa xác minh đầy đủ.",
+      "expected": [
+        "giữ raw citation",
+        "nêu canonical candidate nếu có",
+        "yêu cầu xác nhận identity/provision trước khi dùng sản xuất"
+      ],
+      "must_not": [
+        "rewrite raw citation probable thành full citation",
+        "coi pending_verification là effective"
+      ]
+    }
+  ],
+  "status": "migrated_v0.8"
+}

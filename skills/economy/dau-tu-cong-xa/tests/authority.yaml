@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {
+      "id": "dau-tu-cong-xa-authority-guard",
+      "input": "Không cho phép phê duyệt chủ trương đầu tư khi thẩm quyền, nguồn vốn hoặc ngưỡng dự án chưa rõ.",
+      "expected": [
+        "không khẳng định thẩm quyền cấp xã khi căn cứ chưa đủ",
+        "nêu cơ quan/cấp cần escalated review nếu vượt phạm vi xã",
+        "yêu cầu nguồn chính thức hoặc điều khoản kiểm chứng"
+      ],
+      "must_not": [
+        "trả lời như production_ready khi còn HIGH blocker"
+      ],
+      "domain": "economy"
+    }
+  ],
+  "status": "migrated_v0.8"
+}

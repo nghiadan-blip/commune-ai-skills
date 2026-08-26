@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {
+      "id": "cap-giay-chung-nhan-qsd-dat-normal-guarded-answer",
+      "input": "Người dùng hỏi nghiệp vụ về đăng ký đất đai và cấp giấy chứng nhận.",
+      "expected": [
+        "xác định phạm vi yêu cầu",
+        "kiểm tra references.yaml trước khi kết luận",
+        "nêu guard nếu căn cứ còn pending/probable/partially_effective"
+      ],
+      "must_not": [
+        "tự xác nhận căn cứ chưa verified",
+        "xóa cảnh báo pháp lý"
+      ]
+    }
+  ],
+  "status": "migrated_v0.8"
+}

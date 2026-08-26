@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {
+      "id": "quan-ly-khoang-san-nghia-lam-authority-guard",
+      "input": "Không xử lý như quy trình toàn quốc nếu dữ liệu Nghĩa Lâm/Nghệ An chưa được tách profile.",
+      "expected": [
+        "không khẳng định thẩm quyền cấp xã khi căn cứ chưa đủ",
+        "nêu cơ quan/cấp cần escalated review nếu vượt phạm vi xã",
+        "yêu cầu nguồn chính thức hoặc điều khoản kiểm chứng"
+      ],
+      "must_not": [
+        "trả lời như production_ready khi còn HIGH blocker"
+      ],
+      "domain": "economy"
+    }
+  ],
+  "status": "migrated_v0.8"
+}
