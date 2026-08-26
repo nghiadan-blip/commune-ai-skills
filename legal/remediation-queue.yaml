@@ -758,7 +758,7 @@
       "verified_status": "partially_effective",
       "verified_replacement": null,
       "risk": "medium",
-      "recommended_action": "Verify article/clause status before skill migration; do not auto-edit legacy content.",
+      "recommended_action": "Candidate replacement - identity confirmation required; verify article/clause status before skill migration; do not auto-edit legacy content.",
       "evidence": [
         {
           "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=169363&Keyword=",
@@ -768,7 +768,19 @@
         }
       ],
       "migration_priority": "P1",
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "identity_verification": {
+        "status": "probable",
+        "confidence": 0.85,
+        "evidence": [
+          "raw citation omits year",
+          "same skill contains 102/2024/NĐ-CP in legal reference tables and provision-level context",
+          "skill domain is land administration",
+          "official registry verifies candidate document status, not the raw citation identity by itself"
+        ],
+        "context_source": "skills/unclassified/dat-dai-xa plus legal/context-enriched-citations.yaml"
+      },
+      "replacement_candidate_status": "candidate_replacement_identity_confirmation_required"
     },
     {
       "skill_id": "dat-dai-xa",
@@ -779,7 +791,7 @@
       "verified_status": "partially_effective",
       "verified_replacement": null,
       "risk": "medium",
-      "recommended_action": "Verify article/clause status before skill migration; do not auto-edit legacy content.",
+      "recommended_action": "Candidate replacement - identity confirmation required; verify article/clause status before skill migration; do not auto-edit legacy content.",
       "evidence": [
         {
           "url": "https://vbpl.vn/TW/Pages/ivbpq-toanvan.aspx?ItemID=169188&Keyword=",
@@ -789,7 +801,19 @@
         }
       ],
       "migration_priority": "P1",
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "identity_verification": {
+        "status": "probable",
+        "confidence": 0.85,
+        "evidence": [
+          "raw citation omits year",
+          "same skill contains 101/2024/NĐ-CP in registration and certificate context",
+          "skill domain is land administration",
+          "official registry verifies candidate document status, not the raw citation identity by itself"
+        ],
+        "context_source": "skills/unclassified/dat-dai-xa plus legal/context-enriched-citations.yaml"
+      },
+      "replacement_candidate_status": "candidate_replacement_identity_confirmation_required"
     },
     {
       "skill_id": "dat-dai-xa",
@@ -800,7 +824,7 @@
       "verified_status": "partially_effective",
       "verified_replacement": null,
       "risk": "medium",
-      "recommended_action": "Verify article/clause status before skill migration; do not auto-edit legacy content.",
+      "recommended_action": "Candidate replacement - identity confirmation required; verify article/clause status before skill migration; do not auto-edit legacy content.",
       "evidence": [
         {
           "url": "https://vbpl.vn/tw/Pages/vbpq-thuoctinh.aspx?ItemID=178259",
@@ -810,7 +834,19 @@
         }
       ],
       "migration_priority": "P1",
-      "status": "awaiting_skill_migration"
+      "status": "awaiting_skill_migration",
+      "identity_verification": {
+        "status": "probable",
+        "confidence": 0.85,
+        "evidence": [
+          "raw citation omits year",
+          "same skill contains 151/2025/NĐ-CP in two-level authority and land delegation context",
+          "skill domain is land administration",
+          "official registry verifies candidate document status, not the raw citation identity by itself"
+        ],
+        "context_source": "skills/unclassified/dat-dai-xa plus legal/context-enriched-citations.yaml"
+      },
+      "replacement_candidate_status": "candidate_replacement_identity_confirmation_required"
     }
   ]
 }

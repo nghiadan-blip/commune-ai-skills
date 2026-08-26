@@ -78,6 +78,40 @@ def verification(item: dict) -> dict:
     }
 
 
+def identity_verification(item: dict) -> dict:
+    return {
+        "status": "probable",
+        "confidence": 0.85,
+        "evidence": [
+            "raw citation omits year",
+            "same skill contains fuller citation forms in land-domain context",
+            "official registry verifies candidate document status, not raw citation identity by itself",
+        ],
+        "context_source": "skills/unclassified/dat-dai-xa plus legal/context-enriched-citations.yaml",
+    }
+
+
+def document_verification(item: dict) -> dict:
+    verified = verification(item)
+    return {
+        "status": item["status"],
+        "source_url": verified["source_url"],
+        "source_title": verified["source_title"],
+        "source_authority": verified["source_authority"],
+        "accessed_at": verified["accessed_at"],
+        "verified_at": verified["verified_at"],
+        "evidence_type": verified["evidence_type"],
+        "effective_from": verified["effective_from"],
+        "effective_to": verified["effective_to"],
+        "superseded_by": verified["superseded_by"],
+        "notes": "Document status verified independently from abbreviated raw citation identity.",
+    }
+
+
+def canonical_candidate(item: dict) -> dict:
+    return {"canonical_id": item["canonical_id"], "document_number": item["document_number"]}
+
+
 def update_national(repo: Path) -> None:
     path = repo / "legal" / "national.yaml"
     data = load(path)
@@ -89,6 +123,9 @@ def update_national(repo: Path) -> None:
         doc["canonical_id"] = selected["canonical_id"]
         doc["document_status"] = selected["status"]
         doc["verification"] = verification(selected)
+        doc["identity_verification"] = identity_verification(selected)
+        doc["canonical_candidate"] = canonical_candidate(selected)
+        doc["document_verification"] = document_verification(selected)
         doc["superseded_by"] = []
         doc["supersedes"] = []
         if selected["status"] == "partially_effective":
@@ -116,8 +153,11 @@ def update_queue(repo: Path) -> list[dict]:
         item["verified_at"] = TODAY
         item["verification"] = verification(selected)
         item["replacement_candidate"] = None
-        item["replacement_candidate_status"] = "not_applicable"
+        item["replacement_candidate_status"] = "candidate_replacement_identity_confirmation_required"
         item["canonical_id"] = selected["canonical_id"]
+        item["identity_verification"] = identity_verification(selected)
+        item["canonical_candidate"] = canonical_candidate(selected)
+        item["document_verification"] = document_verification(selected)
         changed.append(item)
     write(path, data)
     return changed
@@ -131,8 +171,12 @@ def update_mappings(repo: Path) -> None:
         if not selected:
             continue
         mapping["canonical_id"] = selected["canonical_id"]
-        mapping["ambiguity_status"] = "resolved"
+        mapping["ambiguity_status"] = "probable"
+        mapping["identity_verification"] = identity_verification(selected)
+        mapping["canonical_candidate"] = canonical_candidate(selected)
         mapping["document_status"] = selected["status"]
+        mapping["document_verification"] = {"status": selected["status"]}
+        mapping["safe_for_skill_migration"] = "YES - guarded only; preserve warning and do not auto-rewrite raw citation"
         if selected["status"] == "partially_effective":
             mapping["provisions"] = [
                 {
@@ -155,13 +199,20 @@ def update_resolution_queue(repo: Path) -> None:
         for item in data["queues"].get(bucket, []):
             if item["raw_citation"] in selected_raw and item.get("affected_skills") == ["dat-dai-xa"]:
                 item = dict(item)
-                item["status"] = "BATCH_02_VERIFIED"
+                selected_doc = next(doc for doc in SELECTED.values() if doc["raw_citation"] == item["raw_citation"])
+                item["status"] = "IDENTITY_PROBABLE_DOCUMENT_VERIFIED"
                 item["verified_at"] = TODAY
+                item["identity_verification"] = identity_verification(selected_doc)
+                item["canonical_candidate"] = canonical_candidate(selected_doc)
+                item["document_verification"] = {"status": selected_doc["status"]}
+                item["safe_for_skill_migration"] = "YES - guarded only; preserve warning and do not auto-rewrite raw citation"
                 selected.append(item)
             else:
                 kept.append(item)
         data["queues"][bucket] = kept
-    data["queues"]["BATCH_02_VERIFIED"] = selected
+    data["queues"]["IDENTITY_PROBABLE_DOCUMENT_VERIFIED"] = selected
+    data["queues"].setdefault("IDENTITY_CONFIRMED", [])
+    data["queues"].setdefault("IDENTITY_UNRESOLVED", [])
     write(path, data)
 
 
@@ -210,7 +261,9 @@ def update_remediation_and_provisions(repo: Path, changed: list[dict]) -> tuple[
                     "verified_status": "partially_effective",
                     "verified_replacement": None,
                     "risk": "medium",
-                    "recommended_action": "Verify article/clause status before skill migration; do not auto-edit legacy content.",
+                    "recommended_action": "Candidate replacement - identity confirmation required; verify article/clause status before skill migration; do not auto-edit legacy content.",
+                    "identity_verification": identity_verification(selected),
+                    "replacement_candidate_status": "candidate_replacement_identity_confirmation_required",
                     "evidence": [
                         {
                             "url": selected["source_url"],

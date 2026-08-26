@@ -32,7 +32,7 @@
       ],
       "occurrence_count": 24,
       "article_or_clause": null,
-      "ambiguity_status": "resolved",
+      "ambiguity_status": "probable",
       "document_status": "partially_effective",
       "provisions": [
         {
@@ -41,7 +41,26 @@
           "amended_by": [],
           "evidence": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=169363&Keyword="
         }
-      ]
+      ],
+      "identity_verification": {
+        "status": "probable",
+        "confidence": 0.85,
+        "evidence": [
+          "raw citation omits year",
+          "same skill contains 102/2024/NĐ-CP in legal reference tables and provision-level context",
+          "skill domain is land administration",
+          "official registry verifies candidate document status, not the raw citation identity by itself"
+        ],
+        "context_source": "skills/unclassified/dat-dai-xa plus legal/context-enriched-citations.yaml"
+      },
+      "canonical_candidate": {
+        "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+        "document_number": "102/2024/NĐ-CP"
+      },
+      "document_verification": {
+        "status": "partially_effective"
+      },
+      "safe_for_skill_migration": "YES - guarded only; preserve warning and do not auto-rewrite raw citation"
     },
     {
       "old_registry_id": "pending-nd-151-2025-c06358a2e1",
@@ -598,7 +617,7 @@
       ],
       "occurrence_count": 6,
       "article_or_clause": null,
-      "ambiguity_status": "resolved",
+      "ambiguity_status": "probable",
       "document_status": "partially_effective",
       "provisions": [
         {
@@ -607,7 +626,26 @@
           "amended_by": [],
           "evidence": "https://vbpl.vn/TW/Pages/ivbpq-toanvan.aspx?ItemID=169188&Keyword="
         }
-      ]
+      ],
+      "identity_verification": {
+        "status": "probable",
+        "confidence": 0.85,
+        "evidence": [
+          "raw citation omits year",
+          "same skill contains 101/2024/NĐ-CP in registration and certificate context",
+          "skill domain is land administration",
+          "official registry verifies candidate document status, not the raw citation identity by itself"
+        ],
+        "context_source": "skills/unclassified/dat-dai-xa plus legal/context-enriched-citations.yaml"
+      },
+      "canonical_candidate": {
+        "canonical_id": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+        "document_number": "101/2024/NĐ-CP"
+      },
+      "document_verification": {
+        "status": "partially_effective"
+      },
+      "safe_for_skill_migration": "YES - guarded only; preserve warning and do not auto-rewrite raw citation"
     },
     {
       "old_registry_id": "pending-nd-140-2025-37adf7e46f",
@@ -664,9 +702,28 @@
       ],
       "occurrence_count": 6,
       "article_or_clause": null,
-      "ambiguity_status": "resolved",
+      "ambiguity_status": "probable",
       "document_status": "effective",
-      "provisions": []
+      "provisions": [],
+      "identity_verification": {
+        "status": "probable",
+        "confidence": 0.85,
+        "evidence": [
+          "raw citation omits year",
+          "same skill contains 226/2025/NĐ-CP in legal reference tables and land valuation context",
+          "skill domain is land administration",
+          "official registry verifies candidate document status, not the raw citation identity by itself"
+        ],
+        "context_source": "skills/unclassified/dat-dai-xa plus legal/context-enriched-citations.yaml"
+      },
+      "canonical_candidate": {
+        "canonical_id": "canon-decree-226-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+        "document_number": "226/2025/NĐ-CP"
+      },
+      "document_verification": {
+        "status": "effective"
+      },
+      "safe_for_skill_migration": "YES - guarded only; preserve warning and do not auto-rewrite raw citation"
     },
     {
       "old_registry_id": "pending-nd-259-2026-nd-cp-b1de5d4653",
@@ -857,7 +914,7 @@
       ],
       "occurrence_count": 5,
       "article_or_clause": null,
-      "ambiguity_status": "resolved",
+      "ambiguity_status": "probable",
       "document_status": "partially_effective",
       "provisions": [
         {
@@ -866,7 +923,26 @@
           "amended_by": [],
           "evidence": "https://vbpl.vn/tw/Pages/vbpq-thuoctinh.aspx?ItemID=178259"
         }
-      ]
+      ],
+      "identity_verification": {
+        "status": "probable",
+        "confidence": 0.85,
+        "evidence": [
+          "raw citation omits year",
+          "same skill contains 151/2025/NĐ-CP in two-level authority and land delegation context",
+          "skill domain is land administration",
+          "official registry verifies candidate document status, not the raw citation identity by itself"
+        ],
+        "context_source": "skills/unclassified/dat-dai-xa plus legal/context-enriched-citations.yaml"
+      },
+      "canonical_candidate": {
+        "canonical_id": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+        "document_number": "151/2025/NĐ-CP"
+      },
+      "document_verification": {
+        "status": "partially_effective"
+      },
+      "safe_for_skill_migration": "YES - guarded only; preserve warning and do not auto-rewrite raw citation"
     },
     {
       "old_registry_id": "pending-nd-193-2025-ef400c1a38",

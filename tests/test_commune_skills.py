@@ -322,6 +322,113 @@ class CommuneSkillsTests(unittest.TestCase):
         report = (root / "reports" / "legal-audit" / "2026-08-24.md").read_text(encoding="utf-8")
         self.assertIn("provision_amended", report)
 
+    def test_verified_document_with_ambiguous_raw_citation_is_high(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "citation-mappings.yaml",
+            {
+                "mappings": [
+                    {
+                        "raw_citation": "NĐ 102",
+                        "canonical_id": "decree-102",
+                        "affected_skills": ["identity-skill"],
+                        "ambiguity_status": "ambiguous",
+                        "identity_verification": {"status": "ambiguous", "confidence": 0.4},
+                        "document_verification": {"status": "effective"},
+                    }
+                ]
+            },
+        )
+        make_skill(root, "identity-skill")
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("identity_ambiguous_document_verified", result.stdout)
+
+    def test_probable_identity_is_not_treated_as_confirmed(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "citation-mappings.yaml",
+            {
+                "mappings": [
+                    {
+                        "raw_citation": "NĐ 102",
+                        "canonical_id": "decree-102",
+                        "affected_skills": ["probable-skill"],
+                        "ambiguity_status": "probable",
+                        "identity_verification": {"status": "probable", "confidence": 0.85},
+                        "document_verification": {"status": "partially_effective"},
+                    }
+                ]
+            },
+        )
+        make_skill(root, "probable-skill")
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("identity_probable_document_verified", result.stdout)
+
+    def test_confirmed_identity_with_verified_document_is_allowed(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "citation-mappings.yaml",
+            {
+                "mappings": [
+                    {
+                        "raw_citation": "102/2024/NĐ-CP",
+                        "canonical_id": "decree-102",
+                        "affected_skills": ["confirmed-skill"],
+                        "ambiguity_status": "resolved",
+                        "identity_verification": {"status": "confirmed", "confidence": 0.99},
+                        "document_verification": {"status": "effective"},
+                    }
+                ]
+            },
+        )
+        make_skill(root, "confirmed-skill")
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 0, result.stdout)
+
+    def test_unsafe_remediation_for_unconfirmed_identity_is_high(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "remediation-queue.yaml",
+            {
+                "items": [
+                    {
+                        "skill_id": "unsafe-remediation-skill",
+                        "registry_id": "pending-nd-102",
+                        "canonical_document": "decree-102",
+                        "status": "awaiting_skill_migration",
+                        "identity_verification": {"status": "probable", "confidence": 0.85},
+                    }
+                ]
+            },
+        )
+        make_skill(root, "unsafe-remediation-skill")
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("unsafe_remediation_candidate", result.stdout)
+
+    def test_document_status_is_independent_from_identity_status(self):
+        root = self.with_repo()
+        write_json(
+            root / "legal" / "citation-resolution-queue.yaml",
+            {
+                "queues": {
+                    "IDENTITY_PROBABLE_DOCUMENT_VERIFIED": [
+                        {
+                            "raw_citation": "NĐ 102",
+                            "affected_skills": ["queue-skill"],
+                            "identity_verification": {"status": "probable", "confidence": 0.85},
+                            "document_verification": {"status": "effective"},
+                        }
+                    ]
+                }
+            },
+        )
+        make_skill(root, "queue-skill")
+        result = run_cli(root, "validate")
+        self.assertEqual(result.returncode, 0, result.stdout)
+
     def test_canonical_supersession_with_remediation_downgrades_critical(self):
         root = self.with_repo()
         write_json(

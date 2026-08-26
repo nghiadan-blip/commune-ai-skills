@@ -31,6 +31,13 @@ LEGAL_STATUSES = {
     "unknown",
 }
 
+IDENTITY_STATUSES = {
+    "confirmed",
+    "probable",
+    "ambiguous",
+    "unresolved",
+}
+
 SEMVER_PATTERN = re.compile(r"^\d+\.\d+\.\d+$")
 URL_PATTERN = re.compile(r"^https?://[^\s]+$")
 
@@ -88,6 +95,10 @@ def load_remediation_queue(root: Path) -> set[tuple[str, str]]:
     }
 
 
+def load_remediation_queue_items(root: Path) -> list[dict]:
+    return load_data(root / "legal" / "remediation-queue.yaml").get("items", [])
+
+
 def load_citation_mappings(root: Path) -> list[dict]:
     return load_data(root / "legal" / "citation-mappings.yaml").get("mappings", [])
 
@@ -110,6 +121,25 @@ def load_provision_queue(root: Path) -> list[dict]:
 
 def load_context_enriched_citations(root: Path) -> list[dict]:
     return load_data(root / "legal" / "context-enriched-citations.yaml").get("items", [])
+
+
+def identity_status_for(item: dict) -> str | None:
+    identity = item.get("identity_verification")
+    if isinstance(identity, dict):
+        return identity.get("status")
+    ambiguity = item.get("ambiguity_status")
+    if ambiguity == "resolved":
+        return "confirmed"
+    if ambiguity in {"probable", "ambiguous", "unresolved"}:
+        return ambiguity
+    return None
+
+
+def document_status_for(item: dict) -> str | None:
+    document = item.get("document_verification")
+    if isinstance(document, dict):
+        return document.get("status")
+    return item.get("document_status") or item.get("current_status") or item.get("verified_status")
 
 
 def inventory(root: Path) -> list[dict]:
@@ -460,8 +490,35 @@ def legal_findings(root: Path, review_days: int = 180) -> dict:
                 )
 
     for mapping in load_citation_mappings(root):
-        ambiguity_status = mapping.get("ambiguity_status")
-        if ambiguity_status in {"ambiguous", "unresolved"}:
+        identity_status = identity_status_for(mapping)
+        document_status = document_status_for(mapping)
+        if identity_status and identity_status not in IDENTITY_STATUSES:
+            for skill_id in mapping.get("affected_skills", []):
+                affected_skills.add(skill_id)
+                findings.append(
+                    {
+                        "severity": "HIGH",
+                        "skill": skill_id,
+                        "legal_document": mapping.get("canonical_id") or mapping.get("old_registry_id") or "UNKNOWN",
+                        "status": "invalid_identity_status",
+                        "replacement": "NONE",
+                        "action": "Use a valid identity_verification status: confirmed, probable, ambiguous, or unresolved.",
+                    }
+                )
+        if identity_status in {"probable", "ambiguous"} and document_status in LEGAL_STATUSES - {"pending_verification", "unknown"}:
+            for skill_id in mapping.get("affected_skills", []):
+                affected_skills.add(skill_id)
+                findings.append(
+                    {
+                        "severity": "HIGH",
+                        "skill": skill_id,
+                        "legal_document": mapping.get("canonical_id") or mapping.get("old_registry_id") or "UNKNOWN",
+                        "status": f"identity_{identity_status}_document_verified",
+                        "replacement": "CANDIDATE_ONLY",
+                        "action": "Keep raw citation identity separate from document status; do not mark probable or ambiguous identity as fully verified.",
+                    }
+                )
+        if identity_status in {"ambiguous", "unresolved"}:
             for skill_id in mapping.get("affected_skills", []):
                 affected_skills.add(skill_id)
                 findings.append(
@@ -488,7 +545,54 @@ def legal_findings(root: Path, review_days: int = 180) -> dict:
                             "replacement": ", ".join(provision.get("amended_by", [])) or "NONE",
                             "action": "Review article/clause-level legal effect before production use.",
                         }
-                    )
+                )
+
+    for item in load_resolution_queues(root).get("IDENTITY_PROBABLE_DOCUMENT_VERIFIED", []):
+        identity_status = identity_status_for(item)
+        if identity_status != "probable":
+            for skill_id in item.get("affected_skills", []):
+                affected_skills.add(skill_id)
+                findings.append(
+                    {
+                        "severity": "HIGH",
+                        "skill": skill_id,
+                        "legal_document": item.get("raw_citation", "UNKNOWN"),
+                        "status": "identity_queue_semantics_mismatch",
+                        "replacement": "NONE",
+                        "action": "IDENTITY_PROBABLE_DOCUMENT_VERIFIED items must carry identity_verification.status=probable.",
+                    }
+                )
+
+    for item in load_resolution_queues(root).get("BATCH_02_VERIFIED", []):
+        for skill_id in item.get("affected_skills", []):
+            affected_skills.add(skill_id)
+            findings.append(
+                {
+                    "severity": "HIGH",
+                    "skill": skill_id,
+                    "legal_document": item.get("raw_citation", "UNKNOWN"),
+                    "status": "ambiguous_verification_bucket",
+                    "replacement": "NONE",
+                    "action": "Replace BATCH_02_VERIFIED with explicit identity/document verification queues.",
+                }
+            )
+
+    for item in load_remediation_queue_items(root):
+        identity_status = identity_status_for(item)
+        replacement_status = item.get("replacement_candidate_status")
+        if identity_status in {"probable", "ambiguous", "unresolved"} and replacement_status != "candidate_replacement_identity_confirmation_required":
+            skill_id = item.get("skill_id", "UNKNOWN")
+            affected_skills.add(skill_id)
+            findings.append(
+                {
+                    "severity": "HIGH",
+                    "skill": skill_id,
+                    "legal_document": item.get("canonical_document") or item.get("registry_id") or "UNKNOWN",
+                    "status": "unsafe_remediation_candidate",
+                    "replacement": item.get("canonical_document") or "CANDIDATE_ONLY",
+                    "action": "Remediation for unconfirmed identity must say candidate replacement - identity confirmation required.",
+                }
+            )
 
     for item in load_ambiguous_citations(root):
         for skill_id in item.get("affected_skills", []):
