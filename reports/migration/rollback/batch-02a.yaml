@@ -1,0 +1,87 @@
+{
+  "batch_id": "batch-02a",
+  "created_at": "2026-08-26T13:19:12+07:00",
+  "items": [
+    {
+      "skill_id": "bao-cao-kt-xh-xa",
+      "source_path": "skills/unclassified/bao-cao-kt-xh-xa",
+      "target_path": "skills/administration/bao-cao-kt-xh-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-02a/bao-cao-kt-xh-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "1be8dc8977a6765a1286abda5804fb19bf3dfd9aadcf7ca2ff7d595f6b468dfb",
+        "manifest.yaml": "940f68d7a5eee82d5de750e40ad5c82e4332389a329f38836118695e251d3a37",
+        "references.yaml": "2ed8f9e28a7aed52bf19dc4b0f73978ca685001297e742eddfb99c0b3d10a08e",
+        "SKILL.md": "ab41a58349056e6193fb3e92d428d70e5dfe6711ceb92397300619c0463e07c4",
+        "tests/authority.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/edge-cases.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/normal.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a"
+      },
+      "status": "already_applied"
+    },
+    {
+      "skill_id": "quan-ly-nong-nghiep-xa",
+      "source_path": "skills/unclassified/quan-ly-nong-nghiep-xa",
+      "target_path": "skills/economy/quan-ly-nong-nghiep-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-02a/quan-ly-nong-nghiep-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "1be8dc8977a6765a1286abda5804fb19bf3dfd9aadcf7ca2ff7d595f6b468dfb",
+        "manifest.yaml": "d55450655a9a6a3cbd4cccb1033b2c0332f1d78a2bb337e881a8cbb42bd616fb",
+        "references.yaml": "c9a2e2220a9399129fa3542a250873407c2a2c8fbc405ce3f54b7403d9cb7cee",
+        "SKILL.md": "2bf69a667ba895cacac1b95781754057137ab7df5c902008fa3c4aad965c9e10",
+        "tests/authority.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/edge-cases.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/normal.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a"
+      },
+      "status": "already_applied"
+    },
+    {
+      "skill_id": "mtqg-ntm-xa",
+      "source_path": "skills/unclassified/mtqg-ntm-xa",
+      "target_path": "skills/social/mtqg-ntm-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-02a/mtqg-ntm-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "1be8dc8977a6765a1286abda5804fb19bf3dfd9aadcf7ca2ff7d595f6b468dfb",
+        "manifest.yaml": "e7ba5b511d381bec8b17228ffa30f5367a93fade63f7c40a4cc0ebd91053e24a",
+        "references.yaml": "7574f86d9de4ca94d326ffae0f713b44d09e924ea8f490d406c28fc5c16b84d3",
+        "SKILL.md": "e2ca275bd023e3b19b3d40c6811991e99fed3bd100dde42f82fe23d04e53692a",
+        "tests/authority.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/edge-cases.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/normal.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a"
+      },
+      "status": "already_applied"
+    },
+    {
+      "skill_id": "ho-ngheo-can-ngheo-xa",
+      "source_path": "skills/unclassified/ho-ngheo-can-ngheo-xa",
+      "target_path": "skills/social/ho-ngheo-can-ngheo-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-02a/ho-ngheo-can-ngheo-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "1be8dc8977a6765a1286abda5804fb19bf3dfd9aadcf7ca2ff7d595f6b468dfb",
+        "manifest.yaml": "b697d938d1e0c6c0b7ad326742926818e72f9111f127ebd8a964b23bb5fbacca",
+        "references.yaml": "6ef3cc45dac7c9a35d2ec751fa26d81102cb6bd43eb0ddbac4aa6431684d6250",
+        "SKILL.md": "0e76699cff03132d4a71523e2597f4af5f4581b04f5d6c9fabe750080954714f",
+        "tests/authority.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/edge-cases.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/normal.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a"
+      },
+      "status": "already_applied"
+    },
+    {
+      "skill_id": "mtqg-giam-ngheo-xa",
+      "source_path": "skills/unclassified/mtqg-giam-ngheo-xa",
+      "target_path": "skills/social/mtqg-giam-ngheo-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-02a/mtqg-giam-ngheo-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "1be8dc8977a6765a1286abda5804fb19bf3dfd9aadcf7ca2ff7d595f6b468dfb",
+        "manifest.yaml": "5d542a8f2322ca93fb1071f1621c1b94263bb8d0ee0ef7476218466b0934945d",
+        "references.yaml": "c0f754d694a71d0b65d05042f155d12d5418ea01216df6bec7a25ddb399f04e7",
+        "SKILL.md": "010510d05e0fe679778649d89a7e4d98ec613a0a1d54aa3cf34f115b49ec2aa0",
+        "tests/authority.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/edge-cases.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a",
+        "tests/normal.yaml": "2fbdde1e4a42e4014fcd40a6c9f3cf56b867a2c6d6116cad8eab0586a6daf35a"
+      },
+      "status": "already_applied"
+    }
+  ],
+  "note": "Rollback affects migration files and registry only; legal evidence files are not removed."
+}

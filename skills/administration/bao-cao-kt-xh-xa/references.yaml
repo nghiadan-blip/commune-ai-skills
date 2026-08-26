@@ -1,0 +1,89 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-tccqdp-72-2025-qh15-28a08a16e8",
+      "raw_citation": "Luật TCCQĐP 72/2025/QH15",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-tccqdp-72-2025-qh15-28a08a16e8"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-315-2025-nd-cp-63eb4ab38a",
+      "raw_citation": "NĐ 315/2025/NĐ-CP",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-nd-315-2025-nd-cp-63eb4ab38a"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-tt-26-2026-tt-btc-d93cd8e9a5",
+      "raw_citation": "TT 26/2026/TT-BTC",
+      "occurrences": 3,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-tt-26-2026-tt-btc-d93cd8e9a5"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-tt-56-2025-tt-btc-04d8595c00",
+      "raw_citation": "TT 56/2025/TT-BTC",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-tt-56-2025-tt-btc-04d8595c00"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    }
+  ],
+  "migration": {
+    "version": "0.8.0",
+    "provenance_required": true,
+    "probable_identity_policy": "do_not_rewrite_raw_citation"
+  }
+}

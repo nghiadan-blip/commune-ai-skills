@@ -272,10 +272,14 @@ def ensure_template_files(repo: Path, target: Path, item: dict, batch_id: str) -
     template_root = repo / "templates" / "skill"
     for rel in REQUIRED_SKILL_FILES:
         dest = target / rel
-        if dest.exists():
-            continue
         template = template_root / (rel + ".template")
         text = render_template(template.read_text(encoding="utf-8"), values)
+        if dest.exists():
+            if rel.startswith("tests/"):
+                data = load_jsonish(dest)
+                if not data.get("cases"):
+                    dest.write_text(text, encoding="utf-8")
+            continue
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(text, encoding="utf-8")
 
@@ -381,7 +385,20 @@ def apply_batch(repo: Path, batch: dict) -> str:
         target = repo / item["target_path"]
         legacy = legacy_path(repo, batch["batch_id"], item["skill_id"])
         if target.exists() and legacy.exists() and not source.exists():
-            rollback["items"].append({"skill_id": item["skill_id"], "status": "already_applied"})
+            ensure_template_files(repo, target, item, batch["batch_id"])
+            prepend_guard(repo, target)
+            enrich_manifest(target, item, batch["batch_id"], str(legacy.relative_to(repo)).replace("\\", "/"))
+            enrich_references(repo, target)
+            rollback["items"].append(
+                {
+                    "skill_id": item["skill_id"],
+                    "source_path": item["source_path"],
+                    "target_path": item["target_path"],
+                    "legacy_path": str(legacy.relative_to(repo)).replace("\\", "/"),
+                    "legacy_checksums": checksums(legacy),
+                    "status": "already_applied",
+                }
+            )
             continue
         before = checksums(source)
         if legacy.exists():

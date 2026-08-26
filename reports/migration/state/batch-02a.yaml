@@ -1,0 +1,31 @@
+{
+  "batch_id": "batch-02a",
+  "state": "migrated_guarded",
+  "updated_at": "2026-08-26T13:19:13+07:00",
+  "checks": [
+    {
+      "status": "PASS",
+      "message": "bao-cao-kt-xh-xa: already migrated; source absent and target/legacy present"
+    },
+    {
+      "status": "PASS",
+      "message": "quan-ly-nong-nghiep-xa: already migrated; source absent and target/legacy present"
+    },
+    {
+      "status": "PASS",
+      "message": "mtqg-ntm-xa: already migrated; source absent and target/legacy present"
+    },
+    {
+      "status": "PASS",
+      "message": "ho-ngheo-can-ngheo-xa: already migrated; source absent and target/legacy present"
+    },
+    {
+      "status": "PASS",
+      "message": "mtqg-giam-ngheo-xa: already migrated; source absent and target/legacy present"
+    },
+    {
+      "status": "PASS",
+      "message": "preflight passed"
+    }
+  ]
+}

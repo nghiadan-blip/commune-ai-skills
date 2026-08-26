@@ -1,0 +1,76 @@
+{
+  "batch_id": "batch-02a",
+  "description": "Pilot apply batch for the reusable migration framework. Contains only five reviewed Batch 02 skills.",
+  "skills": [
+    {
+      "skill_id": "bao-cao-kt-xh-xa",
+      "source_path": "skills/unclassified/bao-cao-kt-xh-xa",
+      "target_domain": "administration",
+      "target_path": "skills/administration/bao-cao-kt-xh-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 02A pilot: administrative reporting workflow."
+    },
+    {
+      "skill_id": "quan-ly-nong-nghiep-xa",
+      "source_path": "skills/unclassified/quan-ly-nong-nghiep-xa",
+      "target_domain": "economy",
+      "target_path": "skills/economy/quan-ly-nong-nghiep-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 02A pilot: agriculture management workflow."
+    },
+    {
+      "skill_id": "mtqg-ntm-xa",
+      "source_path": "skills/unclassified/mtqg-ntm-xa",
+      "target_domain": "social",
+      "target_path": "skills/social/mtqg-ntm-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 02A pilot: national target program workflow."
+    },
+    {
+      "skill_id": "ho-ngheo-can-ngheo-xa",
+      "source_path": "skills/unclassified/ho-ngheo-can-ngheo-xa",
+      "target_domain": "social",
+      "target_path": "skills/social/ho-ngheo-can-ngheo-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 02A pilot: welfare classification workflow."
+    },
+    {
+      "skill_id": "mtqg-giam-ngheo-xa",
+      "source_path": "skills/unclassified/mtqg-giam-ngheo-xa",
+      "target_domain": "social",
+      "target_path": "skills/social/mtqg-giam-ngheo-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 02A pilot: poverty reduction program workflow."
+    }
+  ]
+}

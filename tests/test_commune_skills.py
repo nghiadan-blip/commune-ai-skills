@@ -702,6 +702,19 @@ class CommuneSkillsTests(unittest.TestCase):
         self.assertEqual(second.returncode, 0, second.stdout + second.stderr)
         self.assertEqual(len(list((root / "skills").glob("*/*/SKILL.md"))), 1)
 
+    def test_skill_migrator_backfills_empty_test_cases(self):
+        root = self.with_repo()
+        setup_migration_repo(root)
+        make_legacy_skill(root)
+        batch = write_batch(root)
+        run_migrator(root, "--batch", str(batch.relative_to(root)), "--dry-run")
+        result = run_migrator(root, "--batch", str(batch.relative_to(root)), "--apply")
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        target = root / "skills" / "administration" / "legacy-skill" / "tests"
+        for name in ("normal.yaml", "edge-cases.yaml", "authority.yaml"):
+            data = json.loads((target / name).read_text(encoding="utf-8"))
+            self.assertEqual(len(data["cases"]), 1)
+
     def test_skill_migrator_duplicate_target_fails(self):
         root = self.with_repo()
         setup_migration_repo(root)

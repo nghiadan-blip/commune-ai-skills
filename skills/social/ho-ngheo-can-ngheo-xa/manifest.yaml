@@ -1,0 +1,27 @@
+{
+  "id": "ho-ngheo-can-ngheo-xa",
+  "name": "ho-ngheo-can-ngheo-xa",
+  "version": "0.8.0",
+  "status": "migrated",
+  "scope": {
+    "level": "commune",
+    "domain": "social"
+  },
+  "risk_level": "high",
+  "dependencies": [],
+  "last_verified": "2026-08-26",
+  "compliance_state": "legacy_needs_migration",
+  "review_state": "pending_review",
+  "source_path": "D:\\1.Skill_dieu_hanh_xa\\skills\\ho-ngheo-can-ngheo-xa",
+  "domain": "social",
+  "runtime_status": "guarded",
+  "migration_status": "migrated_batch-02a",
+  "legal_verification_status": "guarded_pending_legal_review",
+  "localization_required": true,
+  "last_reviewed": "2026-08-26",
+  "legacy_source": "reports/migration/legacy-source/batch-02a/ho-ngheo-can-ngheo-xa",
+  "canonical_path": "skills/social/ho-ngheo-can-ngheo-xa",
+  "authority_guard_required": true,
+  "legal_guard_required": true,
+  "migration_notes": "Batch 02A pilot: welfare classification workflow."
+}
