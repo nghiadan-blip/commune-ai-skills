@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "commune_skills.py"
+MIGRATOR = ROOT / "scripts" / "skill_migrator.py"
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from citation_resolver import enrich_parsed_from_context, extract_article_clause, extract_authority, extract_year, parse_citation, queue_bucket, rank_candidates  # noqa: E402
@@ -48,6 +49,34 @@ def make_skill(root: Path, skill_id: str, *, refs=None, deps=None, manifest_extr
     return path
 
 
+def make_legacy_skill(root: Path, skill_id: str = "legacy-skill", *, refs=None, authority=True) -> Path:
+    path = root / "skills" / "unclassified" / skill_id
+    path.mkdir(parents=True)
+    write_json(
+        path / "manifest.yaml",
+        {
+            "id": skill_id,
+            "name": skill_id,
+            "version": "0.1.0",
+            "status": "legacy_imported",
+            "scope": {"level": "commune", "domain": "unclassified"},
+            "risk_level": "high",
+            "dependencies": [],
+            "last_verified": "2026-08-24",
+        },
+    )
+    write_json(path / "references.yaml", {"references": refs or [{"registry_id": "doc", "raw_citation": "NĐ 102", "source_files": ["SKILL.md"]}]})
+    (path / "SKILL.md").write_text("# Legacy\n", encoding="utf-8")
+    (path / "CHANGELOG.md").write_text("# Changelog\n", encoding="utf-8")
+    tests = path / "tests"
+    tests.mkdir()
+    write_json(tests / "normal.yaml", {"cases": [{"id": "normal"}]})
+    write_json(tests / "edge-cases.yaml", {"cases": [{"id": "edge"}]})
+    if authority:
+        write_json(tests / "authority.yaml", {"cases": [{"id": "authority"}]})
+    return path
+
+
 def make_repo(root: Path) -> Path:
     write_json(root / "legal" / "national.yaml", {"documents": []})
     write_json(root / "legal" / "provinces" / "nghe-an.yaml", {"documents": []})
@@ -61,6 +90,77 @@ def run_cli(root: Path, *args: str):
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
     )
+
+
+def run_migrator(root: Path, *args: str):
+    return subprocess.run(
+        [sys.executable, str(MIGRATOR), "--repo", str(root), *args],
+        text=True,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+    )
+
+
+def setup_migration_repo(root: Path) -> None:
+    write_json(
+        root / "config" / "domain-map.yaml",
+        {"domains": {"administration": {}, "economy": {}, "justice-security": {}, "common": {}}},
+    )
+    template_root = root / "templates" / "skill"
+    (template_root / "tests").mkdir(parents=True)
+    (template_root / "SKILL.md.template").write_text("## v0.8 Migration Guard\n\nGuard.\n", encoding="utf-8")
+    write_json(
+        template_root / "manifest.yaml.template",
+        {"id": "{{skill_id}}", "version": "0.8.0", "runtime_status": "guarded", "localization_required": "{{localization_required}}"},
+    )
+    write_json(template_root / "references.yaml.template", {"references": []})
+    (template_root / "CHANGELOG.md.template").write_text("# Changelog\n", encoding="utf-8")
+    for name in ("normal.yaml", "edge-cases.yaml", "authority.yaml"):
+        write_json(template_root / "tests" / f"{name}.template", {"cases": [{"id": "{{skill_id}}"}]})
+    write_json(
+        root / "legal" / "citation-mappings.yaml",
+        {
+            "mappings": [
+                {
+                    "raw_citation": "NĐ 102",
+                    "canonical_id": "decree-102",
+                    "ambiguity_status": "probable",
+                    "identity_verification": {"status": "probable", "confidence": 0.85},
+                    "document_status": "partially_effective",
+                    "provisions": [{"status": "pending_review"}],
+                }
+            ]
+        },
+    )
+
+
+def write_batch(root: Path, *, skill_id="legacy-skill", source=None, target=None, domain="administration", runtime_status="guarded") -> Path:
+    source = source or f"skills/unclassified/{skill_id}"
+    target = target or f"skills/{domain}/{skill_id}"
+    path = root / "config" / "migrations" / "test-batch.yaml"
+    write_json(
+        path,
+        {
+            "batch_id": "test-batch",
+            "skills": [
+                {
+                    "skill_id": skill_id,
+                    "source_path": source,
+                    "target_domain": domain,
+                    "target_path": target,
+                    "risk_level": "high",
+                    "preserve_legacy": True,
+                    "localization_required": True,
+                    "authority_guard_required": True,
+                    "legal_guard_required": True,
+                    "runtime_status": runtime_status,
+                    "dependencies": [],
+                    "notes": "test",
+                }
+            ],
+        },
+    )
+    return path
 
 
 class CommuneSkillsTests(unittest.TestCase):
@@ -552,6 +652,144 @@ class CommuneSkillsTests(unittest.TestCase):
         result = run_cli(root, "validate")
         self.assertEqual(result.returncode, 1)
         self.assertIn("missing_localization_flag", result.stdout)
+
+    def test_skill_migrator_preflight_success_and_dry_run(self):
+        root = self.with_repo()
+        setup_migration_repo(root)
+        make_legacy_skill(root)
+        batch = write_batch(root)
+        before = sorted(str(path.relative_to(root)) for path in root.rglob("*") if path.is_file())
+        result = run_migrator(root, "--batch", str(batch.relative_to(root)), "--dry-run")
+        after = sorted(str(path.relative_to(root)) for path in root.rglob("*") if path.is_file() and "reports\\migration" not in str(path.relative_to(root)))
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertTrue((root / "reports" / "migration" / "dry-run" / "test-batch.md").exists())
+        self.assertEqual([p for p in before if "reports\\migration" not in p], after)
+
+    def test_skill_migrator_apply_and_registry_update(self):
+        root = self.with_repo()
+        setup_migration_repo(root)
+        make_legacy_skill(root)
+        batch = write_batch(root)
+        self.assertEqual(run_migrator(root, "--batch", str(batch.relative_to(root)), "--dry-run").returncode, 0)
+        result = run_migrator(root, "--batch", str(batch.relative_to(root)), "--apply")
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertTrue((root / "skills" / "administration" / "legacy-skill" / "SKILL.md").exists())
+        self.assertTrue((root / "reports" / "migration" / "legacy-source" / "test-batch" / "legacy-skill" / "SKILL.md").exists())
+        registry = json.loads((root / "skill-registry.yaml").read_text(encoding="utf-8"))
+        self.assertEqual(registry["skills"][0]["path"], "skills/administration/legacy-skill")
+
+    def test_skill_migrator_rollback(self):
+        root = self.with_repo()
+        setup_migration_repo(root)
+        make_legacy_skill(root)
+        batch = write_batch(root)
+        run_migrator(root, "--batch", str(batch.relative_to(root)), "--dry-run")
+        run_migrator(root, "--batch", str(batch.relative_to(root)), "--apply")
+        result = run_migrator(root, "--rollback", "test-batch")
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertTrue((root / "skills" / "unclassified" / "legacy-skill" / "SKILL.md").exists())
+        self.assertFalse((root / "skills" / "administration" / "legacy-skill").exists())
+
+    def test_skill_migrator_idempotent_rerun(self):
+        root = self.with_repo()
+        setup_migration_repo(root)
+        make_legacy_skill(root)
+        batch = write_batch(root)
+        run_migrator(root, "--batch", str(batch.relative_to(root)), "--dry-run")
+        first = run_migrator(root, "--batch", str(batch.relative_to(root)), "--apply")
+        second = run_migrator(root, "--batch", str(batch.relative_to(root)), "--apply")
+        self.assertEqual(first.returncode, 0)
+        self.assertEqual(second.returncode, 0, second.stdout + second.stderr)
+        self.assertEqual(len(list((root / "skills").glob("*/*/SKILL.md"))), 1)
+
+    def test_skill_migrator_duplicate_target_fails(self):
+        root = self.with_repo()
+        setup_migration_repo(root)
+        make_legacy_skill(root)
+        make_skill(root, "legacy-skill")
+        batch = write_batch(root, target="skills/common/legacy-skill", domain="common")
+        result = run_migrator(root, "--batch", str(batch.relative_to(root)), "--dry-run")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("target path already exists", result.stdout)
+
+    def test_skill_migrator_invalid_domain_fails(self):
+        root = self.with_repo()
+        setup_migration_repo(root)
+        make_legacy_skill(root)
+        batch = write_batch(root, domain="invented")
+        result = run_migrator(root, "--batch", str(batch.relative_to(root)), "--dry-run")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("invalid or missing target_domain", result.stdout)
+
+    def test_skill_migrator_missing_source_fails(self):
+        root = self.with_repo()
+        setup_migration_repo(root)
+        batch = write_batch(root)
+        result = run_migrator(root, "--batch", str(batch.relative_to(root)), "--dry-run")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("source skill does not exist", result.stdout)
+
+    def test_skill_migrator_legacy_checksum(self):
+        root = self.with_repo()
+        setup_migration_repo(root)
+        legacy = make_legacy_skill(root)
+        original = (legacy / "SKILL.md").read_text(encoding="utf-8")
+        batch = write_batch(root)
+        run_migrator(root, "--batch", str(batch.relative_to(root)), "--dry-run")
+        run_migrator(root, "--batch", str(batch.relative_to(root)), "--apply")
+        backup = root / "reports" / "migration" / "legacy-source" / "test-batch" / "legacy-skill" / "SKILL.md"
+        self.assertEqual(backup.read_text(encoding="utf-8"), original)
+
+    def test_skill_migrator_probable_citation_guard(self):
+        root = self.with_repo()
+        setup_migration_repo(root)
+        make_legacy_skill(root)
+        batch = write_batch(root)
+        run_migrator(root, "--batch", str(batch.relative_to(root)), "--dry-run")
+        run_migrator(root, "--batch", str(batch.relative_to(root)), "--apply")
+        refs = json.loads((root / "skills" / "administration" / "legacy-skill" / "references.yaml").read_text(encoding="utf-8"))["references"]
+        self.assertEqual(refs[0]["identity_status"], "probable")
+        self.assertEqual(refs[0]["raw_citation"], "NĐ 102")
+        self.assertIn("probable_identity_do_not_rewrite_raw_citation", refs[0]["migration_guard"])
+
+    def test_skill_migrator_prevents_production_ready(self):
+        root = self.with_repo()
+        setup_migration_repo(root)
+        make_legacy_skill(root)
+        batch = write_batch(root, runtime_status="production_ready")
+        result = run_migrator(root, "--batch", str(batch.relative_to(root)), "--dry-run")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("production_ready requires separate validator/legal proof", result.stdout)
+
+    def test_skill_migrator_missing_authority_test_fails(self):
+        root = self.with_repo()
+        setup_migration_repo(root)
+        make_legacy_skill(root, authority=False)
+        batch = write_batch(root)
+        result = run_migrator(root, "--batch", str(batch.relative_to(root)), "--dry-run")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("authority test is missing", result.stdout)
+
+    def test_skill_migrator_requires_localization_flag(self):
+        root = self.with_repo()
+        setup_migration_repo(root)
+        make_legacy_skill(root)
+        batch = write_batch(root)
+        data = json.loads(batch.read_text(encoding="utf-8"))
+        data["skills"][0].pop("localization_required")
+        write_json(batch, data)
+        result = run_migrator(root, "--batch", str(batch.relative_to(root)), "--dry-run")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("localization_required is required", result.stdout)
+
+    def test_skill_migrator_apply_requires_dry_run(self):
+        root = self.with_repo()
+        setup_migration_repo(root)
+        make_legacy_skill(root)
+        batch = write_batch(root)
+        result = run_migrator(root, "--batch", str(batch.relative_to(root)), "--apply")
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("Apply requires a reviewed dry-run", result.stdout)
 
     def test_canonical_supersession_with_remediation_downgrades_critical(self):
         root = self.with_repo()

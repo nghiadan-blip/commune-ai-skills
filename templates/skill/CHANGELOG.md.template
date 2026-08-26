@@ -1,0 +1,6 @@
+# Changelog
+
+## {{date}}
+
+- Migrated to canonical v0.8 structure with guarded runtime status.
+

@@ -1,0 +1,14 @@
+{
+  "domains": {
+    "party": {"description": "Party committee and party operations"},
+    "hdnd": {"description": "People's council workflows"},
+    "administration": {"description": "Commune administration, internal affairs, authority, documents"},
+    "economy": {"description": "Economy, land, finance, investment, construction, resources"},
+    "social": {"description": "Social, education, health, culture, labor, welfare"},
+    "justice-security": {"description": "Justice, citizen reception, residence, security, complaints"},
+    "mttq": {"description": "Fatherland Front and mass organization workflows"},
+    "common": {"description": "Shared/common runtime skills"}
+  },
+  "source": "ARCHITECTURE.md",
+  "policy": "Migration must fail when target_domain is missing or not listed here."
+}

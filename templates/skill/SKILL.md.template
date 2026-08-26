@@ -1,0 +1,10 @@
+## v0.8 Migration Guard
+
+- Purpose: keep the migrated skill within its configured domain and declared authority scope.
+- Input: user request, profile/local context, and mapped legal references from `references.yaml`.
+- Reasoning: classify the request, check authority, check legal status, then answer with guardrails when evidence is incomplete.
+- Legal guard: probable citation identities are candidate-only and must not be rewritten automatically.
+- Authority guard: do not assert commune authority when legal basis, provision, or delegation is pending.
+- Localization guard: local facts belong in profiles or local extensions and must not be generalized.
+- Escalation: require official source/provision confirmation before rights, obligations, budget, land, sanctions, discipline, or signing competence decisions.
+

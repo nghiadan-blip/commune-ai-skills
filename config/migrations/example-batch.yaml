@@ -1,0 +1,20 @@
+{
+  "batch_id": "batch-02",
+  "description": "Example only. Do not apply without review.",
+  "skills": [
+    {
+      "skill_id": "example-legacy-skill",
+      "source_path": "skills/unclassified/example-legacy-skill",
+      "target_domain": "administration",
+      "target_path": "skills/administration/example-legacy-skill",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Example config item; replace with a reviewed legacy skill."
+    }
+  ]
+}

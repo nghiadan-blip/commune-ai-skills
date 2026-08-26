@@ -1,0 +1,9 @@
+{
+  "references": [],
+  "migration": {
+    "version": "0.8.0",
+    "batch": "{{batch_id}}",
+    "provenance_required": true,
+    "probable_identity_policy": "do_not_rewrite_raw_citation"
+  }
+}

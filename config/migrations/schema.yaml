@@ -1,0 +1,42 @@
+{
+  "type": "object",
+  "required": ["batch_id", "skills"],
+  "properties": {
+    "batch_id": {"type": "string"},
+    "description": {"type": "string"},
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "skill_id",
+          "source_path",
+          "target_domain",
+          "target_path",
+          "risk_level",
+          "preserve_legacy",
+          "localization_required",
+          "authority_guard_required",
+          "legal_guard_required",
+          "runtime_status",
+          "dependencies",
+          "notes"
+        ],
+        "properties": {
+          "skill_id": {"type": "string"},
+          "source_path": {"type": "string"},
+          "target_domain": {"type": "string"},
+          "target_path": {"type": "string"},
+          "risk_level": {"type": "string"},
+          "preserve_legacy": {"type": "boolean"},
+          "localization_required": {"type": "boolean"},
+          "authority_guard_required": {"type": "boolean"},
+          "legal_guard_required": {"type": "boolean"},
+          "runtime_status": {"enum": ["production_ready", "guarded", "blocked"]},
+          "dependencies": {"type": "array"},
+          "notes": {"type": "string"}
+        }
+      }
+    }
+  }
+}

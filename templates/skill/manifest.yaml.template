@@ -1,0 +1,16 @@
+{
+  "id": "{{skill_id}}",
+  "name": "{{name}}",
+  "version": "0.8.0",
+  "status": "migrated",
+  "domain": "{{target_domain}}",
+  "scope": {"level": "commune", "domain": "{{target_domain}}"},
+  "risk_level": "{{risk_level}}",
+  "runtime_status": "guarded",
+  "migration_status": "migrated_{{batch_id}}",
+  "legal_verification_status": "guarded_pending_legal_review",
+  "localization_required": {{localization_required}},
+  "dependencies": [],
+  "last_reviewed": "{{date}}",
+  "last_verified": "{{date}}"
+}
