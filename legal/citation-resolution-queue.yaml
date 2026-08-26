@@ -2,114 +2,7 @@
   "generated_at": "2026-08-25T13:18:33",
   "queues": {
     "AUTO_NORMALIZED": [],
-    "HIGH_CONFIDENCE_REVIEW": [
-      {
-        "raw_citation": "NĐ 102",
-        "normalized": {
-          "document_type": "decree",
-          "number": "102",
-          "year": null,
-          "authority": "government",
-          "title": null,
-          "resolution_status": "ambiguous",
-          "malformed": false,
-          "reasons": [
-            "missing year"
-          ]
-        },
-        "candidate_documents": [
-          {
-            "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
-            "document_number": "102/2024/NĐ-CP",
-            "document_type": "decree",
-            "status": "candidate_only_not_verified_for_raw_citation",
-            "confidence": {
-              "score": 0.85,
-              "level": "medium",
-              "reasons": [
-                "document type matches",
-                "number matches",
-                "skill context does not confirm field"
-              ]
-            }
-          }
-        ],
-        "required_context": [
-          "article or clause if cited",
-          "document year",
-          "field/domain context",
-          "official source URL"
-        ],
-        "affected_skills": [
-          "dat-dai-xa"
-        ],
-        "occurrence_count": 24,
-        "confidence": {
-          "score": 0.85,
-          "level": "medium",
-          "reasons": [
-            "document type matches",
-            "number matches",
-            "skill context does not confirm field"
-          ]
-        },
-        "status": "HIGH_CONFIDENCE_REVIEW",
-        "context_enrichment_status": "context_added_no_status_verification"
-      },
-      {
-        "raw_citation": "NĐ 226",
-        "normalized": {
-          "document_type": "decree",
-          "number": "226",
-          "year": null,
-          "authority": "government",
-          "title": null,
-          "resolution_status": "ambiguous",
-          "malformed": false,
-          "reasons": [
-            "missing year"
-          ]
-        },
-        "candidate_documents": [
-          {
-            "canonical_id": "canon-decree-226-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
-            "document_number": "226/2025/NĐ-CP",
-            "document_type": "decree",
-            "status": "candidate_only_not_verified_for_raw_citation",
-            "confidence": {
-              "score": 0.85,
-              "level": "medium",
-              "reasons": [
-                "document type matches",
-                "number matches",
-                "skill context does not confirm field"
-              ]
-            }
-          }
-        ],
-        "required_context": [
-          "article or clause if cited",
-          "document year",
-          "field/domain context",
-          "official source URL"
-        ],
-        "affected_skills": [
-          "dat-dai-xa"
-        ],
-        "occurrence_count": 6,
-        "confidence": {
-          "score": 0.85,
-          "level": "medium",
-          "reasons": [
-            "document type matches",
-            "number matches",
-            "skill context does not confirm field"
-          ]
-        },
-        "status": "HIGH_CONFIDENCE_REVIEW",
-        "context_enrichment_status": "context_added_no_status_verification"
-      }
-    ],
+    "HIGH_CONFIDENCE_REVIEW": [],
     "MANUAL_REVIEW": [
       {
         "raw_citation": "Luật ĐĐ)",
@@ -2028,59 +1921,6 @@
         "context_enrichment_status": "context_added_no_status_verification"
       },
       {
-        "raw_citation": "NĐ 101",
-        "normalized": {
-          "document_type": "decree",
-          "number": "101",
-          "year": null,
-          "authority": "government",
-          "title": null,
-          "resolution_status": "ambiguous",
-          "malformed": false,
-          "reasons": [
-            "missing year"
-          ]
-        },
-        "candidate_documents": [
-          {
-            "canonical_id": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
-            "document_number": "101/2024/NĐ-CP",
-            "document_type": "decree",
-            "status": "candidate_only_not_verified_for_raw_citation",
-            "confidence": {
-              "score": 0.85,
-              "level": "medium",
-              "reasons": [
-                "document type matches",
-                "number matches",
-                "skill context does not confirm field"
-              ]
-            }
-          }
-        ],
-        "required_context": [
-          "article or clause if cited",
-          "document year",
-          "field/domain context",
-          "official source URL"
-        ],
-        "affected_skills": [
-          "dat-dai-xa"
-        ],
-        "occurrence_count": 6,
-        "confidence": {
-          "score": 0.85,
-          "level": "medium",
-          "reasons": [
-            "document type matches",
-            "number matches",
-            "skill context does not confirm field"
-          ]
-        },
-        "status": "MANUAL_REVIEW",
-        "context_enrichment_status": "context_added_no_status_verification"
-      },
-      {
         "raw_citation": "NĐ 88",
         "normalized": {
           "document_type": "decree",
@@ -2110,59 +1950,6 @@
           "level": "low",
           "reasons": [
             "missing year"
-          ]
-        },
-        "status": "MANUAL_REVIEW",
-        "context_enrichment_status": "context_added_no_status_verification"
-      },
-      {
-        "raw_citation": "NĐ 151",
-        "normalized": {
-          "document_type": "decree",
-          "number": "151",
-          "year": null,
-          "authority": "government",
-          "title": null,
-          "resolution_status": "ambiguous",
-          "malformed": false,
-          "reasons": [
-            "missing year"
-          ]
-        },
-        "candidate_documents": [
-          {
-            "canonical_id": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
-            "document_number": "151/2025/NĐ-CP",
-            "document_type": "decree",
-            "status": "candidate_only_not_verified_for_raw_citation",
-            "confidence": {
-              "score": 0.85,
-              "level": "medium",
-              "reasons": [
-                "document type matches",
-                "number matches",
-                "skill context does not confirm field"
-              ]
-            }
-          }
-        ],
-        "required_context": [
-          "article or clause if cited",
-          "document year",
-          "field/domain context",
-          "official source URL"
-        ],
-        "affected_skills": [
-          "dat-dai-xa"
-        ],
-        "occurrence_count": 5,
-        "confidence": {
-          "score": 0.85,
-          "level": "medium",
-          "reasons": [
-            "document type matches",
-            "number matches",
-            "skill context does not confirm field"
           ]
         },
         "status": "MANUAL_REVIEW",
@@ -4861,6 +4648,224 @@
         },
         "status": "INSUFFICIENT_CONTEXT",
         "context_enrichment_status": "attempted_still_insufficient"
+      }
+    ],
+    "BATCH_02_VERIFIED": [
+      {
+        "raw_citation": "NĐ 102",
+        "normalized": {
+          "document_type": "decree",
+          "number": "102",
+          "year": null,
+          "authority": "government",
+          "title": null,
+          "resolution_status": "ambiguous",
+          "malformed": false,
+          "reasons": [
+            "missing year"
+          ]
+        },
+        "candidate_documents": [
+          {
+            "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+            "document_number": "102/2024/NĐ-CP",
+            "document_type": "decree",
+            "status": "candidate_only_not_verified_for_raw_citation",
+            "confidence": {
+              "score": 0.85,
+              "level": "medium",
+              "reasons": [
+                "document type matches",
+                "number matches",
+                "skill context does not confirm field"
+              ]
+            }
+          }
+        ],
+        "required_context": [
+          "article or clause if cited",
+          "document year",
+          "field/domain context",
+          "official source URL"
+        ],
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "occurrence_count": 24,
+        "confidence": {
+          "score": 0.85,
+          "level": "medium",
+          "reasons": [
+            "document type matches",
+            "number matches",
+            "skill context does not confirm field"
+          ]
+        },
+        "status": "BATCH_02_VERIFIED",
+        "context_enrichment_status": "context_added_no_status_verification",
+        "verified_at": "2026-08-26"
+      },
+      {
+        "raw_citation": "NĐ 226",
+        "normalized": {
+          "document_type": "decree",
+          "number": "226",
+          "year": null,
+          "authority": "government",
+          "title": null,
+          "resolution_status": "ambiguous",
+          "malformed": false,
+          "reasons": [
+            "missing year"
+          ]
+        },
+        "candidate_documents": [
+          {
+            "canonical_id": "canon-decree-226-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+            "document_number": "226/2025/NĐ-CP",
+            "document_type": "decree",
+            "status": "candidate_only_not_verified_for_raw_citation",
+            "confidence": {
+              "score": 0.85,
+              "level": "medium",
+              "reasons": [
+                "document type matches",
+                "number matches",
+                "skill context does not confirm field"
+              ]
+            }
+          }
+        ],
+        "required_context": [
+          "article or clause if cited",
+          "document year",
+          "field/domain context",
+          "official source URL"
+        ],
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "occurrence_count": 6,
+        "confidence": {
+          "score": 0.85,
+          "level": "medium",
+          "reasons": [
+            "document type matches",
+            "number matches",
+            "skill context does not confirm field"
+          ]
+        },
+        "status": "BATCH_02_VERIFIED",
+        "context_enrichment_status": "context_added_no_status_verification",
+        "verified_at": "2026-08-26"
+      },
+      {
+        "raw_citation": "NĐ 101",
+        "normalized": {
+          "document_type": "decree",
+          "number": "101",
+          "year": null,
+          "authority": "government",
+          "title": null,
+          "resolution_status": "ambiguous",
+          "malformed": false,
+          "reasons": [
+            "missing year"
+          ]
+        },
+        "candidate_documents": [
+          {
+            "canonical_id": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+            "document_number": "101/2024/NĐ-CP",
+            "document_type": "decree",
+            "status": "candidate_only_not_verified_for_raw_citation",
+            "confidence": {
+              "score": 0.85,
+              "level": "medium",
+              "reasons": [
+                "document type matches",
+                "number matches",
+                "skill context does not confirm field"
+              ]
+            }
+          }
+        ],
+        "required_context": [
+          "article or clause if cited",
+          "document year",
+          "field/domain context",
+          "official source URL"
+        ],
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "occurrence_count": 6,
+        "confidence": {
+          "score": 0.85,
+          "level": "medium",
+          "reasons": [
+            "document type matches",
+            "number matches",
+            "skill context does not confirm field"
+          ]
+        },
+        "status": "BATCH_02_VERIFIED",
+        "context_enrichment_status": "context_added_no_status_verification",
+        "verified_at": "2026-08-26"
+      },
+      {
+        "raw_citation": "NĐ 151",
+        "normalized": {
+          "document_type": "decree",
+          "number": "151",
+          "year": null,
+          "authority": "government",
+          "title": null,
+          "resolution_status": "ambiguous",
+          "malformed": false,
+          "reasons": [
+            "missing year"
+          ]
+        },
+        "candidate_documents": [
+          {
+            "canonical_id": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+            "document_number": "151/2025/NĐ-CP",
+            "document_type": "decree",
+            "status": "candidate_only_not_verified_for_raw_citation",
+            "confidence": {
+              "score": 0.85,
+              "level": "medium",
+              "reasons": [
+                "document type matches",
+                "number matches",
+                "skill context does not confirm field"
+              ]
+            }
+          }
+        ],
+        "required_context": [
+          "article or clause if cited",
+          "document year",
+          "field/domain context",
+          "official source URL"
+        ],
+        "affected_skills": [
+          "dat-dai-xa"
+        ],
+        "occurrence_count": 5,
+        "confidence": {
+          "score": 0.85,
+          "level": "medium",
+          "reasons": [
+            "document type matches",
+            "number matches",
+            "skill context does not confirm field"
+          ]
+        },
+        "status": "BATCH_02_VERIFIED",
+        "context_enrichment_status": "context_added_no_status_verification",
+        "verified_at": "2026-08-26"
       }
     ]
   }

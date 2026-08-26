@@ -8318,14 +8318,41 @@
       "issued_date": null,
       "effective_date": null,
       "expiry_date": null,
-      "status": "pending_verification",
+      "status": "partially_effective",
       "verification": {
-        "status": "pending_verification",
-        "source": null,
-        "verified_at": null
+        "status": "partially_effective",
+        "verified_at": "2026-08-26",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/TW/Pages/ivbpq-toanvan.aspx?ItemID=169188&Keyword=",
+        "source_title": "Nghị định 101/2024/NĐ-CP quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận và Hệ thống thông tin đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-26",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Batch 02 resolved abbreviated citation NĐ 101 to 101/2024/NĐ-CP using source context and official registry. Document is partially effective; provision remains pending_review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "pending_review",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/TW/Pages/ivbpq-toanvan.aspx?ItemID=169188&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-26"
+            }
+          ],
+          "notes": "Batch 02 did not verify article/clause status."
+        }
+      ]
     },
     {
       "id": "pending-nd-101-2024-963310a284",
@@ -8422,14 +8449,41 @@
       "issued_date": null,
       "effective_date": null,
       "expiry_date": null,
-      "status": "pending_verification",
+      "status": "partially_effective",
       "verification": {
-        "status": "pending_verification",
-        "source": null,
-        "verified_at": null
+        "status": "partially_effective",
+        "verified_at": "2026-08-26",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=169363&Keyword=",
+        "source_title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-26",
+        "evidence_type": "official_registry",
+        "effective_from": "2024-08-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Batch 02 resolved abbreviated citation NĐ 102 to 102/2024/NĐ-CP using source context and official registry. Document is partially effective; provision remains pending_review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "pending_review",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=169363&Keyword=",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-26"
+            }
+          ],
+          "notes": "Batch 02 did not verify article/clause status."
+        }
+      ]
     },
     {
       "id": "pending-nd-102-2024-c40da89517",
@@ -9662,14 +9716,41 @@
       "issued_date": null,
       "effective_date": null,
       "expiry_date": null,
-      "status": "pending_verification",
+      "status": "partially_effective",
       "verification": {
-        "status": "pending_verification",
-        "source": null,
-        "verified_at": null
+        "status": "partially_effective",
+        "verified_at": "2026-08-26",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/tw/Pages/vbpq-thuoctinh.aspx?ItemID=178259",
+        "source_title": "Nghị định 151/2025/NĐ-CP quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-26",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-07-01",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Batch 02 resolved abbreviated citation NĐ 151 to 151/2025/NĐ-CP using source context and official registry. Document is partially effective; provision remains pending_review."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "pending_review",
+          "amended_by": [],
+          "evidence": [
+            {
+              "url": "https://vbpl.vn/tw/Pages/vbpq-thuoctinh.aspx?ItemID=178259",
+              "authority": "CSDL quốc gia về văn bản pháp luật",
+              "accessed_at": "2026-08-26"
+            }
+          ],
+          "notes": "Batch 02 did not verify article/clause status."
+        }
+      ]
     },
     {
       "id": "pending-nd-151-2025-c06358a2e1",
@@ -10239,14 +10320,26 @@
       "issued_date": null,
       "effective_date": null,
       "expiry_date": null,
-      "status": "pending_verification",
+      "status": "effective",
       "verification": {
-        "status": "pending_verification",
-        "source": null,
-        "verified_at": null
+        "status": "effective",
+        "verified_at": "2026-08-26",
+        "verified_by": "codex-assisted",
+        "source_url": "https://vbpl.vn/TW/Pages/vbpq-thuoctinh.aspx?ItemID=181906&Keyword=",
+        "source_title": "Nghị định 226/2025/NĐ-CP sửa đổi, bổ sung một số điều của các nghị định quy định chi tiết thi hành Luật Đất đai",
+        "source_authority": "CSDL quốc gia về văn bản pháp luật",
+        "accessed_at": "2026-08-26",
+        "evidence_type": "official_registry",
+        "effective_from": "2025-08-15",
+        "effective_to": null,
+        "superseded_by": [],
+        "supersedes": [],
+        "notes": "Batch 02 resolved abbreviated citation NĐ 226 to 226/2025/NĐ-CP using source context and official registry."
       },
       "supersedes": [],
-      "superseded_by": []
+      "superseded_by": [],
+      "canonical_id": "canon-decree-226-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "document_status": "effective"
     },
     {
       "id": "pending-nd-226-2025-880c70eac4",

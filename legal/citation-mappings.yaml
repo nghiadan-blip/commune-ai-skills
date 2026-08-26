@@ -26,15 +26,22 @@
     {
       "old_registry_id": "pending-nd-102-32bc022a20",
       "raw_citation": "NĐ 102",
-      "canonical_id": null,
+      "canonical_id": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
       "affected_skills": [
         "dat-dai-xa"
       ],
       "occurrence_count": 24,
       "article_or_clause": null,
-      "ambiguity_status": "ambiguous",
-      "document_status": "pending_verification",
-      "provisions": []
+      "ambiguity_status": "resolved",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "pending_review",
+          "amended_by": [],
+          "evidence": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=169363&Keyword="
+        }
+      ]
     },
     {
       "old_registry_id": "pending-nd-151-2025-c06358a2e1",
@@ -585,15 +592,22 @@
     {
       "old_registry_id": "pending-nd-101-7fdaaded37",
       "raw_citation": "NĐ 101",
-      "canonical_id": null,
+      "canonical_id": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
       "affected_skills": [
         "dat-dai-xa"
       ],
       "occurrence_count": 6,
       "article_or_clause": null,
-      "ambiguity_status": "ambiguous",
-      "document_status": "pending_verification",
-      "provisions": []
+      "ambiguity_status": "resolved",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "pending_review",
+          "amended_by": [],
+          "evidence": "https://vbpl.vn/TW/Pages/ivbpq-toanvan.aspx?ItemID=169188&Keyword="
+        }
+      ]
     },
     {
       "old_registry_id": "pending-nd-140-2025-37adf7e46f",
@@ -644,14 +658,14 @@
     {
       "old_registry_id": "pending-nd-226-45ed1115ad",
       "raw_citation": "NĐ 226",
-      "canonical_id": null,
+      "canonical_id": "canon-decree-226-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
       "affected_skills": [
         "dat-dai-xa"
       ],
       "occurrence_count": 6,
       "article_or_clause": null,
-      "ambiguity_status": "ambiguous",
-      "document_status": "pending_verification",
+      "ambiguity_status": "resolved",
+      "document_status": "effective",
       "provisions": []
     },
     {
@@ -837,15 +851,22 @@
     {
       "old_registry_id": "pending-nd-151-1760595c17",
       "raw_citation": "NĐ 151",
-      "canonical_id": null,
+      "canonical_id": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
       "affected_skills": [
         "dat-dai-xa"
       ],
       "occurrence_count": 5,
       "article_or_clause": null,
-      "ambiguity_status": "ambiguous",
-      "document_status": "pending_verification",
-      "provisions": []
+      "ambiguity_status": "resolved",
+      "document_status": "partially_effective",
+      "provisions": [
+        {
+          "article": "unspecified",
+          "status": "pending_review",
+          "amended_by": [],
+          "evidence": "https://vbpl.vn/tw/Pages/vbpq-thuoctinh.aspx?ItemID=178259"
+        }
+      ]
     },
     {
       "old_registry_id": "pending-nd-193-2025-ef400c1a38",

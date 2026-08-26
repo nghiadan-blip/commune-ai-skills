@@ -748,6 +748,69 @@
       "canonical_document": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
       "affected_provision": "unspecified",
       "migration_priority": "P1"
+    },
+    {
+      "skill_id": "dat-dai-xa",
+      "current_reference": "NĐ 102",
+      "registry_id": "pending-nd-102-32bc022a20",
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "risk": "medium",
+      "recommended_action": "Verify article/clause status before skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=169363&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-26",
+          "title": "Nghị định 102/2024/NĐ-CP quy định chi tiết thi hành một số điều của Luật Đất đai"
+        }
+      ],
+      "migration_priority": "P1",
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "dat-dai-xa",
+      "current_reference": "NĐ 101",
+      "registry_id": "pending-nd-101-7fdaaded37",
+      "canonical_document": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "risk": "medium",
+      "recommended_action": "Verify article/clause status before skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/TW/Pages/ivbpq-toanvan.aspx?ItemID=169188&Keyword=",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-26",
+          "title": "Nghị định 101/2024/NĐ-CP quy định về điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận và Hệ thống thông tin đất đai"
+        }
+      ],
+      "migration_priority": "P1",
+      "status": "awaiting_skill_migration"
+    },
+    {
+      "skill_id": "dat-dai-xa",
+      "current_reference": "NĐ 151",
+      "registry_id": "pending-nd-151-1760595c17",
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "affected_provision": "unspecified",
+      "verified_status": "partially_effective",
+      "verified_replacement": null,
+      "risk": "medium",
+      "recommended_action": "Verify article/clause status before skill migration; do not auto-edit legacy content.",
+      "evidence": [
+        {
+          "url": "https://vbpl.vn/tw/Pages/vbpq-thuoctinh.aspx?ItemID=178259",
+          "authority": "CSDL quốc gia về văn bản pháp luật",
+          "accessed_at": "2026-08-26",
+          "title": "Nghị định 151/2025/NĐ-CP quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực đất đai"
+        }
+      ],
+      "migration_priority": "P1",
+      "status": "awaiting_skill_migration"
     }
   ]
 }

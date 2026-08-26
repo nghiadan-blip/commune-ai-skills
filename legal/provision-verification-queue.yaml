@@ -387,6 +387,60 @@
       ],
       "risk": "high",
       "source_mapping": "pending-ngh-d-nh-s-101-2024-nd-cp-d26c2187c6"
+    },
+    {
+      "skill_id": [
+        "dat-dai-xa"
+      ],
+      "canonical_document": "canon-decree-102-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "pending_review",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "article/clause-level amendment status",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-nd-102-32bc022a20",
+      "batch": "batch-02"
+    },
+    {
+      "skill_id": [
+        "dat-dai-xa"
+      ],
+      "canonical_document": "canon-decree-101-2024-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "pending_review",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "article/clause-level amendment status",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-nd-101-7fdaaded37",
+      "batch": "batch-02"
+    },
+    {
+      "skill_id": [
+        "dat-dai-xa"
+      ],
+      "canonical_document": "canon-decree-151-2025-n-cp-csdl-quoc-gia-ve-van-ban-phap-luat",
+      "article": "unspecified",
+      "clause": null,
+      "current_status": "pending_review",
+      "amendment_candidate": [],
+      "required_evidence": [
+        "official consolidated text",
+        "article/clause-level amendment status",
+        "accessed_at date"
+      ],
+      "risk": "high",
+      "source_mapping": "pending-nd-151-1760595c17",
+      "batch": "batch-02"
     }
   ]
 }
