@@ -123,6 +123,10 @@ def load_context_enriched_citations(root: Path) -> list[dict]:
     return load_data(root / "legal" / "context-enriched-citations.yaml").get("items", [])
 
 
+def load_legal_change_queue(root: Path) -> list[dict]:
+    return load_data(root / "legal" / "change-queue.yaml").get("changes", [])
+
+
 def identity_status_for(item: dict) -> str | None:
     identity = item.get("identity_verification")
     if isinstance(identity, dict):
@@ -839,6 +843,7 @@ def legal_audit(root: Path, report_date: str | None = None, create_issue: bool =
     references_scanned = audit["references_scanned"]
     status_counts = audit["status_counts"]
     affected_skills = audit["affected_skills"]
+    legal_changes = load_legal_change_queue(root)
     counts = {key: 0 for key in ("CRITICAL", "HIGH", "MEDIUM", "LOW")}
     for item in findings:
         counts[item["severity"]] = counts.get(item["severity"], 0) + 1
@@ -865,6 +870,36 @@ def legal_audit(root: Path, report_date: str | None = None, create_issue: bool =
         f"- Low: {counts['LOW']}",
         f"- Affected skills: {len(affected_skills)}",
         "",
+        "## New legal documents detected",
+        legal_change_rows(legal_changes, {"new_document"}),
+        "",
+        "## Potential replacements",
+        legal_change_rows([item for item in legal_changes if item.get("old_document") and item.get("new_document")]),
+        "",
+        "## Verified replacements",
+        legal_change_rows([item for item in legal_changes if item.get("verification_status") == "verified"]),
+        "",
+        "## Superseded documents",
+        legal_change_rows(legal_changes, {"superseded"}),
+        "",
+        "## Expired documents",
+        legal_change_rows(legal_changes, {"expired"}),
+        "",
+        "## Changed provisions",
+        legal_change_rows(legal_changes, {"amended", "supplemented", "partially_repealed", "fully_repealed", "provision_changed"}),
+        "",
+        "## Authority-impacting changes",
+        legal_change_rows([item for item in legal_changes if item.get("impact_level", 0) >= 3 or item.get("change_type") in {"authority_changed", "procedure_changed"}]),
+        "",
+        "## Blocked recommendations",
+        legal_change_rows([item for item in legal_changes if item.get("impact_level") == 4]),
+        "",
+        "## Pending verification",
+        legal_change_rows([item for item in legal_changes if item.get("verification_status") == "pending_verification"]),
+        "",
+        "## Pending remediation",
+        pending_remediation_rows(root),
+        "",
         "## Affected Skills",
         ", ".join(affected_skills) if affected_skills else "None",
         "",
@@ -890,6 +925,38 @@ def legal_audit(root: Path, report_date: str | None = None, create_issue: bool =
     out.write_text("\n".join(lines), encoding="utf-8")
     print(out)
     return out
+
+
+def legal_change_rows(changes: list[dict], change_types: set[str] | None = None) -> str:
+    rows = [item for item in changes if change_types is None or item.get("change_type") in change_types]
+    if not rows:
+        return "None"
+    lines = ["| Change | Type | Old | New | Verification | Impact | Skills |", "|---|---|---|---|---|---:|---|"]
+    for item in rows:
+        lines.append(
+            f"| {item.get('change_id')} | {item.get('change_type')} | {item.get('old_document') or 'NONE'} | "
+            f"{item.get('new_document') or 'NONE'} | {item.get('verification_status')} | {item.get('impact_level', 0)} | "
+            f"{', '.join(item.get('potential_skills', [])) or 'none'} |"
+        )
+    return "\n".join(lines)
+
+
+def pending_remediation_rows(root: Path) -> str:
+    items = [
+        item
+        for item in load_remediation_queue_items(root)
+        if item.get("status") in {"awaiting_skill_migration", "pending_human_review", "under_review"}
+    ]
+    if not items:
+        return "None"
+    lines = ["| Skill | Old reference | Candidate | Status | Action |", "|---|---|---|---|---|"]
+    for item in items:
+        lines.append(
+            f"| {item.get('skill_id')} | {item.get('old_reference') or item.get('current_reference') or item.get('registry_id') or 'UNKNOWN'} | "
+            f"{item.get('candidate_new_reference') or item.get('canonical_document') or 'PENDING_VERIFICATION'} | "
+            f"{item.get('status')} | {item.get('required_action') or item.get('recommended_action')} |"
+        )
+    return "\n".join(lines)
 
 
 def main(argv: list[str] | None = None) -> int:

@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "job_id": "daily-legal-discovery",
+      "name": "Daily Legal Discovery",
+      "schedule": "daily",
+      "recommended_time": "07:00",
+      "timezone": "Asia/Bangkok",
+      "command": "python scripts/legal_change_monitor.py --repo . --scan",
+      "actions_allowed": [
+        "scan",
+        "detect",
+        "queue",
+        "report"
+      ],
+      "actions_forbidden": [
+        "edit_skill",
+        "confirm_citation_identity",
+        "change_runtime_status",
+        "release",
+        "deploy"
+      ],
+      "status": "config_only"
+    }
+  ]
+}

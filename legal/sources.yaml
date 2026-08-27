@@ -1,0 +1,46 @@
+{
+  "sources": [
+    {
+      "source_id": "vbpl-national",
+      "name": "National legal document database",
+      "type": "official_web",
+      "authority": "National legal document database",
+      "jurisdiction": "country",
+      "base_url": "https://vbpl.vn",
+      "source_tier": 1,
+      "priority": 10,
+      "enabled": true,
+      "update_frequency": "daily",
+      "verification_required": true,
+      "notes": "Tier 1 official registry source. Discovery and verification evidence still require human review before skill updates."
+    },
+    {
+      "source_id": "manual-operator",
+      "name": "Manual operator supplied source",
+      "type": "manual_url",
+      "authority": "operator_supplied",
+      "jurisdiction": "country",
+      "base_url": null,
+      "source_tier": 2,
+      "priority": 50,
+      "enabled": true,
+      "update_frequency": "on_demand",
+      "verification_required": true,
+      "notes": "Operator supplied URLs or metadata are candidates only until verified against an official source."
+    },
+    {
+      "source_id": "uploaded-file",
+      "name": "Uploaded legal source file",
+      "type": "uploaded_file",
+      "authority": "operator_supplied",
+      "jurisdiction": "country",
+      "base_url": null,
+      "source_tier": 2,
+      "priority": 60,
+      "enabled": true,
+      "update_frequency": "on_demand",
+      "verification_required": true,
+      "notes": "Uploaded files are never authoritative by themselves."
+    }
+  ]
+}

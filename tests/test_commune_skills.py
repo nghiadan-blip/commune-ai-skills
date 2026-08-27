@@ -9,9 +9,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "commune_skills.py"
 MIGRATOR = ROOT / "scripts" / "skill_migrator.py"
+MONITOR = ROOT / "scripts" / "legal_change_monitor.py"
+IMPACT = ROOT / "scripts" / "legal_impact_analyzer.py"
 sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(ROOT))
 
 from citation_resolver import enrich_parsed_from_context, extract_article_clause, extract_authority, extract_year, parse_citation, queue_bucket, rank_candidates  # noqa: E402
+from legal_sources.base import SourcePolicyError, assert_tier_allows_verification, normalize_candidate, transition_allowed  # noqa: E402
+from legal_sources.manual import ManualSourceAdapter  # noqa: E402
+from legal_sources.uploaded_file import UploadedFileSourceAdapter  # noqa: E402
 
 
 def write_json(path: Path, data: dict) -> None:
@@ -95,6 +101,24 @@ def run_cli(root: Path, *args: str):
 def run_migrator(root: Path, *args: str):
     return subprocess.run(
         [sys.executable, str(MIGRATOR), "--repo", str(root), *args],
+        text=True,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+    )
+
+
+def run_monitor(root: Path, *args: str):
+    return subprocess.run(
+        [sys.executable, str(MONITOR), "--repo", str(root), *args],
+        text=True,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+    )
+
+
+def run_impact(root: Path, *args: str):
+    return subprocess.run(
+        [sys.executable, str(IMPACT), "--repo", str(root), *args],
         text=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
@@ -1041,6 +1065,272 @@ class CommuneSkillsTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0)
         self.assertTrue(report.exists())
         self.assertIn("# Weekly Legal Audit - 2026-08-24", report.read_text(encoding="utf-8"))
+
+
+class LegalChangeMonitorTests(unittest.TestCase):
+    def with_repo(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        root = make_repo(Path(temp.name))
+        write_json(
+            root / "legal" / "sources.yaml",
+            {
+                "sources": [
+                    {
+                        "source_id": "manual-operator",
+                        "name": "Manual",
+                        "type": "manual_url",
+                        "authority": "operator_supplied",
+                        "jurisdiction": "country",
+                        "base_url": None,
+                        "source_tier": 2,
+                        "priority": 10,
+                        "enabled": True,
+                        "update_frequency": "on_demand",
+                        "verification_required": True,
+                        "notes": "test",
+                    },
+                    {
+                        "source_id": "uploaded-file",
+                        "name": "Uploaded",
+                        "type": "uploaded_file",
+                        "authority": "operator_supplied",
+                        "jurisdiction": "country",
+                        "base_url": None,
+                        "source_tier": 2,
+                        "priority": 20,
+                        "enabled": True,
+                        "update_frequency": "on_demand",
+                        "verification_required": True,
+                        "notes": "test",
+                    },
+                    {
+                        "source_id": "tier-3",
+                        "name": "Blog",
+                        "type": "manual_url",
+                        "authority": "blog",
+                        "jurisdiction": "country",
+                        "base_url": None,
+                        "source_tier": 3,
+                        "priority": 30,
+                        "enabled": True,
+                        "update_frequency": "on_demand",
+                        "verification_required": True,
+                        "notes": "test",
+                    },
+                ]
+            },
+        )
+        write_json(root / "legal" / "source-policy.yaml", {"legal_source_mode": {"auto_skill_rewrite": False, "auto_citation_confirmation": False}})
+        write_json(root / "legal" / "change-queue.yaml", {"changes": []})
+        write_json(root / "legal" / "remediation-queue.yaml", {"items": []})
+        write_json(
+            root / "legal" / "canonical-documents.yaml",
+            {
+                "canonical_documents": [
+                    {
+                        "canonical_id": "canon-old",
+                        "document_number": "01/2026/ND-CP",
+                        "issuing_authority": "Gov",
+                        "status": "effective",
+                        "superseded_by": ["canon-new"],
+                        "amended_by": ["canon-amend"],
+                        "partially_repealed_by": [],
+                        "provisions": [{"provision": "Article 1", "status": "effective"}],
+                    },
+                    {
+                        "canonical_id": "canon-new",
+                        "document_number": "02/2026/ND-CP",
+                        "issuing_authority": "Gov",
+                        "status": "pending_verification",
+                        "supersedes": ["canon-old"],
+                        "amends": [],
+                        "partially_repeals": [],
+                        "provisions": [{"provision": "Article 1", "status": "pending_review"}],
+                    },
+                    {
+                        "canonical_id": "canon-amend",
+                        "document_number": "03/2026/ND-CP",
+                        "issuing_authority": "Gov",
+                        "status": "pending_verification",
+                        "supersedes": [],
+                        "amends": ["canon-old"],
+                        "partially_repeals": [],
+                        "provisions": [{"provision": "Article 1", "status": "amended", "amended_by": ["canon-amend"]}],
+                    },
+                ]
+            },
+        )
+        return root
+
+    def manual_payload(self, **extra):
+        payload = {
+            "title": "New decree",
+            "document_number": "02/2026/ND-CP",
+            "document_type": "decree",
+            "issuing_authority": "Gov",
+            "source_url": "https://official.example/doc",
+            "old_document": "canon-old",
+            "change_type": "superseded",
+            "affected_provisions": ["Article 1"],
+        }
+        payload.update(extra)
+        return json.dumps(payload)
+
+    def test_source_registry_parsing(self):
+        root = self.with_repo()
+        result = run_monitor(root, "--dry-run")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn('"mode": "dry-run"', result.stdout)
+
+    def test_source_tier_rules(self):
+        candidate = normalize_candidate({"source_tier": 3, "verification_status": "verified", "title": "blog"})
+        with self.assertRaises(SourcePolicyError):
+            assert_tier_allows_verification(candidate)
+
+    def test_manual_candidate_ingestion(self):
+        root = self.with_repo()
+        source = json.loads((root / "legal" / "sources.yaml").read_text(encoding="utf-8"))["sources"][0]
+        candidates = ManualSourceAdapter(source).candidates(self.manual_payload())
+        self.assertEqual(candidates[0]["source_type"], "manual_url")
+
+    def test_uploaded_file_candidate_ingestion(self):
+        root = self.with_repo()
+        source = json.loads((root / "legal" / "sources.yaml").read_text(encoding="utf-8"))["sources"][1]
+        uploaded = root / "upload.txt"
+        uploaded.write_text(self.manual_payload(title="Uploaded decree"), encoding="utf-8")
+        candidates = UploadedFileSourceAdapter(source).candidates(str(uploaded))
+        self.assertFalse(candidates[0]["authoritative"])
+        self.assertTrue(candidates[0]["verification_required"])
+
+    def test_candidate_normalization(self):
+        candidate = normalize_candidate({"title": "A", "document_type": "nghi dinh", "raw_metadata": {"x": 1}})
+        self.assertEqual(candidate["document_type"], "decree")
+        self.assertIn("fingerprint", candidate)
+
+    def test_duplicate_detection(self):
+        root = self.with_repo()
+        args = ("--scan", "--source", "manual-operator", "--document", self.manual_payload())
+        self.assertEqual(run_monitor(root, *args).returncode, 0)
+        self.assertEqual(run_monitor(root, *args).returncode, 0)
+        queue = json.loads((root / "legal" / "change-queue.yaml").read_text(encoding="utf-8"))
+        self.assertEqual(len(queue["changes"]), 1)
+
+    def test_candidate_lifecycle_gating(self):
+        self.assertFalse(transition_allowed("candidate", "verified", has_evidence=False))
+        self.assertTrue(transition_allowed("candidate", "pending_verification"))
+
+    def test_verification_gating(self):
+        self.assertTrue(transition_allowed("pending_verification", "verified", has_evidence=True))
+
+    def test_superseded_relationship(self):
+        root = self.with_repo()
+        change = root / "change.json"
+        write_json(change, {"old_document": "canon-old", "new_document": "canon-new", "change_type": "superseded"})
+        result = run_impact(root, "--change-file", str(change))
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn('"impact_level_counts"', result.stdout)
+
+    def test_amended_relationship(self):
+        root = self.with_repo()
+        make_skill(root, "amended-skill", refs=[{"canonical_id": "canon-old", "raw_citation": "old"}])
+        change = root / "change.json"
+        write_json(change, {"old_document": "canon-old", "new_document": "canon-amend", "change_type": "amended"})
+        self.assertIn('"impact_level": 2', run_impact(root, "--change-file", str(change)).stdout)
+
+    def test_provision_level_change(self):
+        root = self.with_repo()
+        make_skill(root, "provision-change-skill", refs=[{"canonical_id": "canon-old", "raw_citation": "old"}])
+        change = root / "change.json"
+        write_json(change, {"old_document": "canon-old", "change_type": "provision_changed", "affected_provisions": ["Article 1"]})
+        self.assertIn("Article 1", run_impact(root, "--change-file", str(change)).stdout)
+
+    def assert_level(self, change_type, expected):
+        root = self.with_repo()
+        make_skill(root, f"level-{expected}-skill", refs=[{"canonical_id": "canon-old", "raw_citation": "old"}])
+        change = root / "change.json"
+        write_json(change, {"old_document": "canon-old", "change_type": change_type})
+        self.assertIn(f'"impact_level": {expected}', run_impact(root, "--change-file", str(change)).stdout)
+
+    def test_impact_level_0(self):
+        root = self.with_repo()
+        change = root / "change.json"
+        write_json(change, {"change_type": "new_document"})
+        self.assertIn('"impact_level_counts": {}', run_impact(root, "--change-file", str(change)).stdout)
+
+    def test_impact_level_1(self):
+        self.assert_level("new_document", 1)
+
+    def test_impact_level_2(self):
+        self.assert_level("amended", 2)
+
+    def test_impact_level_3(self):
+        self.assert_level("authority_changed", 3)
+
+    def test_impact_level_4(self):
+        self.assert_level("expired", 4)
+
+    def test_probable_citation_protection(self):
+        candidate = normalize_candidate({"title": "A", "identity_status": "probable"})
+        self.assertEqual(candidate["identity_status"], "probable")
+
+    def test_ambiguous_citation_protection(self):
+        candidate = normalize_candidate({"title": "A", "identity_status": "ambiguous"})
+        self.assertEqual(candidate["identity_status"], "ambiguous")
+
+    def test_unresolved_citation_protection(self):
+        candidate = normalize_candidate({"title": "A"})
+        self.assertEqual(candidate["identity_status"], "unresolved")
+
+    def test_local_document_guard(self):
+        root = self.with_repo()
+        source = json.loads((root / "legal" / "sources.yaml").read_text(encoding="utf-8"))["sources"][0]
+        payload = self.manual_payload(jurisdiction="commune", issuing_authority=None)
+        candidate = ManualSourceAdapter(source).candidates(payload)[0]
+        self.assertEqual(candidate["jurisdiction"], "commune")
+        self.assertTrue(candidate["verification_required"])
+
+    def test_remediation_queue_idempotency(self):
+        root = self.with_repo()
+        make_skill(root, "remediate-skill", refs=[{"canonical_id": "canon-old", "raw_citation": "old"}])
+        args = ("--scan", "--source", "manual-operator", "--document", self.manual_payload())
+        run_monitor(root, *args)
+        run_monitor(root, *args)
+        items = json.loads((root / "legal" / "remediation-queue.yaml").read_text(encoding="utf-8"))["items"]
+        self.assertEqual(len(items), 1)
+
+    def test_change_queue_idempotency(self):
+        root = self.with_repo()
+        args = ("--scan", "--source", "manual-operator", "--document", self.manual_payload())
+        run_monitor(root, *args)
+        run_monitor(root, *args)
+        changes = json.loads((root / "legal" / "change-queue.yaml").read_text(encoding="utf-8"))["changes"]
+        self.assertEqual(len(changes), 1)
+
+    def test_no_auto_skill_update(self):
+        root = self.with_repo()
+        skill = make_skill(root, "stable-skill", refs=[{"canonical_id": "canon-old", "raw_citation": "old"}])
+        before = (skill / "SKILL.md").read_text(encoding="utf-8")
+        result = run_monitor(root, "--scan", "--source", "manual-operator", "--document", self.manual_payload())
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(before, (skill / "SKILL.md").read_text(encoding="utf-8"))
+
+    def test_no_auto_runtime_status_change(self):
+        root = self.with_repo()
+        skill = make_skill(root, "runtime-skill", refs=[{"canonical_id": "canon-old", "raw_citation": "old"}], manifest_extra={"runtime_status": "guarded"})
+        before = json.loads((skill / "manifest.yaml").read_text(encoding="utf-8"))["runtime_status"]
+        run_monitor(root, "--scan", "--source", "manual-operator", "--document", self.manual_payload(change_type="expired"))
+        after = json.loads((skill / "manifest.yaml").read_text(encoding="utf-8"))["runtime_status"]
+        self.assertEqual(before, after)
+
+    def test_weekly_audit_legal_change_sections(self):
+        root = self.with_repo()
+        write_json(root / "legal" / "change-queue.yaml", {"changes": [{"change_id": "chg-1", "change_type": "expired", "verification_status": "pending_verification", "impact_level": 4, "potential_skills": ["x"]}]})
+        make_skill(root, "audit-change-skill")
+        run_cli(root, "legal-audit", "--date", "2026-08-24")
+        report = (root / "reports" / "legal-audit" / "2026-08-24.md").read_text(encoding="utf-8")
+        self.assertIn("## New legal documents detected", report)
+        self.assertIn("## Blocked recommendations", report)
 
 
 if __name__ == "__main__":

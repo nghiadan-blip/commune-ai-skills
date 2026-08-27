@@ -1,0 +1,27 @@
+{
+  "legal_source_mode": {
+    "automatic": true,
+    "user_submission": true,
+    "manual_check": true,
+    "verification_required": true,
+    "auto_skill_rewrite": false,
+    "auto_citation_confirmation": false
+  },
+  "tier_policy": {
+    "tier_1_can_verify": true,
+    "tier_2_requires_human_review": true,
+    "tier_3_discovery_only": true,
+    "tier_3_forbidden_actions": [
+      "change_document_status",
+      "confirm_superseded",
+      "confirm_effective",
+      "confirm_citation_identity"
+    ]
+  },
+  "no_auto_update": {
+    "skill_md": false,
+    "authority_logic": false,
+    "runtime_status": false,
+    "citation_identity": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "canonical_document_relationship_fields": {
+    "status": "Whole-document status. Does not imply every provision is unchanged.",
+    "effective_from": "Document-level effective start date when verified.",
+    "effective_to": "Document-level effective end date when verified.",
+    "supersedes": "Canonical document IDs replaced by this document.",
+    "superseded_by": "Canonical document IDs replacing this document.",
+    "amends": "Canonical document IDs amended by this document.",
+    "amended_by": "Canonical document IDs amending this document.",
+    "partially_repeals": "Canonical document IDs partly repealed by this document.",
+    "partially_repealed_by": "Canonical document IDs partly repealing this document.",
+    "provisions": [
+      {
+        "provision": "Article, clause, point, form, appendix, or unspecified provision.",
+        "status": "effective|amended|supplemented|partially_repealed|fully_repealed|superseded|expired|unknown|pending_review",
+        "amended_by": [],
+        "repealed_by": [],
+        "evidence": [],
+        "notes": "Provision status is tracked separately from document status."
+      }
+    ]
+  },
+  "backward_compatibility": "Existing registry records remain valid. Missing relationship arrays are interpreted as empty arrays."
+}
