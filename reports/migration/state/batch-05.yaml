@@ -1,0 +1,51 @@
+{
+  "batch_id": "batch-05",
+  "state": "migrated_guarded",
+  "updated_at": "2026-08-27T15:15:51+07:00",
+  "checks": [
+    {
+      "status": "PASS",
+      "message": "thi-dua-khen-thuong-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "thi-dua-khen-thuong-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "quy-hoach-xay-dung-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "quy-hoach-xay-dung-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "tu-phap-ho-tich-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "tu-phap-ho-tich-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "mtqg-dtts-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "mtqg-dtts-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "chuong-trinh-mtqg-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "chuong-trinh-mtqg-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "preflight passed"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "batch_id": "batch-05",
+  "description": "Migration Batch 05. Apply only the five skills selected by the refreshed planner after Batch 04.",
+  "skills": [
+    {
+      "skill_id": "thi-dua-khen-thuong-xa",
+      "source_path": "skills/unclassified/thi-dua-khen-thuong-xa",
+      "target_domain": "administration",
+      "target_path": "skills/administration/thi-dua-khen-thuong-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 05 high-risk: preserve commendation authority, council role, funding, standards, and upper-level submission guards."
+    },
+    {
+      "skill_id": "quy-hoach-xay-dung-xa",
+      "source_path": "skills/unclassified/quy-hoach-xay-dung-xa",
+      "target_domain": "economy",
+      "target_path": "skills/economy/quy-hoach-xay-dung-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 05 high-risk: preserve planning, appraisal, approval, adjustment, consultation, and consultant-selection authority guards."
+    },
+    {
+      "skill_id": "tu-phap-ho-tich-xa",
+      "source_path": "skills/unclassified/tu-phap-ho-tich-xa",
+      "target_domain": "justice-security",
+      "target_path": "skills/justice-security/tu-phap-ho-tich-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 05 high-risk: preserve civil status, certification, delegation, personal-data, signing, and processing-deadline guards."
+    },
+    {
+      "skill_id": "mtqg-dtts-xa",
+      "source_path": "skills/unclassified/mtqg-dtts-xa",
+      "target_domain": "social",
+      "target_path": "skills/social/mtqg-dtts-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 05 high-risk: preserve DTTS/MN program eligibility, capital allocation, investor, payment file, and local guidance guards."
+    },
+    {
+      "skill_id": "chuong-trinh-mtqg-xa",
+      "source_path": "skills/unclassified/chuong-trinh-mtqg-xa",
+      "target_domain": "social",
+      "target_path": "skills/social/chuong-trinh-mtqg-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 05 high-risk: preserve MTQG coordination boundaries; review canonical mtqg-ntm-xa, mtqg-giam-ngheo-xa, and mtqg-dtts-xa dependency candidates without creating false dependencies."
+    }
+  ]
+}

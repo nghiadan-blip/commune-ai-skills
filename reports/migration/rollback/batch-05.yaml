@@ -1,0 +1,83 @@
+{
+  "batch_id": "batch-05",
+  "created_at": "2026-08-27T15:15:50+07:00",
+  "items": [
+    {
+      "skill_id": "thi-dua-khen-thuong-xa",
+      "source_path": "skills/unclassified/thi-dua-khen-thuong-xa",
+      "target_path": "skills/administration/thi-dua-khen-thuong-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-05/thi-dua-khen-thuong-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "1e9ad0bd6a16c3a1b2d8cae86d8f7a37757801dba131678aa5de5c4a1cd80379",
+        "references.yaml": "b06383252a6f6aed1df6990de42ae06b466b2550c9b15448917e81af78f0a0d8",
+        "SKILL.md": "d22783fd565ca2221f3b6c8db79a1a355a5cc48892b0b00abfd0ed4153c6556e",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "quy-hoach-xay-dung-xa",
+      "source_path": "skills/unclassified/quy-hoach-xay-dung-xa",
+      "target_path": "skills/economy/quy-hoach-xay-dung-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-05/quy-hoach-xay-dung-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "783f9e61e4d38614f2cd5af1a54d73c1ec7ca124de063d7a72f9878617cda417",
+        "references/quy-hoach-do-thi-nong-thon-xa.md": "1d3381cd475c83a3337356bf4dbd77a52821b29da8d5a3977104796e5243478d",
+        "references.yaml": "1bcc5b23e48ad0d87a367b06a2c31e59a1984eb575aab7b2a73d63eb31ceec0e",
+        "SKILL.md": "89215850037ecf61cbf5b8d707e8effd52c1cf4c646b2007c810f5f7082db74a",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "tu-phap-ho-tich-xa",
+      "source_path": "skills/unclassified/tu-phap-ho-tich-xa",
+      "target_path": "skills/justice-security/tu-phap-ho-tich-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-05/tu-phap-ho-tich-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "d1c11fb7685cb852966d8511a02c1e59208044176d478d8c6691e6524951512c",
+        "references.yaml": "7c59e0a46a2f615f1aaac6d0d400c96ecb91ada1d0ee5a0f51e45a84676c667d",
+        "SKILL.md": "ddfc837a99e45bcf12ca57d8a5d5d7cd99d21a5e11da663de0f8d1a1798a69e1",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "mtqg-dtts-xa",
+      "source_path": "skills/unclassified/mtqg-dtts-xa",
+      "target_path": "skills/social/mtqg-dtts-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-05/mtqg-dtts-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "b68b096ad36bb57affc5d42a3ed18921de5f0ead9e981dee124530d0b0c3c863",
+        "references.yaml": "46e369c852c3651918c973e9fcc4ee5493ed708272a4c0ee8da30dd3346b4baa",
+        "SKILL.md": "b6ca07593256facbca72426f615e4e5eedf5d9749509b16108664ead93dddb9c",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "chuong-trinh-mtqg-xa",
+      "source_path": "skills/unclassified/chuong-trinh-mtqg-xa",
+      "target_path": "skills/social/chuong-trinh-mtqg-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-05/chuong-trinh-mtqg-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "007d14dc3f80a3932c118cb1c34f58a9ba380048cf4572efb0b0ed31088c7b5e",
+        "references.yaml": "88d75cfe6dab38d6cdd6127477b308d8507496f4628e27646049f5d62b393347",
+        "SKILL.md": "6613ff5e8812338903b2ac2955506e84de285f027a927c78e7d758b9968f7c6e",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    }
+  ],
+  "note": "Rollback affects migration files and registry only; legal evidence files are not removed."
+}
