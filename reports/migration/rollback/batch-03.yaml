@@ -1,0 +1,127 @@
+{
+  "batch_id": "batch-03",
+  "created_at": "2026-08-27T10:06:47+07:00",
+  "items": [
+    {
+      "skill_id": "danh-gia-cong-chuc-xa",
+      "source_path": "skills/unclassified/danh-gia-cong-chuc-xa",
+      "target_path": "skills/administration/danh-gia-cong-chuc-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-03/danh-gia-cong-chuc-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "b23e7b4ed175ae052fbbdc4a37bb845df2e057e9f2330676e86dd6b441ee105a",
+        "references.yaml": "4b4e5d73eaac17505d713a4585cae141fdea8a0a517c3742d912ea7bd497cf83",
+        "SKILL.md": "49809463f8375d8d5719bf63778e85a1b8f6dc6706bb54274c7c8b3ae3842c52",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "mot-cua-pvhcc-xa",
+      "source_path": "skills/unclassified/mot-cua-pvhcc-xa",
+      "target_path": "skills/administration/mot-cua-pvhcc-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-03/mot-cua-pvhcc-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "d05a208c3feddb7b9c2037964206646e0c91c6fab71ad749e4a6a2a1471283ca",
+        "references.yaml": "23d7860357104965638a415333c53f207bd3cf205b166e198e87271341f2f2dd",
+        "SKILL.md": "669bf1e139de39608ec8c8f9ca026762d2b4076717b5af117aec8e7e27043ef4",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "kinh-te-hop-tac-lang-nghe-xa",
+      "source_path": "skills/unclassified/kinh-te-hop-tac-lang-nghe-xa",
+      "target_path": "skills/economy/kinh-te-hop-tac-lang-nghe-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-03/kinh-te-hop-tac-lang-nghe-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "8fe4b5ba29ed871f1f8aa6c3c957917d9e6b67ee6917f2b3f26498ddf44d3ec5",
+        "references.yaml": "4f3e01dad0eadefcf4584a9d4ee1f7d904d75b41c9d2afb0d0956573e0d8ee9f",
+        "SKILL.md": "07482d09b870e0275a582eea21d8b6b8ca58f5724f61b13c0bdca74e312544cf",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "quan-ly-cong-thuong-xa",
+      "source_path": "skills/unclassified/quan-ly-cong-thuong-xa",
+      "target_path": "skills/economy/quan-ly-cong-thuong-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-03/quan-ly-cong-thuong-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "4a7ae76c96d132ef9c5352eeab8ccf4fa9529945a50476b5fe260c19b0a0e657",
+        "references.yaml": "edae7738192c3b0c80042cac18ee8a8b8fff6560708972f73af7ae1f018d7264",
+        "SKILL.md": "a4f89811512003c00a6e35739f9f0eb104abeb8b5fc4bd72dd402a0ed53ad6e4",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "an-ninh-trat-tu-xa",
+      "source_path": "skills/unclassified/an-ninh-trat-tu-xa",
+      "target_path": "skills/justice-security/an-ninh-trat-tu-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-03/an-ninh-trat-tu-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "312ca9c71cc0a8627bc732c9ff788f9f3a921ab91087d2551a895005e703d62a",
+        "references.yaml": "79a464c877a93a7f6c3b80892337b3bf814442bc7056fb8b01b46a76fbbd7eb9",
+        "SKILL.md": "cafdec950f043dad7d1bbc2a1020a5ec10200fa57b5a0d85380545d088652dec",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "ban-giao-ho-so-sap-xep-giao-duc-xa",
+      "source_path": "skills/unclassified/ban-giao-ho-so-sap-xep-giao-duc-xa",
+      "target_path": "skills/social/ban-giao-ho-so-sap-xep-giao-duc-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-03/ban-giao-ho-so-sap-xep-giao-duc-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "fbaed16feac8224a3b938a054d042f68ddf74df19d2f35c4766cb966a885fb5c",
+        "references.yaml": "424a9ae42b4236961923c8fdf54a9742b2cbbfef5addbcc31365f89047867678",
+        "SKILL.md": "3da7a5d5b140b508f9f450dff8f96f58941027fe98f570f4285580e61950681d",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "quan-ly-y-te-xa",
+      "source_path": "skills/unclassified/quan-ly-y-te-xa",
+      "target_path": "skills/social/quan-ly-y-te-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-03/quan-ly-y-te-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "470648d5ebf486a8fbba66e6a12d088419b8dbb9d03f48252f16288f6f170733",
+        "references.yaml": "40429e3ae54eedf5e63f83ca7521d2f772ba5346fc4a52628fc2cb13d78a8b43",
+        "SKILL.md": "1c36e4410e59c79b1bc605b7a925c962d933c172b7709b5c140cd3eab69d9ceb",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "van-hoa-the-thao-xa",
+      "source_path": "skills/unclassified/van-hoa-the-thao-xa",
+      "target_path": "skills/social/van-hoa-the-thao-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-03/van-hoa-the-thao-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "0ce421f03d986e3349fd9554e69e8ff3ffcc742114a915f11db675ff265b5fcb",
+        "references.yaml": "0c8345c85a80f3562db00b54a86e9490d1fb3491f162332f97fad09553c4d579",
+        "SKILL.md": "209bc99b37327f23bfde3853173bd81e5f8e9f514ea8d9c3656ddccdaac8f08e",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    }
+  ],
+  "note": "Rollback affects migration files and registry only; legal evidence files are not removed."
+}

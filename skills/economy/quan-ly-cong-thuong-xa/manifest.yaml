@@ -1,0 +1,27 @@
+{
+  "id": "quan-ly-cong-thuong-xa",
+  "name": "quan-ly-cong-thuong-xa",
+  "version": "0.8.0",
+  "status": "migrated",
+  "scope": {
+    "level": "commune",
+    "domain": "economy"
+  },
+  "risk_level": "high",
+  "dependencies": [],
+  "last_verified": "2026-08-27",
+  "compliance_state": "legacy_needs_migration",
+  "review_state": "pending_review",
+  "source_path": "D:\\1.Skill_dieu_hanh_xa\\skills\\quan-ly-cong-thuong-xa",
+  "domain": "economy",
+  "runtime_status": "guarded",
+  "migration_status": "migrated_batch-03",
+  "legal_verification_status": "guarded_pending_legal_review",
+  "localization_required": true,
+  "last_reviewed": "2026-08-27",
+  "legacy_source": "reports/migration/legacy-source/batch-03/quan-ly-cong-thuong-xa",
+  "canonical_path": "skills/economy/quan-ly-cong-thuong-xa",
+  "authority_guard_required": true,
+  "legal_guard_required": true,
+  "migration_notes": "Batch 03 high-risk: preserve industry/trade authority guards; do not assume commune competence over specialized approvals."
+}

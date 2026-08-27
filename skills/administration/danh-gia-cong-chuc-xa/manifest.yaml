@@ -1,0 +1,27 @@
+{
+  "id": "danh-gia-cong-chuc-xa",
+  "name": "danh-gia-cong-chuc-xa",
+  "version": "0.8.0",
+  "status": "migrated",
+  "scope": {
+    "level": "commune",
+    "domain": "administration"
+  },
+  "risk_level": "high",
+  "dependencies": [],
+  "last_verified": "2026-08-27",
+  "compliance_state": "legacy_needs_migration",
+  "review_state": "pending_review",
+  "source_path": "D:\\1.Skill_dieu_hanh_xa\\skills\\danh-gia-cong-chuc-xa",
+  "domain": "administration",
+  "runtime_status": "guarded",
+  "migration_status": "migrated_batch-03",
+  "legal_verification_status": "guarded_pending_legal_review",
+  "localization_required": true,
+  "last_reviewed": "2026-08-27",
+  "legacy_source": "reports/migration/legacy-source/batch-03/danh-gia-cong-chuc-xa",
+  "canonical_path": "skills/administration/danh-gia-cong-chuc-xa",
+  "authority_guard_required": true,
+  "legal_guard_required": true,
+  "migration_notes": "Batch 03 high-risk: preserve authority and performance-evaluation guards; do not infer commune authority without verified basis."
+}

@@ -1,0 +1,75 @@
+{
+  "batch_id": "batch-03",
+  "state": "migrated_guarded",
+  "updated_at": "2026-08-27T10:06:49+07:00",
+  "checks": [
+    {
+      "status": "PASS",
+      "message": "danh-gia-cong-chuc-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "danh-gia-cong-chuc-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "mot-cua-pvhcc-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "mot-cua-pvhcc-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "kinh-te-hop-tac-lang-nghe-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "kinh-te-hop-tac-lang-nghe-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "quan-ly-cong-thuong-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "quan-ly-cong-thuong-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "an-ninh-trat-tu-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "an-ninh-trat-tu-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "ban-giao-ho-so-sap-xep-giao-duc-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "ban-giao-ho-so-sap-xep-giao-duc-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "quan-ly-y-te-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "quan-ly-y-te-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "van-hoa-the-thao-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "van-hoa-the-thao-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "preflight passed"
+    }
+  ]
+}
