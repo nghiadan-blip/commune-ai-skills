@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {
+      "id": "bao-tro-xa-hoi-xa-edge-incomplete-evidence",
+      "input": "A request with incomplete legal or locality evidence.",
+      "expected": ["preserve raw citation", "ask for missing evidence", "avoid production-safe claim"],
+      "must_not": ["auto-rewrite probable citation"]
+    }
+  ],
+  "status": "migrated_v0.8"
+}

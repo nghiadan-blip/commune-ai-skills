@@ -1,0 +1,149 @@
+{
+  "references": [
+    {
+      "registry_id": "pending-lu-t-an-ninh-m-ng-2025-41dcb1fbde",
+      "raw_citation": "Luật An ninh mạng 2025",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-lu-t-an-ninh-m-ng-2025-41dcb1fbde"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-ngh-quy-t-52-812a830d06",
+      "raw_citation": "Nghị quyết 52",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-ngh-quy-t-52-812a830d06"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-13-2023-4a40c7c258",
+      "raw_citation": "NĐ 13/2023",
+      "occurrences": 1,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-nd-13-2023-4a40c7c258"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-nd-13-2023-nd-cp-38df65a922",
+      "raw_citation": "NĐ 13/2023/NĐ-CP",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-nd-13-2023-nd-cp-38df65a922"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-qd-433-qd-ttg-1140ff3981",
+      "raw_citation": "QĐ 433/QĐ-TTg",
+      "occurrences": 4,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-qd-433-qd-ttg-1140ff3981"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-qd-51-2025-qd-ttg-a0c39c918b",
+      "raw_citation": "QĐ 51/2025/QĐ-TTg",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-qd-51-2025-qd-ttg-a0c39c918b"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    },
+    {
+      "registry_id": "pending-qd-942-qd-ttg-a88d5cb48d",
+      "raw_citation": "QĐ 942/QĐ-TTg",
+      "occurrences": 2,
+      "source_files": [
+        "SKILL.md"
+      ],
+      "verification_status": "pending_verification",
+      "canonical_id": null,
+      "identity_status": "unresolved",
+      "document_status": "pending_verification",
+      "provision_status": "not_reviewed",
+      "source": {
+        "source_files": [
+          "SKILL.md"
+        ],
+        "registry_id": "pending-qd-942-qd-ttg-a88d5cb48d"
+      },
+      "migration_guard": "unresolved_identity_do_not_rewrite_raw_citation; document_pending_verification_requires_guard"
+    }
+  ],
+  "migration": {
+    "version": "0.8.0",
+    "provenance_required": true,
+    "probable_identity_policy": "do_not_rewrite_raw_citation"
+  }
+}

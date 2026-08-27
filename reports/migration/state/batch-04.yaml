@@ -1,0 +1,59 @@
+{
+  "batch_id": "batch-04",
+  "state": "migrated_guarded",
+  "updated_at": "2026-08-27T13:02:42+07:00",
+  "checks": [
+    {
+      "status": "PASS",
+      "message": "chuyen-doi-so-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "chuyen-doi-so-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "quan-ly-moi-truong-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "quan-ly-moi-truong-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "quan-ly-lam-nghiep-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "quan-ly-lam-nghiep-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "cong-dan-cu-tru-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "cong-dan-cu-tru-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "bao-tro-xa-hoi-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "bao-tro-xa-hoi-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "dieu-hanh-dang-uy-xa: manifest.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "dieu-hanh-dang-uy-xa: references.yaml parses"
+    },
+    {
+      "status": "PASS",
+      "message": "preflight passed"
+    }
+  ]
+}

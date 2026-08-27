@@ -1,0 +1,99 @@
+{
+  "batch_id": "batch-04",
+  "created_at": "2026-08-27T13:02:41+07:00",
+  "items": [
+    {
+      "skill_id": "chuyen-doi-so-xa",
+      "source_path": "skills/unclassified/chuyen-doi-so-xa",
+      "target_path": "skills/administration/chuyen-doi-so-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-04/chuyen-doi-so-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "3105115a5a50a9d94cc1e68bebb17d234306736f98c65d8a3e9c40bb3f9e1e25",
+        "references.yaml": "ea483a341e6202e19ef2153b615593c8f38a2e4ca0a0cd591cccdaace502e2df",
+        "SKILL.md": "091c60a9fd1031d69f195df37d1c386fcb3b00fecc1f52016a3e36249a9b83ce",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "quan-ly-moi-truong-xa",
+      "source_path": "skills/unclassified/quan-ly-moi-truong-xa",
+      "target_path": "skills/economy/quan-ly-moi-truong-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-04/quan-ly-moi-truong-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "bfe7c1c4cf7d2936cfabe27be16d8652339638f54eab4de84de12dc18b9e7a7c",
+        "references.yaml": "3cea8e2abde529d583ed471fd4b88b8b2026f8b9bedcfc15db0e1944db263de9",
+        "SKILL.md": "1b75968aa69ade419d52d0d0e53603a516d9d11000af5de77a3b1fadcfc74a16",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "quan-ly-lam-nghiep-xa",
+      "source_path": "skills/unclassified/quan-ly-lam-nghiep-xa",
+      "target_path": "skills/economy/quan-ly-lam-nghiep-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-04/quan-ly-lam-nghiep-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "8a5741097ed15f4d9552e766ba4190f6d8de5c3410b946775f2a3f01d99ce27e",
+        "references.yaml": "f11f29759119fe3bf02e4a0a1fea333bffb481f887966a5d3bae735628846c6f",
+        "SKILL.md": "e9d1f5c2ef911b48f95acb7ec214bafcbbe8d19cf0f84365fffcf1a336e10621",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "cong-dan-cu-tru-xa",
+      "source_path": "skills/unclassified/cong-dan-cu-tru-xa",
+      "target_path": "skills/justice-security/cong-dan-cu-tru-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-04/cong-dan-cu-tru-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "43acb74a83a66505dc65400fbe967f7249a9bb054fbf4af415de6db729b98181",
+        "references.yaml": "9f025d13be68fa54508884db6005ce9e822fb87f26e8278c91e1021bceb3db07",
+        "SKILL.md": "ad273ed0bab2da83b6ed4f1313f627002d35435d938a95b8e2a4713e2e23b4df",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "bao-tro-xa-hoi-xa",
+      "source_path": "skills/unclassified/bao-tro-xa-hoi-xa",
+      "target_path": "skills/social/bao-tro-xa-hoi-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-04/bao-tro-xa-hoi-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "47e1b74728880ed8289c66d1382dd3e74d5c9c4ce3573acd02f82ab172240a18",
+        "references.yaml": "67991d16db8617902dcc791ce6518436512a3e3d2969fc861afb0c60a1285ebd",
+        "SKILL.md": "74476e88ca7e29f8ac485d9f0a902ead3c981509e6791d319f96341e4145cc58",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    },
+    {
+      "skill_id": "dieu-hanh-dang-uy-xa",
+      "source_path": "skills/unclassified/dieu-hanh-dang-uy-xa",
+      "target_path": "skills/party/dieu-hanh-dang-uy-xa",
+      "legacy_path": "reports/migration/legacy-source/batch-04/dieu-hanh-dang-uy-xa",
+      "legacy_checksums": {
+        "CHANGELOG.md": "99bed01e9e30fd5fbbfc8e22061987074bcdd372f09524f3ba81ca9978e83c4a",
+        "manifest.yaml": "7638fed41ecb1bbb741a2b8149e19ff4c3b9f6ac577d1c9c166002f3b58b3d9a",
+        "references/danh-muc-viec-xin-y-kien-dang.md": "5fc6f83cdf9cd18d484092fc531e5164104caf9a62f4eb9cddd3fdb9c3dce4d9",
+        "references/so-do-quan-he-dang-chinh-quyen.md": "e6bd42fbd41bc521956bd3327420aa5c8f2e3d736d236965e97459a9e51f9c90",
+        "references.yaml": "db4034ba2fcb6341a2829c77583feb951987e6f4ca2a4ba8083e5b04d6dda193",
+        "SKILL.md": "b2948c2a55a3359d5ef40e53b04c000c708675ea106996a0ae049bc009214f0c",
+        "tests/authority.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/edge-cases.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112",
+        "tests/normal.yaml": "3a04bd7a370a8d687703e8f2d7ea52205df25cc034c0a74dbcc57f0347899112"
+      }
+    }
+  ],
+  "note": "Rollback affects migration files and registry only; legal evidence files are not removed."
+}

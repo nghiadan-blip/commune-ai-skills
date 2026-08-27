@@ -1,0 +1,90 @@
+{
+  "batch_id": "batch-04",
+  "description": "Migration Batch 04. Apply only the six skills selected by the refreshed planner after Batch 03 and Legal Change Monitor.",
+  "skills": [
+    {
+      "skill_id": "chuyen-doi-so-xa",
+      "source_path": "skills/unclassified/chuyen-doi-so-xa",
+      "target_domain": "administration",
+      "target_path": "skills/administration/chuyen-doi-so-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 04 high-risk: preserve digital transformation authority and service-delivery guards; do not auto-confirm legal authority."
+    },
+    {
+      "skill_id": "quan-ly-moi-truong-xa",
+      "source_path": "skills/unclassified/quan-ly-moi-truong-xa",
+      "target_domain": "economy",
+      "target_path": "skills/economy/quan-ly-moi-truong-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 04 high-risk: preserve environmental authority and escalation guards; do not rewrite locality-specific rules."
+    },
+    {
+      "skill_id": "quan-ly-lam-nghiep-xa",
+      "source_path": "skills/unclassified/quan-ly-lam-nghiep-xa",
+      "target_domain": "economy",
+      "target_path": "skills/economy/quan-ly-lam-nghiep-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 04 high-risk: preserve forestry management authority guards and provision-review boundaries."
+    },
+    {
+      "skill_id": "cong-dan-cu-tru-xa",
+      "source_path": "skills/unclassified/cong-dan-cu-tru-xa",
+      "target_domain": "justice-security",
+      "target_path": "skills/justice-security/cong-dan-cu-tru-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 04 high-risk: preserve citizen/residence authority and personal-data handling guards."
+    },
+    {
+      "skill_id": "bao-tro-xa-hoi-xa",
+      "source_path": "skills/unclassified/bao-tro-xa-hoi-xa",
+      "target_domain": "social",
+      "target_path": "skills/social/bao-tro-xa-hoi-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 04 high-risk: preserve social-assistance eligibility, authority, and benefits guards; do not auto-localize policy data."
+    },
+    {
+      "skill_id": "dieu-hanh-dang-uy-xa",
+      "source_path": "skills/unclassified/dieu-hanh-dang-uy-xa",
+      "target_domain": "party",
+      "target_path": "skills/party/dieu-hanh-dang-uy-xa",
+      "risk_level": "high",
+      "preserve_legacy": true,
+      "localization_required": true,
+      "authority_guard_required": true,
+      "legal_guard_required": true,
+      "runtime_status": "guarded",
+      "dependencies": [],
+      "notes": "Batch 04 high-risk: preserve party/government coordination boundaries and do not infer signing or directive authority."
+    }
+  ]
+}
